@@ -16,11 +16,13 @@ to be reusable — contributions to either are welcome.
   `.ruff_cache/`, generated reports). They are gitignored; keep it that
   way.
 - Keep gitignored data files out of PRs; the committed TTL files are the
-  source of truth. The inventories (`collection.csv`, the paper
-  collection, and `arena-collection.json`, the MTG Arena collection that
-  `scripts/arena_collection.py` pulls, with its `.moxfield.csv` and `.txt`)
-  are local, untracked generator inputs containing private data — never
-  commit them. `arena-picks.json` holds no private data and is tracked.
+  source of truth. The inventories (`paper-collection.json`, the paper
+  collection that `scripts/paper_collection.py` pulls from Moxfield, and
+  `arena-collection.json`, the MTG Arena collection that
+  `scripts/arena_collection.py` pulls from Untapped.gg, with its
+  `.moxfield.csv`, `.moxfield-missing.csv` and `.txt`) are local, untracked
+  generator inputs containing private data — never commit them.
+  `arena-picks.json` holds no private data and is tracked.
 
 ## Repository layout
 
@@ -137,7 +139,8 @@ collection tools and the browser module they share, offline with synthetic
 data; must stay green after every change to `scripts/`). The paper tool's
 page script is JavaScript: its tests run it in Node.js against a made-up
 page and skip themselves where `node` is not installed, so install it to
-run them all (CI does):
+run them all (CI does). The last line runs the consistency checks on small
+graphs written for them, one thing wrong at a time, and needs rdflib:
 
 ```sh
 cd scripts
@@ -145,6 +148,7 @@ python3 -m unittest discover -s mtgcards/tests -t .
 python3 -m unittest discover -s mtgarena/tests -t .
 python3 -m unittest discover -s mtgbrowser/tests -t .
 python3 -m unittest discover -s mtgpaper/tests -t .
+python3 -m unittest discover -s mtgvalidate/tests -t .
 ```
 
 Python strictness: ruff runs with `select = ["ALL"]` and only permanent,

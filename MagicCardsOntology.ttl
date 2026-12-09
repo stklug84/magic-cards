@@ -129,7 +129,7 @@ See rules 100.2a and 100.6."""@en .
             """A constructed deck for the Pauper format.
 See rules 100.2a and 100.6."""@en .
 
-# --- Collection Class ---
+# --- Collection Classes ---
 
 :Collection rdf:type owl:Class ;
             rdfs:label "Collection" ;
@@ -138,7 +138,20 @@ See rules 100.2a and 100.6."""@en .
 game platform (:isHeldOn): a physical collection of paper cards, or the
 digital collection of an MTG Arena account. Relates to its contents through
 reified collection entries that carry the number of copies of each collected
-printing and, for physical copies, their finish and condition."""@en .
+printing and, for physical copies, their finish and condition. A collection
+lists the binders in which the collector keeps some of its copies
+(:hasBinder); the placements of its entries record which copies are kept in
+which binder and what the collector noted on them."""@en .
+
+:Binder rdf:type owl:Class ;
+        rdfs:label "Binder" ;
+        rdfs:comment
+        """A binder of a collection: a named place in which the collector
+keeps some of the collection's copies. A collection lists its binders
+(:hasBinder), and every binder belongs to exactly one collection. A binder
+individual carries its name as rdfs:label, and no two binders of one
+collection share a name. Which copies a binder holds is recorded by the
+placements of the collection's entries (:inBinder)."""@en .
 
 # ------------------------------------------------------------------------------
 # Card Classes (including its attribute classes)
@@ -1167,7 +1180,7 @@ carrying the number of copies of that card in the deck. See rule 100.2."""@en .
                  rdfs:subClassOf :CardEntry ;
                  rdfs:label "Collection Entry" ;
                  rdfs:comment
-                  """A reified association between a collection and a specific
+                 """A reified association between a collection and a specific
 card printing, carrying the number of copies held. In a physical collection
 the entry also carries the finish and condition of its copies, and entries
 are grouped by variant, not by acquisition: one entry per distinct
@@ -1176,7 +1189,23 @@ number of copies held in that variant. A printing collected in several
 finishes or conditions therefore has one entry per variant, and never two
 entries with identical attributes. Digital copies have neither finish nor
 condition, so a digital collection (one held on MTG Arena) has exactly one
-entry per printing."""@en .
+entry per printing. Every entry names the one collection that lists it
+(:inCollection). Binders and notes do not split an entry: the copies of an
+entry that are kept in the same binder and carry the same note form one of
+its placements (:hasPlacement)."""@en .
+
+:CollectionPlacement rdf:type owl:Class ;
+                     rdfs:label "Collection Placement" ;
+                     rdfs:comment
+                     """A reified part of a collection entry: the copies of
+the entry that are kept in the same binder (:inBinder) and carry the same
+note (:collectionNote), with their number (:placementQuantity). A placement
+has a binder, a note, or both; copies kept in no binder and carrying no note
+have no placement. An entry relates to its placements through :hasPlacement
+and has at most one placement per combination of binder and note, and the
+quantities of its placements add up to at most the entry's :quantity, so
+binders and notes never split a collection entry. The binder of a placement
+is one of the binders of the entry's collection."""@en .
 
 # --- Simulation Annotation Classes ---
 
@@ -1445,6 +1474,7 @@ in turn references a specific card and the number of copies in the deck.
 See rule 100.2."""@en .
 
 :hasCollectionEntry rdf:type owl:ObjectProperty ;
+                    owl:inverseOf :inCollection ;
                     rdfs:domain :Collection ;
                     rdfs:range :CollectionEntry ;
                     rdfs:label "Has Collection Entry" ;
@@ -1452,6 +1482,20 @@ See rule 100.2."""@en .
                     """Relates a collection to one of its reified collection
 entries, which in turn references a specific card printing and the number of
 copies owned."""@en .
+
+:inCollection rdf:type owl:ObjectProperty ,
+                       owl:FunctionalProperty ;
+              owl:inverseOf :hasCollectionEntry ;
+              rdfs:domain :CollectionEntry ;
+              rdfs:range :Collection ;
+              rdfs:label "In Collection" ;
+              rdfs:comment
+              """Inverse of :hasCollectionEntry. Relates a collection entry to
+the collection that lists it; every entry names exactly that one
+collection. Through the :isHeldOn of that collection, an entry also names the
+game platform its copies are held on (:PaperMagic for the copies of a
+physical collection, :MTGArena for those of an MTG Arena account), so no
+entry states its platform itself."""@en .
 
 :entryCard rdf:type owl:ObjectProperty ,
                     owl:FunctionalProperty ;
@@ -1479,6 +1523,38 @@ copies described by a collection entry."""@en .
               rdfs:comment
               """The physical condition of the copies described by a
 collection entry."""@en .
+
+# --- Collection Binders and Placements ---
+
+:hasBinder rdf:type owl:ObjectProperty ;
+           rdfs:domain :Collection ;
+           rdfs:range :Binder ;
+           rdfs:label "Has Binder" ;
+           rdfs:comment
+           """Relates a collection to one of the binders in which the
+collector keeps its copies. Every binder belongs to exactly one collection,
+and the binders of a collection carry different names."""@en .
+
+:hasPlacement rdf:type owl:ObjectProperty ;
+              rdfs:domain :CollectionEntry ;
+              rdfs:range :CollectionPlacement ;
+              rdfs:label "Has Placement" ;
+              rdfs:comment
+              """Relates a collection entry to one of its reified placements,
+each of which describes the copies of the entry that are kept in the same
+binder and carry the same note. Every placement belongs to exactly one
+entry."""@en .
+
+:inBinder rdf:type owl:ObjectProperty ,
+                   owl:FunctionalProperty ;
+          rdfs:domain :CollectionPlacement ;
+          rdfs:range :Binder ;
+          rdfs:label "In Binder" ;
+          rdfs:comment
+          """The binder in which the copies described by a collection
+placement are kept: one of the binders of the collection that lists the
+entry. A placement without a binder describes copies that are kept in no
+binder but carry a note."""@en .
 
 # --- Card-to-Card Synergy ---
 
@@ -1839,6 +1915,30 @@ MTG Arena collection only. See rule 213.1a."""@en .
           rdfs:comment
           """The number of copies of the entry's card in the deck or
 collection. Must be a positive integer. See rule 100.2."""@en .
+
+# --- Collection Binders and Placements ---
+
+:placementQuantity rdf:type owl:DatatypeProperty ,
+                            owl:FunctionalProperty ;
+                   rdfs:domain :CollectionPlacement ;
+                   rdfs:range xsd:positiveInteger ;
+                   rdfs:label "Placement Quantity" ;
+                   rdfs:comment
+                   """The number of the entry's copies that a collection
+placement describes. Must be a positive integer and, together with the
+quantities of the entry's other placements, at most the entry's
+:quantity."""@en .
+
+:collectionNote rdf:type owl:DatatypeProperty ,
+                         owl:FunctionalProperty ;
+                rdfs:domain :CollectionPlacement ;
+                rdfs:range xsd:string ;
+                rdfs:label "Collection Note" ;
+                rdfs:comment
+                """The collector's own note on the copies described by a
+collection placement, as free text. A placement without a note describes
+copies that are kept in a binder but carry no note. A note never states a
+price: the graph models no valuation data."""@en .
 
 # --- Mana Production Facts ---
 

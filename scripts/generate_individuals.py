@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Generate per-set Turtle instance files for the Magic card collection.
 
-Inputs: two local, untracked inventories - collection.csv, the paper
-collection's Moxfield export, and arena-collection.json, the MTG Arena
-collection as scripts/arena_collection.py pulls it from Untapped.gg. A card
-individual is generated for every printing either collection holds.
+Inputs: two local, untracked inventories - paper-collection.json, the paper
+collection as scripts/paper_collection.py pulls it from Moxfield, and
+arena-collection.json, the MTG Arena collection as scripts/arena_collection.py
+pulls it from Untapped.gg. A card individual is generated for every printing
+either collection holds.
 
 Pipeline:
   1. fetch    - read both inventories, resolve every printing via the Scryfall
@@ -22,12 +23,14 @@ Pipeline:
                 the paper and the MTG Arena formats.
   3. collection - emit MagicCardCollection.ttl with one reified CollectionEntry
                 per collected variant, i.e. per (printing, finish, condition)
-                combination, carrying the total quantity held in that variant,
-                and MagicArenaCollection.ttl with one entry per printing of
-                the MTG Arena collection (digital copies have neither finish
-                nor condition). Card individuals are resolved from the
-                existing sets/*.ttl files, so this step needs no network
-                access.
+                combination, carrying the total quantity held in that variant
+                and, as placements, the binders its copies are kept in and
+                the collector's notes on them, and MagicArenaCollection.ttl
+                with one entry per printing of the MTG Arena collection
+                (digital copies have neither finish nor condition). Every
+                entry names its collection. Card individuals are resolved
+                from the existing sets/*.ttl files, so this step needs no
+                network access.
 
 Usage:
   python3 scripts/generate_individuals.py fetch
@@ -37,7 +40,6 @@ Usage:
 
 from __future__ import annotations
 
-import csv
 import gzip
 import json
 import re
@@ -64,9 +66,12 @@ CACHE.mkdir(exist_ok=True)
 VOCAB_JSON = TMP / "onto_vocab.json"
 EXISTING_JSON = TMP / "existing_cards.json"
 IMPORTS_JSON = TMP / "imports.json"
-#: the MTG Arena collection snapshot scripts/arena_collection.py writes
+#: the paper collection snapshot scripts/paper_collection.py writes and the
+#: MTG Arena collection snapshot scripts/arena_collection.py writes
 #: (restated, not imported: magic-decks imports this script on its own;
-#: mtgarena/tests/test_contract.py keeps the two names equal)
+#: the test_contract.py of mtgpaper/tests and of mtgarena/tests keep the
+#: names equal to the tools')
+PAPER_JSON_NAME = "paper-collection.json"
 ARENA_JSON_NAME = "arena-collection.json"
 API = "https://api.scryfall.com"
 UA = {
@@ -131,6 +136,20 @@ FORMATS = [
 #: Scryfall `games` value -> :GamePlatform individual, in emission order
 GAMES = {"paper": "PaperMagic", "arena": "MTGArena", "mtgo": "MagicOnline"}
 LANG = {"English": "English", "German": "German"}
+#: what paper-collection.json calls a row's language, finish and condition
+#: -> the language name used here (a key of LANG), the :Finish and the
+#: :Condition individual. A row with any other value fails the import; the
+#: tool that writes the snapshot knows no other
+#: (mtgpaper/tests/test_contract.py)
+LANGUAGE_NAMES = {"en": "English", "de": "German"}
+FINISH = {"nonfoil": "Nonfoil", "foil": "Foil", "etched": "EtchedFoil"}
+CONDITION = {
+    "near_mint": "NearMint",
+    "lightly_played": "LightlyPlayed",
+    "moderately_played": "ModeratelyPlayed",
+    "heavily_played": "HeavilyPlayed",
+    "damaged": "Damaged",
+}
 #: Scryfall keyword -> the keyword individual it is a variant of, for the
 #: variants the Comprehensive Rules define as that keyword: typecycling is
 #: cycling (rule 702.29f), "[type]walk" is how landwalk is written (702.14a),
@@ -151,7 +170,7 @@ ABILITY_WORD_PROPERTY = "hasAbilityWord"
 
 
 class Printing(TypedDict):
-    """One unique printing aggregated over its collection.csv rows.
+    """One unique printing aggregated over the paper collection's rows.
 
     A printing only the MTG Arena collection holds has no paper copies
     (count 0) and is English.
@@ -165,10 +184,35 @@ class Printing(TypedDict):
 
 
 @dataclass(frozen=True)
+class PaperRow:
+    """One row of the paper collection: copies of one printing kept alike.
+
+    The copies share finish, condition and language, the binder they are
+    kept in and the collector's note on them.
+    """
+
+    #: the card name as Scryfall writes it
+    name: str
+    #: the printing: Scryfall's set code, lower-case, and collector number
+    set_code: str
+    collector_number: str
+    #: the language name (a key of LANG)
+    language: str
+    #: the :Finish and the :Condition individual
+    finish: str
+    condition: str
+    quantity: int
+    #: the name of the binder the copies are kept in; None for none
+    binder: str | None = None
+    #: the collector's note on the copies; None for none
+    note: str | None = None
+
+
+@dataclass(frozen=True)
 class ArenaPrinting:
     """A printing of the MTG Arena collection, with the identity Arena gives it."""
 
-    #: the card name as Scryfall (and collection.csv) writes it
+    #: the card name as Scryfall (and the paper collection) writes it
     name: str
     #: MTG Arena's card ID (grpid) of the owned printing
     arena_id: int
@@ -267,7 +311,8 @@ def pascal(name: str) -> str:
 
 def esc_str(s: str) -> str:
     """Escape a value for a single-quoted Turtle string literal."""
-    return s.replace("\\", "\\\\").replace('"', '\\"').replace("\n", "\\n")
+    s = s.replace("\\", "\\\\").replace('"', '\\"')
+    return s.replace("\n", "\\n").replace("\r", "\\r")
 
 
 def esc_long(s: str) -> str:
@@ -281,49 +326,108 @@ def esc_long(s: str) -> str:
 # ---------------------------------------------------------------- fetch
 
 
-def collection_csv_path() -> Path:
-    """Return the inventory CSV path, or exit with guidance when absent.
+def paper_collection_path() -> Path:
+    """Return the paper collection snapshot path, or exit with guidance.
 
-    collection.csv is a local, untracked input (it is deliberately not
-    distributed with the repository); regeneration only works where the
+    paper-collection.json is a local, untracked input (it is deliberately
+    not distributed with the repository); regeneration only works where the
     inventory is present.
     """
-    path = ROOT / "collection.csv"
+    path = ROOT / PAPER_JSON_NAME
     if not path.exists():
         msg = (
-            "collection.csv not found - it is a local, untracked input "
-            "(not distributed with the repository); restore your "
-            "inventory export to the repo root before regenerating."
+            f"{PAPER_JSON_NAME} not found - it is a local, untracked input "
+            "(not distributed with the repository): pull the paper collection "
+            "with `uv run scripts/paper_collection.py pull` before regenerating."
         )
         raise SystemExit(msg)
     return path
 
 
-def load_rows() -> dict[PrintKey, Printing]:
-    """Aggregate collection.csv rows into unique printings with counts."""
-    with collection_csv_path().open(encoding="utf-8", newline="") as handle:
-        rows = list(csv.DictReader(handle))
+def _known(entry: dict[str, Any], field_name: str, known: dict[str, str]) -> str:
+    """Map a snapshot entry's language, finish or condition; exit if unknown.
+
+    A row with a value the generator has no individual for fails the import
+    rather than being dropped or written as something else.
+    """
+    value = entry.get(field_name)
+    if not isinstance(value, str) or value not in known:
+        msg = (
+            f"{PAPER_JSON_NAME}: {entry.get('name')!r} "
+            f"({entry.get('set')} {entry.get('collector_number')}) has the "
+            f"{field_name} {value!r}; known: {', '.join(known)}"
+        )
+        raise SystemExit(msg)
+    return known[value]
+
+
+def _text(value: object) -> str | None:
+    """Return a binder name or note as text; None when there is none."""
+    text = value.strip() if isinstance(value, str) else ""
+    return text or None
+
+
+def paper_rows(snapshot: dict[str, Any]) -> list[PaperRow]:
+    """Return the rows of a paper collection snapshot, checked.
+
+    Raises SystemExit for a row without copies or with a language, finish
+    or condition outside LANGUAGE_NAMES, FINISH and CONDITION.
+    """
+    rows: list[PaperRow] = []
+    for entry in snapshot["cards"]:
+        quantity = entry.get("quantity")
+        if isinstance(quantity, bool) or not isinstance(quantity, int) or quantity < 1:
+            msg = (
+                f"{PAPER_JSON_NAME}: {entry.get('name')!r} has the quantity "
+                f"{quantity!r}; a row holds one copy or more"
+            )
+            raise SystemExit(msg)
+        rows.append(
+            PaperRow(
+                name=str(entry["name"]),
+                set_code=str(entry["set"]).lower(),
+                collector_number=str(entry["collector_number"]),
+                language=_known(entry, "language", LANGUAGE_NAMES),
+                finish=_known(entry, "finish", FINISH),
+                condition=_known(entry, "condition", CONDITION),
+                quantity=quantity,
+                binder=_text(entry.get("binder")),
+                note=_text(entry.get("notes")),
+            ),
+        )
+    return rows
+
+
+def load_paper() -> list[PaperRow]:
+    """Read the paper collection snapshot (see paper_rows)."""
+    text = paper_collection_path().read_text(encoding="utf-8")
+    snapshot: dict[str, Any] = json.loads(text)
+    return paper_rows(snapshot)
+
+
+def paper_printings(rows: list[PaperRow]) -> dict[PrintKey, Printing]:
+    """Aggregate the paper collection's rows into unique printings with counts."""
     printings: dict[PrintKey, Printing] = {}
     for r in rows:
-        key = (r["Edition"].lower(), r["Collector Number"])
+        key = (r.set_code, r.collector_number)
         if key not in printings:
             printings[key] = {
-                "name": r["Name"],
+                "name": r.name,
                 "set": key[0],
                 "num": key[1],
-                "language": r["Language"],
+                "language": r.language,
                 "count": 0,
             }
-        printings[key]["count"] += int(r["Count"])
-        if r["Language"] != "English":
-            printings[key]["language"] = r["Language"]
+        printings[key]["count"] += r.quantity
+        if r.language != "English":
+            printings[key]["language"] = r.language
     return printings
 
 
 def arena_collection_path() -> Path:
     """Return the MTG Arena collection snapshot path, or exit with guidance.
 
-    Like collection.csv a local, untracked input. It is required, not
+    Like paper-collection.json a local, untracked input. It is required, not
     optional: generate rewrites every set file, so a run without it would
     drop the card individuals only the MTG Arena collection holds.
     """
@@ -405,7 +509,7 @@ def merge_printings(
 def load_printings() -> tuple[dict[PrintKey, Printing], dict[PrintKey, ArenaPrinting]]:
     """Return the printings of both collections and the MTG Arena identities."""
     arena = load_arena()
-    return merge_printings(load_rows(), arena), arena
+    return merge_printings(paper_printings(load_paper()), arena), arena
 
 
 def _fetch_cards(keys: list[PrintKey]) -> dict[str, ScryCard]:
@@ -1297,14 +1401,6 @@ def cmd_generate() -> None:
 
 # ---------------------------------------------------------------- collection
 
-FINISH = {"": "Nonfoil", "foil": "Foil", "etched": "EtchedFoil"}
-CONDITION = {
-    "Near Mint": "NearMint",
-    "Lightly Played": "LightlyPlayed",
-    "Moderately Played": "ModeratelyPlayed",
-    "Heavily Played": "HeavilyPlayed",
-    "Damaged": "Damaged",
-}
 #: emission order of the entries of one printing (best finish/condition first)
 FINISH_ORDER = ["Nonfoil", "Foil", "EtchedFoil"]
 CONDITION_ORDER = [
@@ -1317,6 +1413,21 @@ CONDITION_ORDER = [
 
 #: one collected variant: (card individual, set file, finish, condition)
 VariantKey = tuple[str, str, str, str]
+#: where copies of a variant are kept and what is noted on them: (binder
+#: name, note), either of them None; never both
+PlacementKey = tuple[str | None, str | None]
+
+
+@dataclass
+class Variant:
+    """The copies of one collected variant, and where they are kept."""
+
+    #: every copy held in the variant
+    count: int = 0
+    #: the copies kept in a binder or carrying a note, by binder and note;
+    #: the copies with neither are in none of them
+    placements: dict[PlacementKey, int] = field(default_factory=dict)
+
 
 COLLECTION_HEADER = """\
 # ==============================================================================
@@ -1357,10 +1468,12 @@ COLLECTION_HEADER = """\
     rdfs:label "Magic Card Collection Inventory"@en ;
     rdfs:comment \"\"\"An instance graph describing the physical inventory of a
 personal Magic: The Gathering card collection. Defines the Collection
-individual and one reified CollectionEntry per distinct combination of
-printing, finish and condition, carrying the total number of copies held
-in that variant. Card individuals are defined in the per-set instance
-graphs aggregated by MagicCardIndividuals.\"\"\"@en .
+individual, its binders and one reified CollectionEntry per distinct
+combination of printing, finish and condition, carrying the total number
+of copies held in that variant. An entry's placements say which of its
+copies are kept in which binder and what the collector noted on them. Card
+individuals are defined in the per-set instance graphs aggregated by
+MagicCardIndividuals.\"\"\"@en .
 """
 
 ARENA_COLLECTION_HEADER = """\
@@ -1492,46 +1605,118 @@ def load_card_map() -> dict[tuple[str, str], tuple[str, str]]:
 
 
 def collection_variants(
-    rows: list[dict[str, str]],
+    rows: list[PaperRow],
     card_map: dict[tuple[str, str], tuple[str, str]],
-) -> tuple[dict[VariantKey, int], list[tuple[str, str]]]:
-    """Group inventory rows into variants, summing their copy counts.
+) -> tuple[dict[VariantKey, Variant], list[tuple[str, str]]]:
+    """Group the paper collection's rows into variants, summing their copies.
 
-    A variant is one (card individual, finish, condition) combination: two
-    rows describing the same printing in the same finish and condition are
-    the same physical stack split across acquisitions, so they become a
-    single entry whose quantity is their total. Rows whose printing has no
-    individual under sets/ are reported as missing instead.
+    A variant is one (card individual, finish, condition) combination: rows
+    describing the same printing in the same finish and condition are one
+    stack of copies, wherever they are kept, so they become a single entry
+    whose quantity is their total. The copies a row keeps in a binder or
+    carries a note on are counted a second time, by binder and note: these
+    are the entry's placements. Rows whose printing has no individual under
+    sets/ are reported as missing instead.
     """
-    variants: dict[VariantKey, int] = {}
+    variants: dict[VariantKey, Variant] = {}
     missing: list[tuple[str, str]] = []
     for r in rows:
-        key = (r["Edition"].upper(), r["Collector Number"])
+        key = (r.set_code.upper(), r.collector_number)
         if key not in card_map:
             missing.append(key)
             continue
         ind, fname = card_map[key]
-        variant = (
-            ind,
-            fname,
-            FINISH[r["Foil"].strip()],
-            CONDITION[r["Condition"].strip()],
-        )
-        variants[variant] = variants.get(variant, 0) + int(r["Count"])
+        variant = variants.setdefault((ind, fname, r.finish, r.condition), Variant())
+        variant.count += r.quantity
+        if r.binder or r.note:
+            place = (r.binder, r.note)
+            variant.placements[place] = variant.placements.get(place, 0) + r.quantity
     return variants, missing
 
 
+def binder_individuals(names: set[str], taken: set[str]) -> dict[str, str]:
+    """Name the :Binder individual of every binder: Trade -> BinderTrade.
+
+    Stops the run for a name that gives no individual (it has no letter or
+    digit), for two names that give the same one, and for a name that gives
+    the individual of a card (*taken*): the binder would merge with the
+    other thing into one node.
+    """
+    binders: dict[str, str] = {}
+    named: dict[str, str] = {}
+    for name in sorted(names):
+        suffix = pascal(name)
+        ind = f"Binder{suffix}"
+        if not suffix:
+            msg = (
+                f"binder {name!r}: its name has no letter or digit to name its "
+                "individual by; rename it in Moxfield"
+            )
+            raise SystemExit(msg)
+        if ind in named:
+            msg = (
+                f"binders {named[ind]!r} and {name!r} would share the individual "
+                f":{ind}; rename one of them in Moxfield"
+            )
+            raise SystemExit(msg)
+        if ind in taken:
+            msg = (
+                f"binder {name!r} would share the individual :{ind} with a card; "
+                "rename it in Moxfield"
+            )
+            raise SystemExit(msg)
+        named[ind] = name
+        binders[name] = ind
+    return binders
+
+
+def _placement_order(
+    item: tuple[PlacementKey, int],
+) -> tuple[bool, str, str, bool, str]:
+    """Order an entry's placements.
+
+    By binder, the copies in none last; within a binder the copies without
+    a note first, then by note.
+    """
+    (binder, note), _ = item
+    return (
+        binder is None,
+        (binder or "").casefold(),
+        binder or "",
+        note is not None,
+        note or "",
+    )
+
+
+def _placement(place: PlacementKey, count: int, binders: dict[str, str]) -> str:
+    """Render one placement: an anonymous individual on a line of its own.
+
+    One line per placement, as behavior hooks are written: a note never
+    spreads over several lines, and a moved copy changes one line.
+    """
+    binder, note = place
+    parts = ["rdf:type :CollectionPlacement"]
+    if binder is not None:
+        parts.append(f":inBinder :{binders[binder]}")
+    parts.append(f':placementQuantity "{count}"^^xsd:positiveInteger')
+    if note is not None:
+        parts.append(f':collectionNote "{esc_str(note)}"')
+    return "      [ " + " ; ".join(parts) + " ]"
+
+
 def paper_entries(
-    variants: dict[VariantKey, int],
+    variants: dict[VariantKey, Variant],
+    binders: dict[str, str],
 ) -> tuple[dict[str, list[EntryBlock]], int]:
     """Render the paper collection's entries, grouped by set file.
 
+    *binders* maps a binder's name to its individual (binder_individuals).
     Returns the entries per set file, in emission order, and the number of
     physical copies they describe.
     """
     total = 0
     by_file: dict[str, list[EntryBlock]] = defaultdict(list)
-    for (ind, fname, finish, condition), count in sorted(
+    for (ind, fname, finish, condition), variant in sorted(
         variants.items(),
         key=lambda item: (
             item[0][1],
@@ -1541,18 +1726,26 @@ def paper_entries(
         ),
     ):
         # attribute-based IRI: derived only from the variant's own
-        # attributes, so adding a lot in a new finish or condition never
-        # renames an existing entry
+        # attributes, so adding a lot in a new finish or condition, or
+        # moving copies to another binder, never renames an existing entry
         entry = f"{ind}Entry{finish}{condition}"
-        total += count
+        total += variant.count
+        placements = sorted(variant.placements.items(), key=_placement_order)
         lines = [
             f":{entry} rdf:type owl:NamedIndividual ,",
             "                  :CollectionEntry ;",
+            f"    :inCollection :{PAPER_COLLECTION.ind} ;",
             f"    :entryCard :{ind} ;",
-            f'    :quantity "{count}"^^xsd:positiveInteger ;',
+            f'    :quantity "{variant.count}"^^xsd:positiveInteger ;',
             f"    :hasFinish :{finish} ;",
-            f"    :hasCondition :{condition} .",
+            f"    :hasCondition :{condition}{' ;' if placements else ' .'}",
         ]
+        if placements:
+            lines.append("    :hasPlacement")
+            lines.append(
+                " ,\n".join(_placement(place, n, binders) for place, n in placements)
+                + " .",
+            )
         by_file[fname].append((entry, "\n".join(lines)))
     return by_file, total
 
@@ -1585,6 +1778,7 @@ def arena_entries(
         lines = [
             f":{entry} rdf:type owl:NamedIndividual ,",
             "                  :CollectionEntry ;",
+            f"    :inCollection :{ARENA_COLLECTION.ind} ;",
             f"    :entryCard :{ind} ;",
             f'    :quantity "{quantity}"^^xsd:positiveInteger .',
         ]
@@ -1592,37 +1786,62 @@ def arena_entries(
     return by_file, total, sorted(missing)
 
 
+def _banner(title: str) -> str:
+    """Return the full-width banner of a section of a collection graph."""
+    return "#" * 80 + f"\n#\n# {title}\n#\n" + "#" * 80 + "\n"
+
+
 def render_collection(
     graph: CollectionGraph,
     by_file: dict[str, list[EntryBlock]],
+    binders: dict[str, str] | None = None,
 ) -> str:
     """Render a collection graph: its Collection individual, then the entries.
 
-    The individual lists every entry of *by_file* (set files in name order)
-    and names the platform the collection is held on.
+    The individual names the platform the collection is held on and lists
+    its binders (*binders*: name -> individual) and every entry of
+    *by_file* (set files in name order). The binders are defined between
+    the two.
     """
     refs = [entry for fname in sorted(by_file) for entry, _ in by_file[fname]]
-    end = " ;" if refs else " ."
+    by_binder = sorted((ind, name) for name, ind in (binders or {}).items())
+    listed = [
+        (predicate, individuals)
+        for predicate, individuals in (
+            ("hasBinder", [ind for ind, _ in by_binder]),
+            ("hasCollectionEntry", refs),
+        )
+        if individuals
+    ]
     lines = [
         f":{graph.ind} rdf:type owl:NamedIndividual ,",
         "                  :Collection ;",
         f'    rdfs:label "{graph.label}"@en ;',
         f'    rdfs:comment """{graph.comment}"""@en ;',
-        f"    :isHeldOn :{graph.platform}{end}",
+        f"    :isHeldOn :{graph.platform}{' ;' if listed else ' .'}",
     ]
-    if refs:
+    for index, (predicate, individuals) in enumerate(listed):
+        end = " ." if index == len(listed) - 1 else " ;"
         lines.append(
-            "    :hasCollectionEntry\n  " + " ,\n  ".join(f":{e}" for e in refs) + " .",
+            f"    :{predicate}\n  "
+            + " ,\n  ".join(f":{ind}" for ind in individuals)
+            + end,
         )
     parts = [graph.header.format(ns_date=NS_DATE)]
-    parts.append("#" * 80 + "\n#\n# Collection Individual\n#\n" + "#" * 80 + "\n")
+    parts.append(_banner("Collection Individual"))
     parts.append("\n".join(lines) + "\n")
-    parts.append(
-        "#" * 80
-        + "\n#\n# Collection Entries (grouped by set file)\n#\n"
-        + "#" * 80
-        + "\n",
-    )
+    if by_binder:
+        parts.append(_banner("Binders"))
+        parts.append(
+            "\n\n".join(
+                f":{ind} rdf:type owl:NamedIndividual ,\n"
+                "                  :Binder ;\n"
+                f'    rdfs:label "{esc_str(name)}" .'
+                for ind, name in by_binder
+            )
+            + "\n",
+        )
+    parts.append(_banner("Collection Entries (grouped by set file)"))
     for fname in sorted(by_file):
         parts.append(f"# --- sets/{fname} ---\n")
         parts.append("\n\n".join(block for _, block in by_file[fname]) + "\n")
@@ -1633,20 +1852,32 @@ def cmd_collection() -> None:
     """Emit the paper and the MTG Arena collection graphs.
 
     MagicCardCollection.ttl holds one entry per collected paper variant,
+    with the binders its copies are kept in and the notes on them,
     MagicArenaCollection.ttl one entry per printing of the MTG Arena
     collection. Both inventories are read before anything is written.
     """
-    with collection_csv_path().open(encoding="utf-8", newline="") as handle:
-        rows = list(csv.DictReader(handle))
+    rows = load_paper()
     arena = load_arena()
     card_map = load_card_map()
 
     variants, missing = collection_variants(rows, card_map)
-    by_file, total = paper_entries(variants)
-    text = render_collection(PAPER_COLLECTION, by_file)
+    kept_in = {
+        binder
+        for variant in variants.values()
+        for binder, _ in variant.placements
+        if binder is not None
+    }
+    binders = binder_individuals(kept_in, {ind for ind, _ in card_map.values()})
+    by_file, total = paper_entries(variants, binders)
+    text = render_collection(PAPER_COLLECTION, by_file, binders)
     (ROOT / PAPER_COLLECTION.file).write_text(text)
     entries = sum(len(blocks) for blocks in by_file.values())
+    placements = sum(len(variant.placements) for variant in variants.values())
+    placed = sum(sum(variant.placements.values()) for variant in variants.values())
     print(f"entries written: {entries}  physical cards: {total}")  # noqa: T201 - generator report output
+    print(  # noqa: T201 - generator report output
+        f"binders: {len(binders)}  placements: {placements}  copies placed: {placed}",
+    )
     if missing:
         print(f"NOT IN sets/*.ttl ({len(missing)}):", missing)  # noqa: T201 - generator report output
 

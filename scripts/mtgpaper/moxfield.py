@@ -66,6 +66,53 @@ KEEP = ("playStyle", "pricingProvider")
 #: the paths of the site's sign-in pages
 SIGN_IN_PATHS = ("/account/signin", "/account/login", "/signin", "/login")
 
+#: the fields of a row ``pull`` asks the page for (dotted paths): the page
+#: hands over these and nothing else, so no price and no account data
+#: leaves it
+ROW_ID = "id"
+QUANTITY = "quantity"
+FINISH = "finish"
+CONDITION = "condition"
+LOCATION = "game"
+NOTES = "notes"
+ALTER = "isAlter"
+PROXY = "isProxy"
+LANGUAGE = "language.code"
+BINDER = "tradeBinder.name"
+NAME = "card.name"
+SET_CODE = "card.set"
+NUMBER = "card.cn"
+SCRYFALL_ID = "card.scryfall_id"
+DIGITAL = "card.digital"
+PICK = [
+    ROW_ID,
+    QUANTITY,
+    FINISH,
+    CONDITION,
+    LOCATION,
+    NOTES,
+    ALTER,
+    PROXY,
+    LANGUAGE,
+    BINDER,
+    NAME,
+    SET_CODE,
+    NUMBER,
+    SCRYFALL_ID,
+    DIGITAL,
+]
+#: Moxfield's words for a finish, a condition and a location -> the tool's
+#: (``render.FINISHES``, ``render.CONDITIONS``, ``paper`` / ``arena``)
+FINISHES = {"nonFoil": "nonfoil", "foil": "foil", "etched": "etched"}
+CONDITIONS = {
+    "nearMint": "near_mint",
+    "lightlyPlayed": "lightly_played",
+    "moderatelyPlayed": "moderately_played",
+    "heavilyPlayed": "heavily_played",
+    "damaged": "damaged",
+}
+LOCATIONS = {"paper": "paper", "arena": "arena"}
+
 # Installed in the page before its own scripts run.  It wraps the two ways a
 # page sends requests (XMLHttpRequest and fetch) to remember the collection
 # request and the latest Authorization header sent to the API, both in this
@@ -230,6 +277,7 @@ _PLAIN = re.compile(r"^[\w .&'/+-]{1,40}$")
 #: field names whose values the probe never shows, whatever they look like
 _PRIVATE_WORDS = (
     "note",
+    "annot",
     "comment",
     "descr",
     "memo",
@@ -260,6 +308,38 @@ Row = dict[str, Any]
 
 class CollectionFormatError(ValueError):
     """The collection response is not shaped as this tool expects."""
+
+
+@dataclass(frozen=True)
+class Owned:
+    """One row of the Moxfield collection: copies of one printing kept alike.
+
+    In the tool's own words, whatever Moxfield calls them: the finish is
+    one of ``render.FINISHES``, the condition one of ``render.CONDITIONS``,
+    the location ``paper`` or ``arena``.
+    """
+
+    #: the card name as Scryfall writes it
+    name: str
+    #: the printing: Scryfall's set code, lower-case, and collector number
+    set_code: str
+    collector_number: str
+    scryfall_id: str | None
+    quantity: int
+    finish: str
+    condition: str
+    #: the language's code, lower-case (en, de)
+    language: str
+    #: where the copies are: ``paper`` or ``arena``
+    location: str
+    #: the name of the binder the copies are kept in; None for none
+    binder: str | None = None
+    #: the collector's note on the copies; None for none
+    notes: str | None = None
+    alter: bool = False
+    proxy: bool = False
+    #: the printing exists in a video game only: nobody holds it in paper
+    digital: bool = False
 
 
 @dataclass(frozen=True)
@@ -585,6 +665,138 @@ def row_page(number: int, result: dict[str, Any]) -> RowPage:
         msg = f"page {number}: the response is page {answered}"
         raise CollectionFormatError(msg)
     return RowPage(number=number, rows=rows, meta=meta, keys=names)
+
+
+# --------------------------------------------------- the rows in the tool's words
+
+
+def _text(raw: Row, path: str) -> str | None:
+    """Return the text of a picked field, tidied; None for none or a blank one.
+
+    Line ends are made alike and trailing blanks go, so a note reads the
+    same whatever system it was typed on.
+    """
+    value = raw.get(path)
+    if value is None:
+        return None
+    if not isinstance(value, str):
+        msg = f"{path} is not text"
+        raise CollectionFormatError(msg)
+    lines = value.replace("\r\n", "\n").replace("\r", "\n").split("\n")
+    return "\n".join(line.rstrip() for line in lines).strip() or None
+
+
+def _needed(raw: Row, path: str) -> str:
+    """Return the text of a picked field every row carries."""
+    text = _text(raw, path)
+    if text is None:
+        msg = f"no {path}"
+        raise CollectionFormatError(msg)
+    return text
+
+
+def _flag(raw: Row, path: str) -> bool:
+    """Return a yes/no field; a row without it says no."""
+    value = raw.get(path, False)
+    if not isinstance(value, bool):
+        msg = f"{path} is not true or false"
+        raise CollectionFormatError(msg)
+    return value
+
+
+def _word(raw: Row, path: str, known: dict[str, str]) -> str:
+    """Return the tool's word for one of Moxfield's (a finish, a condition)."""
+    value = raw.get(path)
+    if not isinstance(value, str) or value not in known:
+        msg = f"{path} is {value!r}, none of {', '.join(known)}"
+        raise CollectionFormatError(msg)
+    return known[value]
+
+
+def owned_row(raw: Row) -> Owned:
+    """Return one picked row in the tool's own words, checked.
+
+    Raises CollectionFormatError for a field that is missing or not what
+    the tool knows: a changed response must never be written out as the
+    collection.
+    """
+    quantity = raw.get(QUANTITY)
+    if isinstance(quantity, bool) or not isinstance(quantity, int) or quantity < 1:
+        msg = f"{QUANTITY} is {quantity!r}, not a count of one or more"
+        raise CollectionFormatError(msg)
+    return Owned(
+        name=_needed(raw, NAME),
+        set_code=_needed(raw, SET_CODE).lower(),
+        collector_number=_needed(raw, NUMBER),
+        scryfall_id=_text(raw, SCRYFALL_ID),
+        quantity=quantity,
+        finish=_word(raw, FINISH, FINISHES),
+        condition=_word(raw, CONDITION, CONDITIONS),
+        language=_needed(raw, LANGUAGE).lower(),
+        location=_word(raw, LOCATION, LOCATIONS),
+        binder=_text(raw, BINDER),
+        notes=_text(raw, NOTES),
+        alter=_flag(raw, ALTER),
+        proxy=_flag(raw, PROXY),
+        digital=_flag(raw, DIGITAL),
+    )
+
+
+def _elsewhere(strangers: dict[str, list[str]]) -> str:
+    """Say which rows are located where the tool knows no collection."""
+    lines = [
+        f"  {where!r}: {len(names)} rows, e.g. {', '.join(sorted(names)[:3])}"
+        for where, names in sorted(strangers.items())
+    ]
+    return (
+        "Moxfield locates rows where this tool knows no collection (it knows "
+        f"{' and '.join(LOCATIONS)}):\n" + "\n".join(lines) + "\n"
+        "Give them one of these locations in Moxfield, then retry."
+    )
+
+
+def collect(pages: list[RowPage]) -> list[Owned]:
+    """Return every row of the collection once, in the tool's own words.
+
+    The pages must hold exactly the rows and copies Moxfield counts: a row
+    that moved from one page to the next while the collection was read is
+    kept once, and a missing one stops the run. So does a row located
+    somewhere else than in paper or on MTG Arena.
+    """
+    rows: dict[str, Owned] = {}
+    strangers: dict[str, list[str]] = {}
+    for page in pages:
+        for raw in page.rows:
+            row_id = raw.get(ROW_ID)
+            if not isinstance(row_id, str) or not row_id:
+                msg = f"page {page.number}: a row has no {ROW_ID}"
+                raise CollectionFormatError(msg)
+            where = raw.get(LOCATION)
+            if isinstance(where, str) and where not in LOCATIONS:
+                strangers.setdefault(where, []).append(str(raw.get(NAME)))
+                continue
+            try:
+                rows.setdefault(row_id, owned_row(raw))
+            except CollectionFormatError as exc:
+                msg = f"page {page.number}, {raw.get(NAME)!r}: {exc}"
+                raise CollectionFormatError(msg) from None
+    if strangers:
+        raise SystemExit(_elsewhere(strangers))
+    listed = pages[-1].count("totalResults") if pages else None
+    counted = pages[-1].count("totalOverall") if pages else None
+    if listed is None or counted is None:
+        msg = "the response counts neither its rows (totalResults) nor its copies"
+        raise CollectionFormatError(msg)
+    copies = sum(row.quantity for row in rows.values())
+    if len(rows) != listed or copies != counted:
+        msg = (
+            f"Moxfield counts {listed} rows and {counted} copies, the pages held "
+            f"{len(rows)} rows and {copies} copies: the collection changed while "
+            "it was read, or the site changed. Retry; if it stays, "
+            f"{RUN_PROBE}."
+        )
+        raise SystemExit(msg)
+    return list(rows.values())
 
 
 # ----------------------------------------------------------------- probe support

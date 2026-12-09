@@ -14,7 +14,9 @@
 #                           github-workflows rdf-validate workflow
 #     - ttl-lint          : repo conventions and imports (validate_ttl.py)
 #     - sparql-lint       : prefixes and term usage (validate_sparql.py)
-#     - graph-consistency : cross-file graph checks (check_consistency.py)
+#     - graph-consistency : cross-file graph checks (check_consistency.py),
+#                           after the tests of those checks on small graphs
+#                           written for them
 #     - tooling-tests     : the Python graph tooling (the generator's
 #                           helpers, the graph-bundle builder, the two
 #                           collection tools and the browser they share)
@@ -213,6 +215,14 @@ jobs:
         run: |
           set -euo pipefail
           pip install "rdflib>=7,<8"
+
+      # The checks on graphs with one thing wrong at a time: a check that
+      # never fires passes the real graph just as well.
+      - name: Consistency check tests
+        working-directory: scripts
+        run: |
+          set -euo pipefail
+          python3 -m unittest discover -s mtgvalidate/tests -t .
 
       - name: Run consistency checks
         run: |

@@ -1,11 +1,12 @@
 ---
-description: Re-run the import pipeline from collection.csv and arena-collection.json, with a drift gate and verification
+description: Re-run the import pipeline from paper-collection.json and arena-collection.json, with a drift gate and verification
 ---
 
-Regenerate the knowledge graph from the local inventories: `collection.csv`
-(paper) and `arena-collection.json` (MTG Arena, written by
-`uv run scripts/arena_collection.py pull`). Both must be present; the
-generator stops otherwise.
+Regenerate the knowledge graph from the local inventories:
+`paper-collection.json` (paper, written by
+`uv run scripts/paper_collection.py pull`) and `arena-collection.json` (MTG
+Arena, written by `uv run scripts/arena_collection.py pull`). Both must be
+present; the generator stops otherwise.
 
 Delegate via `task` to subagent `graph-generator`, then to
 `graph-validator` once regeneration completes.
@@ -13,8 +14,9 @@ Delegate via `task` to subagent `graph-generator`, then to
 Scope from $ARGUMENTS. With no arguments, run the full pipeline. Common
 narrowings:
 
-- *inventory only* (quantities, finishes, conditions changed, no new
-  printings) — `collection` alone is enough; it needs no network;
+- *inventory only* (quantities, finishes, conditions, binders or notes
+  changed, no new printings) — `collection` alone is enough; it needs no
+  network;
 - *no network* — skip `fetch` and rely on the warm cache in
   `$TMPDIR/scryfall_cache`.
 
