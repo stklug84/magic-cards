@@ -16,8 +16,8 @@ from pathlib import Path
 from unittest import mock
 
 from mtgarena import cli, render, untapped
-from mtgarena.chrome import ChromeConfig
 from mtgarena.tests.fixtures import PAYLOAD, PICKS, make_catalog, make_snapshot, owned
+from mtgbrowser.chrome import ChromeConfig
 
 RESOLVE_PAYLOAD = owned((120001, 2), (91665, 4), (70001, 9))
 

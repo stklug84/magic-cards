@@ -21,7 +21,8 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-from mtgarena.cli import isolate_from_ambient_pythonpath, main
+from mtgarena.cli import main
+from mtgbrowser.script import isolate_from_ambient_pythonpath
 
 if __name__ == "__main__":
     isolate_from_ambient_pythonpath(Path(__file__).resolve())

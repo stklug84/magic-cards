@@ -85,6 +85,8 @@ python3 scripts/validate_sparql.py      # query syntax, mc: prefix, every mc: te
 python3 scripts/check_consistency.py    # cross-file graph invariants
 cd scripts && python3 -m unittest discover -s mtgcards/tests -t .   # generator + bundle builder
 cd scripts && python3 -m unittest discover -s mtgarena/tests -t .   # MTG Arena collection tool (offline)
+cd scripts && python3 -m unittest discover -s mtgbrowser/tests -t . # the Chrome session both collection tools share
+cd scripts && python3 -m unittest discover -s mtgpaper/tests -t .   # paper collection tool (offline; needs node for the page script)
 ```
 
 The simulator's gates run from `rust/` (toolchain pinned by
@@ -180,11 +182,17 @@ No ignore baseline, no per-file-ignores — new suppressions only per line
 (`# noqa: <RULE>` / `# nosec <ID>`) with a justification comment. The
 packaged `mtgcards` must stay import-clean without rdflib; only
 `mtgvalidate` may use it, behind the `validate` extra. `mtgarena` (the MTG
-Arena collection tool) is repository tooling, not part of the wheel, and
-imports Playwright only inside the live commands, so its offline tests and
-the generator run without it. The generator and the validator restate its
-snapshot's file name: `scripts/mtgarena/tests/test_contract.py` keeps the
-three in step.
+Arena collection tool), `mtgpaper` (the paper collection tool, which reads
+Moxfield) and `mtgbrowser` (the Chrome session they share) are repository
+tooling, not part of the wheel, and import Playwright only inside the live
+commands, so their offline tests and the generator run without it. The
+generator and the validator restate the MTG Arena snapshot's file name:
+`scripts/mtgarena/tests/test_contract.py` keeps the three in step.
+
+`mtgpaper/moxfield.py` holds the one piece of JavaScript in the repository,
+`HOOK_JS`, which runs inside Moxfield's page. It must never return a request
+header's value (the login token lives there); `mtgpaper/tests/test_hook.py`
+runs it in Node.js and checks that.
 
 ## Rust rules
 
