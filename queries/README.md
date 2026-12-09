@@ -34,7 +34,7 @@ queries/
 ├── 07_graph_patterns/             CONSTRUCT / DESCRIBE / ASK / property paths
 ├── 08_ontology_introspection/     "what's in the schema" queries (no parameters)
 ├── 09_compound/                   multi-criteria queries combining several axes
-├── 10_collection/                 physical inventory: copies, finishes, value
+├── 10_collection/                 the collections: copies, finishes, platforms, binders, notes
 └── 11_mechanic_synergies/         synergy lists per game mechanic (energy, tokens, …)
 ```
 
@@ -161,7 +161,20 @@ A few patterns recur across queries:
   `DeckEntry` and `CollectionEntry` share the `mc:entryCard` / `mc:quantity`
   properties via their common superclass `mc:CardEntry` — restrict by class
   (`?e rdf:type mc:CollectionEntry`) or traverse from the container when the
-  distinction matters.
+  distinction matters. Every entry also names its collection:
+  `?e mc:inCollection ?collection`. Nothing infers one direction from the
+  other at query time, so a query traverses the one it needs explicitly.
+- **Binders and placements** say where the copies of a paper entry are kept
+  without splitting the entry. The collection lists its binders
+  (`?collection mc:hasBinder ?b . ?b rdfs:label ?name`), and an entry lists
+  its placements: `?e mc:hasPlacement ?p . ?p mc:placementQuantity ?k .`
+  with an optional `mc:inBinder ?b` and an optional `mc:collectionNote ?note`
+  (a placement has a binder, a note, or both). One placement is the copies of
+  the entry that share a binder and a note; placements are blank nodes.
+  Copies in no binder and without a note have **no** placement, so an entry's
+  unplaced copies are `?n - SUM(?k)`, and an entry without placements must
+  survive the join (`OPTIONAL` + `COALESCE(…, 0)`; see `10_collection/07`
+  and `10_collection/09`).
 - **The MTG Arena collection** is a second `Collection` in
   `MagicArenaCollection.ttl`: `mc:MTGArenaCollection mc:hasCollectionEntry ?e .
   ?e mc:entryCard ?c ; mc:quantity ?n .` Digital copies have no finish or

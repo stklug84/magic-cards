@@ -1,0 +1,36 @@
+# The copies that carry a note of the collector: one row per placement with a
+# mc:collectionNote, with the card name, the set code and collector number of
+# the printing, the finish and condition of the entry, the number of copies
+# the note applies to, the binder they are kept in (unbound when they are in
+# no binder), and the note text.
+#
+# PARAMETERS:
+#   ?collection - the collection to query
+
+PREFIX mc:   <urn:stklug84:MagicCardsOntology:2026-02-27#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?cardName ?setCode ?number ?finish ?condition ?copies ?binder ?note
+WHERE {
+  VALUES ?collection { mc:MagicCardCollection }
+
+  ?collection mc:hasCollectionEntry ?e .
+  ?e mc:hasPlacement ?p ;
+     mc:entryCard    ?c .
+  ?p mc:collectionNote    ?note ;
+     mc:placementQuantity ?copies .
+  OPTIONAL { ?p mc:inBinder ?b .
+             ?b rdfs:label ?binder }
+  OPTIONAL { ?e mc:hasFinish ?f .
+             ?f rdfs:label ?finish }
+  OPTIONAL { ?e mc:hasCondition ?cond .
+             ?cond rdfs:label ?condition }
+
+  ?c mc:cardName ?cardName ;
+     mc:isInSet  ?s .
+  ?s mc:setCode ?setCode .
+  OPTIONAL { ?c mc:cardNumber ?num }
+  OPTIONAL { ?c mc:cardNumberString ?numStr }
+  BIND(COALESCE(STR(?num), ?numStr, "?") AS ?number)
+}
+ORDER BY ?cardName ?setCode ?num ?numStr ?finish ?condition ?binder ?note
