@@ -26,6 +26,16 @@ class SayTests(unittest.TestCase):
             script.say()
         self.assertEqual(printed.getvalue(), "first\nsecond\n")
 
+    def test_the_lines_are_written_at_once(self) -> None:
+        """A piped script shows its instructions before it starts to wait."""
+        stream = mock.MagicMock()
+        with mock.patch.object(sys, "stdout", stream):
+            script.say("sign in, then quit the window")
+        self.assertEqual(
+            stream.mock_calls,
+            [mock.call.write("sign in, then quit the window\n"), mock.call.flush()],
+        )
+
 
 class IsolationTests(unittest.TestCase):
     """The re-exec that keeps an ambient PYTHONPATH out of uv's environment."""

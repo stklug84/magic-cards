@@ -6,9 +6,11 @@ the clean-up sends, so nothing starts Chrome.
 
 from __future__ import annotations
 
+import sys
 import unittest
 from pathlib import Path
 from typing import TYPE_CHECKING, Any, cast
+from unittest import mock
 
 from mtgbrowser import chrome
 
@@ -132,6 +134,23 @@ class ConfigTests(unittest.TestCase):
         nothing: dict[str, Any] = {}
         with self.assertRaises(TypeError):
             chrome.ChromeConfig(**nothing)
+
+
+class LogTests(unittest.TestCase):
+    """The default log of a session."""
+
+    def test_a_line_is_written_at_once(self) -> None:
+        """What a session reports shows while the session runs, piped or not."""
+        stream = mock.MagicMock()
+        with mock.patch.object(sys, "stdout", stream):
+            chrome._stdout("deleted 2 sign-in provider cookies")  # noqa: SLF001 - the unit under test
+        self.assertEqual(
+            stream.mock_calls,
+            [
+                mock.call.write("deleted 2 sign-in provider cookies\n"),
+                mock.call.flush(),
+            ],
+        )
 
 
 class ProviderDomainTests(unittest.TestCase):

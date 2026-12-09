@@ -79,8 +79,9 @@ class Forgotten:
 
 
 def _stdout(line: str) -> None:
-    """Write one line to standard output (the default log)."""
+    """Write one line to standard output, at once (the default log)."""
     sys.stdout.write(line + "\n")
+    sys.stdout.flush()
 
 
 def _cookies(count: int) -> str:

@@ -20,8 +20,14 @@ ISOLATED_ENV = "_MTG_COLLECTION_ISOLATED"
 
 
 def say(*lines: str) -> None:
-    """Write *lines* to standard output, one per line."""
+    """Write *lines* to standard output, one per line, at once.
+
+    Flushed, so that a script whose output is piped or logged says what it
+    is doing while it does it: ``login`` waits for a window to be quit, and
+    a pull reads for a minute.
+    """
     sys.stdout.write("".join(f"{line}\n" for line in lines))
+    sys.stdout.flush()
 
 
 def isolate_from_ambient_pythonpath(script: Path) -> None:
