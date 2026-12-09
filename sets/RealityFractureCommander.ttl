@@ -1428,7 +1428,7 @@ Creatures you control gain indestructible until end of turn."""@en ;
         :rulingDate "2020-04-17"^^xsd:date ;
         :rulingText """Once you begin casting this spell, players can't take any other actions until you're done casting it. Notably, they can't try to remove the commander you control to make you pay its cost."""@en ] .
 
-:GrandCrescendo rdf:type owl:NamedIndividual ,
+:GrandCrescendoRealityFractureCommander26 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Grand Crescendo" ;
     :manaCost "{X}{W}{W}" ;
@@ -2018,7 +2018,7 @@ Whenever you create one or more creature tokens, put a story counter on this art
         :rulingDate "2023-02-04"^^xsd:date ;
         :rulingText """Toxic doesn't change the amount of combat damage a creature deals. For example, if a 2/2 creature with toxic 1 deals combat damage to a player, that creature will deal 2 damage. The results of that damage are the player loses 2 life and gets a poison counter."""@en ] .
 
-:Brainstorm rdf:type owl:NamedIndividual ,
+:BrainstormRealityFractureCommander39 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Brainstorm" ;
     :manaCost "{U}" ;
@@ -2695,48 +2695,6 @@ As this artifact enters, you may have it become a copy of any creature on the ba
       [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .
 
-:ChromaticLanternRealityFractureCommander54 rdf:type owl:NamedIndividual ,
-                  :Card ;
-    :cardName "Chromatic Lantern" ;
-    :manaCost "{3}" ;
-    :manaValue "3"^^xsd:nonNegativeInteger ;
-    :hasCardType :Artifact ;
-    :hasRarity :Rare ;
-    :isInSet :RealityFractureCommander ;
-    :cardNumber "54"^^xsd:integer ;
-    :artist "Jung Park" ;
-    :hasLanguage :English ;
-    :producesMana :White ,
-                  :Blue ,
-                  :Black ,
-                  :Red ,
-                  :Green ;
-    :printedText """Lands you control have "{T}: Add one mana of any color."
-{T}: Add one mana of any color."""@en ;
-    :oracleText """Lands you control have "{T}: Add one mana of any color."
-{T}: Add one mana of any color."""@en ;
-    :flavorText """By guild tradition, any puddle of multicolored light on the cobblestones can serve as neutral ground."""@en ;
-    :scryfallUrl "https://scryfall.com/card/frc/54/chromatic-lantern"^^xsd:anyURI ;
-    :isAvailableOn :PaperMagic ,
-                   :MagicOnline ;
-    :hasLegality
-      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
-      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
-      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
-      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
-      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
-      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
-      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
-      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
-      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
-      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
-      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
-      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] ;
-    :hasRuling
-      [ rdf:type :Ruling ;
-        :rulingDate "2018-10-05"^^xsd:date ;
-        :rulingText """Lands you control won't lose any other abilities they had. They also won't gain or lose any land types."""@en ] .
-
 :CurrencyConverter rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Currency Converter" ;
@@ -3242,7 +3200,7 @@ As this artifact enters, you may have it become a copy of any creature on the ba
       [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .
 
-:ContaminatedLandscape rdf:type owl:NamedIndividual ,
+:ContaminatedLandscapeRealityFractureCommander68 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Contaminated Landscape" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;
@@ -3375,7 +3333,7 @@ Cycling {W}{U}{B} ({W}{U}{B}, Discard this card: Draw a card.)"""@en ;
         :rulingDate "2009-02-01"^^xsd:date ;
         :rulingText """When determining what colors of mana your opponents' lands could produce, Exotic Orchard takes into account any applicable replacement effects that would apply to those lands' mana abilities (such as Contamination's effect, for example). If there are more than one, consider them in any possible order."""@en ] .
 
-:FabledPassage rdf:type owl:NamedIndividual ,
+:FabledPassageRealityFractureCommander71 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Fabled Passage" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;
@@ -3494,7 +3452,7 @@ Cycling {W}{U}{B} ({W}{U}{B}, Discard this card: Draw a card.)"""@en ;
         :rulingDate "2009-10-01"^^xsd:date ;
         :rulingText """As this is entering, it checks for lands that are already on the battlefield. It won't see lands that are entering at the same time (due to Warp World, for example)."""@en ] .
 
-:IsolatedChapel rdf:type owl:NamedIndividual ,
+:IsolatedChapelRealityFractureCommander74 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Isolated Chapel" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;
@@ -3663,7 +3621,7 @@ Cycling {W}{U}{B} ({W}{U}{B}, Discard this card: Draw a card.)"""@en ;
         :rulingDate "2023-07-28"^^xsd:date ;
         :rulingText """Your commander's creature types are checked immediately after you cast a creature spell spending mana from Path of Ancestry's last ability. They aren't set before the game begins, and they may not be the same types your commander had when you activated that ability."""@en ] .
 
-:PerilousLandscape rdf:type owl:NamedIndividual ,
+:PerilousLandscapeRealityFractureCommander78 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Perilous Landscape" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;
@@ -4045,7 +4003,7 @@ Whenever this land attacks, scry 1."""@en ;
       [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :NotLegal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .
 
-:UndergroundRiver rdf:type owl:NamedIndividual ,
+:UndergroundRiverRealityFractureCommander87 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Underground River" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;

@@ -261,7 +261,7 @@ As long as you have at least 7 life more than your starting life total, creature
         :rulingDate "2011-06-01"^^xsd:date ;
         :rulingText """The ability will trigger when Ichor Wellspring is put into a graveyard from the battlefield, even if the ability that triggered when it entered hasn't resolved yet."""@en ] .
 
-:PalladiumMyr rdf:type owl:NamedIndividual ,
+:PalladiumMyrMagicTheGatheringFoundationsCommander278 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Palladium Myr" ;
     :manaCost "{3}" ;

@@ -20553,7 +20553,7 @@ Other creatures you control of the chosen type get +1/+1."""@en ;
       [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :Legal ] .
 
-:HedronArchive rdf:type owl:NamedIndividual ,
+:HedronArchiveMagicTheGatheringFoundations726 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Hedron Archive" ;
     :manaCost "{4}" ;

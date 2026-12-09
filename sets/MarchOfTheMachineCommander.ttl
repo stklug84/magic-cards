@@ -1980,7 +1980,7 @@ Whenever one or more artifact creatures you control deal combat damage to a play
         :rulingDate "2015-06-22"^^xsd:date ;
         :rulingText """Thopter Spy Network's first ability has an “intervening ‘if' clause.” That means (1) the ability won't trigger at all unless you control an artifact as your upkeep begins, and (2) the ability will do nothing if you don't control an artifact as it resolves."""@en ] .
 
-:Thoughtcast rdf:type owl:NamedIndividual ,
+:ThoughtcastMarchOfTheMachineCommander242 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Thoughtcast" ;
     :manaCost "{4}{U}" ;
@@ -2928,7 +2928,7 @@ Investigate. (Create a Clue token. It's an artifact with "{2}, Sacrifice this to
         :rulingDate "2024-11-08"^^xsd:date ;
         :rulingText """Whatever you do, don't eat the delicious cards."""@en ] .
 
-:TirelessTracker rdf:type owl:NamedIndividual ,
+:TirelessTrackerMarchOfTheMachineCommander314 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Tireless Tracker" ;
     :manaCost "{2}{G}" ;
@@ -3628,7 +3628,7 @@ At the beginning of your upkeep, put a night counter on this artifact. Then if i
         :rulingDate "2021-02-05"^^xsd:date ;
         :rulingText """Snow is a supertype, not a card type. It has no rules meaning or function by itself, but spells and abilities may refer to it."""@en ] .
 
-:SimicSignet rdf:type owl:NamedIndividual ,
+:SimicSignetMarchOfTheMachineCommander378 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Simic Signet" ;
     :manaCost "{2}" ;

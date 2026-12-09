@@ -501,6 +501,57 @@ Draw a card."""@en ;
         :rulingDate "2025-07-25"^^xsd:date ;
         :rulingText """Whenever a land you control enters, each landfall ability of permanents you control will trigger. You can put them on the stack in any order. The last ability you put on the stack will be the first one to resolve. As a result, you can have those abilities resolve in the order of your choosing."""@en ] .
 
+:ParadiseDruid rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Paradise Druid" ;
+    :manaCost "{1}{G}" ;
+    :manaValue "2"^^xsd:nonNegativeInteger ;
+    :hasCardType :Creature ;
+    :hasSubType :Elf ,
+                :Druid ;
+    :hasRarity :Uncommon ;
+    :hasColor :Green ;
+    :hasColorIdentity :Green ;
+    :isInSet :WarOfTheSpark ;
+    :cardNumber "171"^^xsd:integer ;
+    :artist "Nils Hamm" ;
+    :hasLanguage :English ;
+    :producesMana :White ,
+                  :Blue ,
+                  :Black ,
+                  :Red ,
+                  :Green ;
+    :power "2" ;
+    :powerValue "2"^^xsd:integer ;
+    :toughness "1" ;
+    :toughnessValue "1"^^xsd:integer ;
+    :printedText """This creature has hexproof as long as it's untapped. (It can't be the target of spells or abilities your opponents control.)
+{T}: Add one mana of any color."""@en ;
+    :oracleText """This creature has hexproof as long as it's untapped. (It can't be the target of spells or abilities your opponents control.)
+{T}: Add one mana of any color."""@en ;
+    :flavorText """"There are many kinds of duty, and mine is to see our world grow and endure.\""""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=461098"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/war/171/paradise-druid"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "69622"^^xsd:positiveInteger ;
+    :arenaName "Paradise Druid" ;
+    :arenaSetCode "WAR" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .
+
 :DovinsVeto rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Dovin's Veto" ;
@@ -644,3 +695,97 @@ When this creature enters, you gain 3 life and draw a card."""@en ;
       [ rdf:type :Ruling ;
         :rulingDate "2019-05-03"^^xsd:date ;
         :rulingText """If a spell or ability you control targets an opponent with hexproof or an opponent’s permanent with hexproof, and Kaya leaves the battlefield while that spell or ability is on the stack, that player or permanent becomes an illegal target for that spell or ability. This includes Kaya’s own loyalty ability."""@en ] .
+
+:KioraBehemothBeckoner rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Kiora, Behemoth Beckoner" ;
+    :manaCost "{2}{G/U}" ;
+    :manaValue "3"^^xsd:nonNegativeInteger ;
+    :hasSuperType :Legendary ;
+    :hasCardType :Planeswalker ;
+    :hasSubType :Kiora ;
+    :hasRarity :Uncommon ;
+    :hasColor :Blue ,
+              :Green ;
+    :hasColorIdentity :Blue ,
+                      :Green ;
+    :isInSet :WarOfTheSpark ;
+    :cardNumber "232"^^xsd:integer ;
+    :artist "Jaime Jones" ;
+    :hasLanguage :English ;
+    :loyalty "7"^^xsd:integer ;
+    :printedText """Whenever a creature you control with power 4 or greater enters, draw a card.
+−1: Untap target permanent."""@en ;
+    :oracleText """Whenever a creature you control with power 4 or greater enters, draw a card.
+−1: Untap target permanent."""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=461159"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/war/232/kiora-behemoth-beckoner"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "69683"^^xsd:positiveInteger ;
+    :arenaName "Kiora, Behemoth Beckoner" ;
+    :arenaSetCode "WAR" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] ;
+    :hasRuling
+      [ rdf:type :Ruling ;
+        :rulingDate "2019-05-03"^^xsd:date ;
+        :rulingText """If the entering creature’s power changes to 3 or less after it has entered the battlefield, you’ll still draw a card."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2019-05-03"^^xsd:date ;
+        :rulingText """The entering creature must have power 4 or greater as it enters the battlefield, or Kiora’s first ability won’t trigger. Static abilities that raise or lower a creature’s power are taken into account, as well as any +1/+1 counters the creature enters with. However, you can’t have a creature with power 3 or less enter the battlefield, raise its power with a spell, an activated ability, or a triggered ability, and have Kiora’s ability trigger."""@en ] .
+
+:FiremindVessel rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Firemind Vessel" ;
+    :manaCost "{4}" ;
+    :manaValue "4"^^xsd:nonNegativeInteger ;
+    :hasCardType :Artifact ;
+    :hasRarity :Uncommon ;
+    :isInSet :WarOfTheSpark ;
+    :cardNumber "237"^^xsd:integer ;
+    :artist "Ravenna Tran" ;
+    :hasLanguage :English ;
+    :producesMana :White ,
+                  :Blue ,
+                  :Black ,
+                  :Red ,
+                  :Green ;
+    :printedText """This artifact enters tapped.
+{T}: Add two mana of different colors."""@en ;
+    :oracleText """This artifact enters tapped.
+{T}: Add two mana of different colors."""@en ;
+    :flavorText """The city mourned Niv-Mizzet's death, but he left behind the components for his rebirth."""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=461164"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/war/237/firemind-vessel"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "69688"^^xsd:positiveInteger ;
+    :arenaName "Firemind Vessel" ;
+    :arenaSetCode "WAR" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .

@@ -747,7 +747,7 @@ Once during each of your turns, you may cast a permanent spell from your graveya
         :rulingDate "2025-07-25"^^xsd:date ;
         :rulingText """When you proliferate, you can choose any permanent that has a counter, including ones controlled by opponents. You can choose any player who has a counter, including opponents. You can’t choose cards in any zone other than the battlefield, even if they have counters on them."""@en ] .
 
-:GlitteringMassif rdf:type owl:NamedIndividual ,
+:GlitteringMassifEdgeOfEternitiesCommander22 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Glittering Massif" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;
@@ -2512,7 +2512,7 @@ Artifact spells you cast cost {1} less to cast."""@en ;
       [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :NotLegal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .
 
-:AstralCornucopia rdf:type owl:NamedIndividual ,
+:AstralCornucopiaEdgeOfEternitiesCommander131 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Astral Cornucopia" ;
     :manaCost "{X}{X}{X}" ;

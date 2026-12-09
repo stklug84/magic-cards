@@ -3521,7 +3521,7 @@ Whenever one or more creatures an opponent controls attack you and aren't blocke
       [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .
 
-:ForsakenMonument rdf:type owl:NamedIndividual ,
+:ForsakenMonumentModernHorizons3Commander293 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Forsaken Monument" ;
     :manaCost "{5}" ;
@@ -4343,7 +4343,7 @@ When this land enters, return a land you control to its owner's hand.
         :rulingDate "2021-04-16"^^xsd:date ;
         :rulingText """You may reveal any land card with either or both of the appropriate subtypes. It doesn't have to be a basic land card."""@en ] .
 
-:FurycalmSnarl rdf:type owl:NamedIndividual ,
+:FurycalmSnarlModernHorizons3Commander345 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Furycalm Snarl" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;

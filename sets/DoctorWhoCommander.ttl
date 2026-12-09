@@ -5977,7 +5977,7 @@ Would You Like A...? — Once each turn, you may play a historic land or cast a 
         :rulingDate "2026-01-27"^^xsd:date ;
         :rulingText """If the target creature is an illegal target by the time Path to Exile tries to resolve, it won't resolve and none of its effects will happen. The creature's controller won't search for a basic land card."""@en ] .
 
-:ReturnToDust rdf:type owl:NamedIndividual ,
+:ReturnToDustDoctorWhoCommander211 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Return to Dust" ;
     :manaCost "{2}{W}{W}" ;
@@ -6326,7 +6326,7 @@ Draw a card."""@en ;
         :rulingDate "2017-03-14"^^xsd:date ;
         :rulingText """The effects of multiple Explores in the same turn are cumulative. They're also cumulative with other effects that let you play additional lands, such as the one from Urban Evolution."""@en ] .
 
-:HeroicIntervention rdf:type owl:NamedIndividual ,
+:HeroicInterventionDoctorWhoCommander233 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Heroic Intervention" ;
     :manaCost "{1}{G}" ;
@@ -7037,7 +7037,7 @@ Basic landcycling {1} ({1}, Discard this card: Search your library for a basic l
       [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .
 
-:CanopyVista rdf:type owl:NamedIndividual ,
+:CanopyVistaDoctorWhoCommander258 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Canopy Vista" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;
@@ -7180,7 +7180,7 @@ Cycling {2} ({2}, Discard this card: Draw a card.)"""@en ;
         :rulingDate "2018-12-07"^^xsd:date ;
         :rulingText """If Celestial Colonnade can't attack unless you pay a cost that includes a mana payment, you may attack with it and tap it to pay for that cost. It will still attack in this case."""@en ] .
 
-:ChokedEstuary rdf:type owl:NamedIndividual ,
+:ChokedEstuaryDoctorWhoCommander261 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Choked Estuary" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;
@@ -7659,7 +7659,7 @@ Cycling {2} ({2}, Discard this card: Draw a card.)"""@en ;
         :rulingDate "2009-02-01"^^xsd:date ;
         :rulingText """When determining what colors of mana your opponents' lands could produce, Exotic Orchard takes into account any applicable replacement effects that would apply to those lands' mana abilities (such as Contamination's effect, for example). If there are more than one, consider them in any possible order."""@en ] .
 
-:FetidPools rdf:type owl:NamedIndividual ,
+:FetidPoolsDoctorWhoCommander277 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Fetid Pools" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;
@@ -7790,7 +7790,7 @@ Cycling {2} ({2}, Discard this card: Draw a card.)"""@en ;
         :rulingDate "2016-04-08"^^xsd:date ;
         :rulingText """If an effect instructs you to put Foreboding Ruins onto the battlefield tapped, it will still enter the battlefield tapped even if you reveal a land card from your hand."""@en ] .
 
-:FortifiedVillage rdf:type owl:NamedIndividual ,
+:FortifiedVillageDoctorWhoCommander280 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Fortified Village" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;
@@ -8385,7 +8385,7 @@ This land enters tapped unless you control two or more basic lands."""@en ;
         :rulingDate "2017-11-17"^^xsd:date ;
         :rulingText """River of Tears produces {B} only after you've played a land, not after you've put a land onto the battlefield (such as with Evolving Wilds)."""@en ] .
 
-:ScatteredGroves rdf:type owl:NamedIndividual ,
+:ScatteredGrovesDoctorWhoCommander301 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Scattered Groves" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;
@@ -8428,7 +8428,7 @@ Cycling {2} ({2}, Discard this card: Draw a card.)"""@en ;
       [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .
 
-:SeasideCitadel rdf:type owl:NamedIndividual ,
+:SeasideCitadelDoctorWhoCommander302 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Seaside Citadel" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;
@@ -8699,7 +8699,7 @@ This land enters tapped unless you control two or more basic lands."""@en ;
       [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :NotLegal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .
 
-:SunkenHollow rdf:type owl:NamedIndividual ,
+:SunkenHollowDoctorWhoCommander312 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Sunken Hollow" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;
@@ -9053,7 +9053,7 @@ When this land enters, scry 1. (Look at the top card of your library. You may pu
         :rulingDate "2013-09-15"^^xsd:date ;
         :rulingText """When you scry, you may put all the cards you look at back on top of your library, you may put all of those cards on the bottom of your library, or you may put some of those cards on top and the rest of them on the bottom."""@en ] .
 
-:TempleOfTheFalseGod rdf:type owl:NamedIndividual ,
+:TempleOfTheFalseGodDoctorWhoCommander320 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Temple of the False God" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;

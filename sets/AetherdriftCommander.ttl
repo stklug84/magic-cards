@@ -1129,7 +1129,7 @@ Equip {0}"""@en ;
       [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :NotLegal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .
 
-:AcademyRuins rdf:type owl:NamedIndividual ,
+:AcademyRuinsAetherdriftCommander58 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Academy Ruins" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;
@@ -1527,7 +1527,7 @@ Crew 4"""@en ;
         :rulingDate "2024-06-07"^^xsd:date ;
         :rulingText """Some triggered abilities that state that you "may pay" a certain amount of {E} describe an effect that happens "If you do." In that case, no player may take actions to try to stop the ability's effect after you make your choice. If the payment is followed by the phrase "When you do," then you'll choose any targets for that reflexive triggered ability and put it on the stack before players can take actions."""@en ] .
 
-:Disallow rdf:type owl:NamedIndividual ,
+:DisallowAetherdriftCommander74 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Disallow" ;
     :manaCost "{1}{U}{U}" ;
@@ -3620,7 +3620,7 @@ When this creature dies, you may draw a card."""@en ;
       [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :Legal ] .
 
-:TalismanOfCuriosity rdf:type owl:NamedIndividual ,
+:TalismanOfCuriosityAetherdriftCommander140 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Talisman of Curiosity" ;
     :manaCost "{2}" ;
@@ -3948,7 +3948,7 @@ When this creature dies, create a 3/3 colorless Golem artifact creature token wi
         :rulingDate "2021-04-16"^^xsd:date ;
         :rulingText """You may reveal any land card with either or both of the appropriate subtypes. It doesn't have to be a basic land card."""@en ] .
 
-:HinterlandHarbor rdf:type owl:NamedIndividual ,
+:HinterlandHarborAetherdriftCommander160 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Hinterland Harbor" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;

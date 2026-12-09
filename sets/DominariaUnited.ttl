@@ -645,6 +645,99 @@ When this creature dies, distribute X +1/+1 counters among any number of target 
         :rulingDate "2022-09-09"^^xsd:date ;
         :rulingText """Silverback Elder’s triggered ability resolves before the spell that caused it to trigger. The ability will resolve even if that spell is countered."""@en ] .
 
+:RelicOfLegends rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Relic of Legends" ;
+    :manaCost "{3}" ;
+    :manaValue "3"^^xsd:nonNegativeInteger ;
+    :hasCardType :Artifact ;
+    :hasRarity :Uncommon ;
+    :isInSet :DominariaUnited ;
+    :cardNumber "236"^^xsd:integer ;
+    :artist "Titus Lunter" ;
+    :hasLanguage :English ;
+    :producesMana :White ,
+                  :Blue ,
+                  :Black ,
+                  :Red ,
+                  :Green ;
+    :printedText """{T}: Add one mana of any color.
+Tap an untapped legendary creature you control: Add one mana of any color."""@en ;
+    :oracleText """{T}: Add one mana of any color.
+Tap an untapped legendary creature you control: Add one mana of any color."""@en ;
+    :flavorText """"If the worst parts of history can repeat themselves, it stands to reason that the best parts can as well."
+—Teferi"""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=574716"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/dmu/236/relic-of-legends"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "82288"^^xsd:positiveInteger ;
+    :arenaName "Relic of Legends" ;
+    :arenaSetCode "DMU" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] ;
+    :hasRuling
+      [ rdf:type :Ruling ;
+        :rulingDate "2022-09-09"^^xsd:date ;
+        :rulingText """You can tap any untapped legendary creature you control, including one you haven't controlled continuously since the beginning of your most recent turn, to pay the cost of Relic of Legends's activated ability."""@en ] .
+
+:CrystalGrotto rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Crystal Grotto" ;
+    :manaValue "0"^^xsd:nonNegativeInteger ;
+    :hasCardType :Land ;
+    :hasRarity :Common ;
+    :isInSet :DominariaUnited ;
+    :cardNumber "246"^^xsd:integer ;
+    :artist "Piotr Dura" ;
+    :hasLanguage :English ;
+    :producesMana :White ,
+                  :Blue ,
+                  :Black ,
+                  :Red ,
+                  :Green ,
+                  :Colorless ;
+    :hasKeywordAction :Scry ;
+    :printedText """When this land enters, scry 1.
+{T}: Add {C}.
+{1}, {T}: Add one mana of any color."""@en ;
+    :oracleText """When this land enters, scry 1.
+{T}: Add {C}.
+{1}, {T}: Add one mana of any color."""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=574726"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/dmu/246/crystal-grotto"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "82298"^^xsd:positiveInteger ;
+    :arenaName "Crystal Grotto" ;
+    :arenaSetCode "DMU" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :Legal ] .
+
 :IdyllicBeachfront rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Idyllic Beachfront" ;

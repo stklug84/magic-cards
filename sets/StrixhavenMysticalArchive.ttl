@@ -179,7 +179,7 @@ Draw a card."""@en ;
       [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :Legal ] .
 
-:Cultivate rdf:type owl:NamedIndividual ,
+:CultivateStrixhavenMysticalArchive51 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Cultivate" ;
     :manaCost "{2}{G}" ;

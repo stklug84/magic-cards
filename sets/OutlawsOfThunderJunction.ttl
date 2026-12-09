@@ -953,6 +953,68 @@ Whenever you commit a crime, create two tapped 2/2 blue and black Zombie Rogue c
         :rulingDate "2024-04-12"^^xsd:date ;
         :rulingText """The spell or ability that constituted a crime doesn’t have to have resolved yet or at all. As soon as you’re finished casting the spell, activating the ability, or putting the triggered ability on the stack, you’ve committed a crime."""@en ] .
 
+:ServantOfTheStinger rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Servant of the Stinger" ;
+    :manaCost "{1}{B}" ;
+    :manaValue "2"^^xsd:nonNegativeInteger ;
+    :hasCardType :Creature ;
+    :hasSubType :Human ,
+                :Warlock ;
+    :hasRarity :Uncommon ;
+    :hasColor :Black ;
+    :hasColorIdentity :Black ;
+    :isInSet :OutlawsOfThunderJunction ;
+    :cardNumber "105"^^xsd:integer ;
+    :artist "Steven Russell Black" ;
+    :hasLanguage :English ;
+    :power "1" ;
+    :powerValue "1"^^xsd:integer ;
+    :toughness "3" ;
+    :toughnessValue "3"^^xsd:integer ;
+    :hasKeywordAbility :Deathtouch ;
+    :printedText """Deathtouch
+Whenever this creature deals combat damage to a player, if you've committed a crime this turn, you may sacrifice this creature. If you do, search your library for a card, put it into your hand, then shuffle. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)"""@en ;
+    :oracleText """Deathtouch
+Whenever this creature deals combat damage to a player, if you've committed a crime this turn, you may sacrifice this creature. If you do, search your library for a card, put it into your hand, then shuffle. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)"""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=655046"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/otj/105/servant-of-the-stinger"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "90451"^^xsd:positiveInteger ;
+    :arenaName "Servant of the Stinger" ;
+    :arenaSetCode "OTJ" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :Legal ] ;
+    :hasRuling
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-04-12"^^xsd:date ;
+        :rulingText """A player can commit only one crime per spell or ability they control. Targeting multiple opponents, permanents, spells, abilities, and/or cards with the same spell or ability doesn’t constitute committing multiple crimes."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-04-12"^^xsd:date ;
+        :rulingText """The spell or ability that constituted a crime doesn’t have to have resolved yet or at all. As soon as you’re finished casting the spell, activating the ability, or putting the triggered ability on the stack, you’ve committed a crime."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-04-12"^^xsd:date ;
+        :rulingText """Changing the target or targets of a spell or ability won’t affect whether or not the controller of that spell or ability has committed a crime. Only the initial targets chosen for that spell or ability are used to determine whether or not its controller committed a crime."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-04-12"^^xsd:date ;
+        :rulingText """For example, an ability that triggers when you cast a spell that targets an opponent will trigger at the same time as an ability that triggers whenever you commit a crime. Those abilities can be put on the stack in either order (if you control them both), and they’ll both resolve before the spell that caused them to trigger."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-04-12"^^xsd:date ;
+        :rulingText """A player commits a crime as they cast a spell, activate an ability, or put a triggered ability on the stack that targets at least one opponent, at least one permanent, spell, or ability an opponent controls, and/or at least one card in an opponent’s graveyard."""@en ] .
+
 :VaultPlunderer rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Vault Plunderer" ;
@@ -1931,6 +1993,70 @@ Whenever a legendary creature you control enters, put a +1/+1 counter on each cr
         :rulingDate "2024-06-07"^^xsd:date ;
         :rulingText """If an instant or a card with flash is plotted this way, you can still cast it only when you have priority during your main phase while the stack is empty."""@en ] .
 
+:MakeYourOwnLuck rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Make Your Own Luck" ;
+    :manaCost "{3}{G}{U}" ;
+    :manaValue "5"^^xsd:nonNegativeInteger ;
+    :hasCardType :Sorcery ;
+    :hasRarity :Uncommon ;
+    :hasColor :Blue ,
+              :Green ;
+    :hasColorIdentity :Blue ,
+                      :Green ;
+    :isInSet :OutlawsOfThunderJunction ;
+    :cardNumber "218"^^xsd:integer ;
+    :artist "Chris Seaman" ;
+    :hasLanguage :English ;
+    :hasKeywordAbility :Plot ;
+    :printedText """Look at the top three cards of your library. You may exile a nonland card from among them. If you do, it becomes plotted. Put the rest into your hand. (You may cast it as a sorcery on a later turn without paying its mana cost.)"""@en ;
+    :oracleText """Look at the top three cards of your library. You may exile a nonland card from among them. If you do, it becomes plotted. Put the rest into your hand. (You may cast it as a sorcery on a later turn without paying its mana cost.)"""@en ;
+    :flavorText """"Aim alone won't win you a duel if you can't keep your nerve."
+—Annie Flash"""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=655159"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/otj/218/make-your-own-luck"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "90564"^^xsd:positiveInteger ;
+    :arenaName "Make Your Own Luck" ;
+    :arenaSetCode "OTJ" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :Legal ] ;
+    :hasRuling
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-04-12"^^xsd:date ;
+        :rulingText """If there are fewer than three cards in your library, look at all of the cards in your library and follow the instructions in order. For example, if you had only two cards in your library, you would look at both, exile and plot up to one nonland card from among them, and then put the rest into your hand. Sounds like your luck is about to run out."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-04-12"^^xsd:date ;
+        :rulingText """Exiling a card using its plot ability is a special action. Once you announce you're taking that action, no other player can respond by trying to remove that card from your hand."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-04-12"^^xsd:date ;
+        :rulingText """If a plotted card has {X} in its mana cost, you must choose 0 as the value of X when casting it without paying its mana cost."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-04-12"^^xsd:date ;
+        :rulingText """You can't cast a plotted card on the same turn it became plotted. On any future turn, you may cast that card from exile without paying its mana cost during your main phase while the stack is empty."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-04-12"^^xsd:date ;
+        :rulingText """Plot abilities are written "Plot [cost]," which means "Any time you have priority during your main phase while the stack is empty, you may pay [cost] and exile this card from your hand. It becomes plotted.\""""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-04-12"^^xsd:date ;
+        :rulingText """If you're casting a plotted card from exile without paying its mana cost, you can't choose to cast it for any other alternative costs. You can, however, pay additional costs, such as kicker costs. If the plotted card has any mandatory additional costs, those must still be paid to cast the spell."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-06-07"^^xsd:date ;
+        :rulingText """If an instant or a card with flash is plotted this way, you can still cast it only when you have priority during your main phase while the stack is empty."""@en ] .
+
 :TaiiWakeenPerfectShot rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Taii Wakeen, Perfect Shot" ;
@@ -2032,6 +2158,55 @@ Whenever a legendary creature you control deals combat damage to a player, draw 
       [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :Legal ] .
+
+:AridArchway rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Arid Archway" ;
+    :manaValue "0"^^xsd:nonNegativeInteger ;
+    :hasCardType :Land ;
+    :hasSubType :Desert ;
+    :hasRarity :Uncommon ;
+    :isInSet :OutlawsOfThunderJunction ;
+    :cardNumber "252"^^xsd:integer ;
+    :artist "Raymond Bonilla" ;
+    :hasLanguage :English ;
+    :producesMana :Colorless ;
+    :entersTapped "true"^^xsd:boolean ;
+    :hasKeywordAction :Surveil ;
+    :printedText """This land enters tapped.
+When this land enters, return a land you control to its owner's hand. If another Desert was returned this way, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+{T}: Add {C}{C}."""@en ;
+    :oracleText """This land enters tapped.
+When this land enters, return a land you control to its owner's hand. If another Desert was returned this way, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+{T}: Add {C}{C}."""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=655193"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/otj/252/arid-archway"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "90598"^^xsd:positiveInteger ;
+    :arenaName "Arid Archway" ;
+    :arenaSetCode "OTJ" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :Legal ] ;
+    :hasRuling
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-04-12"^^xsd:date ;
+        :rulingText """Arid Archway will return itself to its owner’s hand if you control no other lands when its enters-the-battlefield ability resolves (or if you choose to return it to its owner’s hand despite controlling other lands). It’s almost never a good idea to play it on your first turn."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-04-12"^^xsd:date ;
+        :rulingText """Desert is a land subtype with no special meaning. It doesn’t grant the land an intrinsic mana ability. Other cards may care about which lands are Deserts."""@en ] .
 
 :ConcealedCourtyard rdf:type owl:NamedIndividual ,
                   :Card ;

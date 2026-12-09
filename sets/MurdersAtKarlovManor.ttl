@@ -1766,6 +1766,51 @@ When this creature is turned face up, search your library for up to two Forest c
         :rulingDate "2024-02-02"^^xsd:date ;
         :rulingText """Because face-down creatures don't have a name, they can't have the same name as any other creature, even another face-down creature."""@en ] .
 
+:GetALegUp rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Get a Leg Up" ;
+    :manaCost "{G}" ;
+    :manaValue "1"^^xsd:nonNegativeInteger ;
+    :hasCardType :Instant ;
+    :hasRarity :Uncommon ;
+    :hasColor :Green ;
+    :hasColorIdentity :Green ;
+    :isInSet :MurdersAtKarlovManor ;
+    :cardNumber "161"^^xsd:integer ;
+    :artist "Jesper Ejsing" ;
+    :hasLanguage :English ;
+    :printedText """Until end of turn, target creature gets +1/+1 for each creature you control and gains reach."""@en ;
+    :oracleText """Until end of turn, target creature gets +1/+1 for each creature you control and gains reach."""@en ;
+    :flavorText """"Apologies for using you like a stepladder. On the other hand, thank you, you're a wonderful stepladder!\""""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=646718"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/mkm/161/get-a-leg-up"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "89075"^^xsd:positiveInteger ;
+    :arenaName "Get a Leg Up" ;
+    :arenaSetCode "MKM" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :Legal ] ;
+    :hasRuling
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-02-02"^^xsd:date ;
+        :rulingText """The number of creatures you control is checked only once, as Get a Leg Up resolves. The bonus won't change if the number of creatures you control changes later in the turn."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-02-02"^^xsd:date ;
+        :rulingText """If you target a creature you control with Get a Leg Up, remember to count that creature."""@en ] .
+
 :LoxodonEavesdropper rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Loxodon Eavesdropper" ;

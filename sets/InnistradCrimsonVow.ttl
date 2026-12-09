@@ -239,6 +239,49 @@ Counter target spell [that wasn't cast from its owner's hand]."""@en ;
         :rulingDate "2025-01-24"^^xsd:date ;
         :rulingText """If an effect refers to a Blood token, it means any artifact token with the subtype Blood, even if it has gained other subtypes."""@en ] .
 
+:HonoredHeirloom rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Honored Heirloom" ;
+    :manaCost "{3}" ;
+    :manaValue "3"^^xsd:nonNegativeInteger ;
+    :hasCardType :Artifact ;
+    :hasRarity :Common ;
+    :isInSet :InnistradCrimsonVow ;
+    :cardNumber "257"^^xsd:integer ;
+    :artist "Leanna Crossan" ;
+    :hasLanguage :English ;
+    :producesMana :White ,
+                  :Blue ,
+                  :Black ,
+                  :Red ,
+                  :Green ;
+    :printedText """{T}: Add one mana of any color.
+{2}, {T}: Exile target card from a graveyard."""@en ;
+    :oracleText """{T}: Add one mana of any color.
+{2}, {T}: Exile target card from a graveyard."""@en ;
+    :flavorText """After the Travails, Runechanters set about repairing twisted symbols of Avacyn as the first step in restoring faith in the Church."""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=541133"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/vow/257/honored-heirloom"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "79081"^^xsd:positiveInteger ;
+    :arenaName "Honored Heirloom" ;
+    :arenaSetCode "VOW" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .
+
 :KayaGeistHunterInnistradCrimsonVow280 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Kaya, Geist Hunter" ;

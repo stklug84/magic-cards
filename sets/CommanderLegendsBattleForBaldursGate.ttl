@@ -206,7 +206,7 @@ Choose a Background (You can have a Background as a second commander.)"""@en ;
         :rulingDate "2021-03-19"^^xsd:date ;
         :rulingText """Activating Manifold Key's last ability after a creature has become blocked won't cause that creature to become unblocked."""@en ] .
 
-:StonespeakerCrystal rdf:type owl:NamedIndividual ,
+:StonespeakerCrystalCommanderLegendsBattleForBaldursGate338 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Stonespeaker Crystal" ;
     :manaCost "{4}" ;

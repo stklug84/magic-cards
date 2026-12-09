@@ -221,3 +221,96 @@ You may cast historic spells as though they had flash. (Artifacts, legendaries, 
       [ rdf:type :Ruling ;
         :rulingDate "2018-04-27"^^xsd:date ;
         :rulingText """A card, spell, or permanent is historic if it has the legendary supertype, the artifact card type, or the Saga subtype. Having two of those qualities doesn't make an object more historic than another or provide an additional bonus—an object either is historic or it isn't."""@en ] .
+
+:JhoirasFamiliarDominaria220 rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Jhoira's Familiar" ;
+    :manaCost "{4}" ;
+    :manaValue "4"^^xsd:nonNegativeInteger ;
+    :hasCardType :Artifact ,
+                 :Creature ;
+    :hasSubType :Bird ;
+    :hasRarity :Uncommon ;
+    :isInSet :Dominaria ;
+    :cardNumber "220"^^xsd:integer ;
+    :artist "Kev Walker" ;
+    :hasLanguage :English ;
+    :power "2" ;
+    :powerValue "2"^^xsd:integer ;
+    :toughness "2" ;
+    :toughnessValue "2"^^xsd:integer ;
+    :hasKeywordAbility :Flying ;
+    :printedText """Flying
+Historic spells you cast cost {1} less to cast. (Artifacts, legendaries, and Sagas are historic.)"""@en ;
+    :oracleText """Flying
+Historic spells you cast cost {1} less to cast. (Artifacts, legendaries, and Sagas are historic.)"""@en ;
+    :flavorText """"You could say it was my pet project."
+—Jhoira"""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=443108"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/dom/220/jhoiras-familiar"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "67544"^^xsd:positiveInteger ;
+    :arenaName "Jhoira's Familiar" ;
+    :arenaSetCode "DAR" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] ;
+    :hasRuling
+      [ rdf:type :Ruling ;
+        :rulingDate "2020-08-07"^^xsd:date ;
+        :rulingText """The last ability of Jhoira's Familiar doesn't reduce its own cost while you're casting it."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2020-08-07"^^xsd:date ;
+        :rulingText """A spell is historic if it has the legendary supertype, the artifact card type, or the Saga enchantment subtype. Having two of those qualities doesn't make a spell more historic than another or provide an additional bonus—a spell either is historic or it isn't."""@en ] .
+
+:ZhalfirinVoid rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Zhalfirin Void" ;
+    :manaValue "0"^^xsd:nonNegativeInteger ;
+    :hasCardType :Land ;
+    :hasRarity :Uncommon ;
+    :isInSet :Dominaria ;
+    :cardNumber "249"^^xsd:integer ;
+    :artist "Chase Stone" ;
+    :hasLanguage :English ;
+    :producesMana :Colorless ;
+    :hasKeywordAction :Scry ;
+    :printedText """When this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)
+{T}: Add {C}."""@en ;
+    :oracleText """When this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)
+{T}: Add {C}."""@en ;
+    :flavorText """"The wind whispers, 'come home,' but I cannot."
+—Teferi"""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=443137"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/dom/249/zhalfirin-void"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "67602"^^xsd:positiveInteger ;
+    :arenaName "Zhalfirin Void" ;
+    :arenaSetCode "DAR" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .

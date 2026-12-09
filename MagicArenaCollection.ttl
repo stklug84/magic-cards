@@ -325,6 +325,7 @@ account owns."""@en ;
   :ForTheCommonGoodEntryMTGArena ,
   :GlidediveDuoEntryMTGArena ,
   :HeapedHarvestEntryMTGArena ,
+  :HiddenGrottoEntryMTGArena ,
   :JunkbladeBruiserEntryMTGArena ,
   :KnightfisherEntryMTGArena ,
   :LifecreedDuoEntryMTGArena ,
@@ -333,6 +334,7 @@ account owns."""@en ;
   :MoonriseClericEntryMTGArena ,
   :NocturnalHungerEntryMTGArena ,
   :OsteomancerAdeptEntryMTGArena ,
+  :PersistentMarshstalkerEntryMTGArena ,
   :PileatedProvisionerEntryMTGArena ,
   :PlayfulShoveEntryMTGArena ,
   :PlumecreedEscortEntryMTGArena ,
@@ -355,11 +357,13 @@ account owns."""@en ;
   :DoublingSeasonBorderlessSourceMaterialCards11EntryMTGArena ,
   :PathToExileBorderlessSourceMaterialCards1EntryMTGArena ,
   :MeanderingRiverEntryMTGArena ,
+  :ReliquaryTowerCoreSet2019254EntryMTGArena ,
   :BrinebornCutthroatCoreSet202050EntryMTGArena ,
   :CavalierOfGalesEntryMTGArena ,
   :DungeonGeistsEntryMTGArena ,
   :EmpyreanEagleCoreSet2020208EntryMTGArena ,
   :EvolvingWildsCoreSet2020246EntryMTGArena ,
+  :ManifoldKeyCoreSet2020230EntryMTGArena ,
   :TakeVengeanceEntryMTGArena ,
   :AvenGagglemasterEntryMTGArena ,
   :BloodfellCavesCoreSet2021243EntryMTGArena ,
@@ -368,6 +372,7 @@ account owns."""@en ;
   :DismalBackwaterCoreSet2021245EntryMTGArena ,
   :JungleHollowCoreSet2021247EntryMTGArena ,
   :LoftyDenialEntryMTGArena ,
+  :PalladiumMyrCoreSet2021234EntryMTGArena ,
   :RuggedHighlandsCoreSet2021249EntryMTGArena ,
   :ScouredBarrensCoreSet2021250EntryMTGArena ,
   :SolemnSimulacrumCoreSet2021239EntryMTGArena ,
@@ -376,11 +381,14 @@ account owns."""@en ;
   :TranquilCoveCoreSet2021258EntryMTGArena ,
   :WatcherOfTheSpheresEntryMTGArena ,
   :WindScarredCragCoreSet2021259EntryMTGArena ,
+  :JhoirasFamiliarDominaria220EntryMTGArena ,
   :LyraDawnbringerDominaria26EntryMTGArena ,
   :RaffCapashenShipsMageEntryMTGArena ,
   :SealAwayEntryMTGArena ,
+  :ZhalfirinVoidEntryMTGArena ,
   :AetherChannelerEntryMTGArena ,
   :BrokenWingsDominariaUnited157EntryMTGArena ,
+  :CrystalGrottoEntryMTGArena ,
   :DragonWhelpEntryMTGArena ,
   :IdyllicBeachfrontEntryMTGArena ,
   :LightningStrikeEntryMTGArena ,
@@ -389,6 +397,7 @@ account owns."""@en ;
   :PrayerOfBindingEntryMTGArena ,
   :QuirionBeastcallerEntryMTGArena ,
   :RagefireHellkiteEntryMTGArena ,
+  :RelicOfLegendsEntryMTGArena ,
   :SamiteHerbalistEntryMTGArena ,
   :ShivanDevastatorEntryMTGArena ,
   :SilverbackElderEntryMTGArena ,
@@ -396,6 +405,7 @@ account owns."""@en ;
   :AbandonedCampgroundEntryMTGArena ,
   :AltanakTheThriceCalledEntryMTGArena ,
   :BleedingWoodsEntryMTGArena ,
+  :BreakDownTheDoorEntryMTGArena ,
   :CacklingSlasherEntryMTGArena ,
   :CatharticPartingEntryMTGArena ,
   :CreepingPeeperEntryMTGArena ,
@@ -452,6 +462,7 @@ account owns."""@en ;
   :FocusFireEntryMTGArena ,
   :FrontlineWarRagerEntryMTGArena ,
   :FullBoreEntryMTGArena ,
+  :GlacierGodmawEntryMTGArena ,
   :GodlessShrineEntryMTGArena ,
   :GravbladeHeavyEntryMTGArena ,
   :GravkillEntryMTGArena ,
@@ -501,7 +512,7 @@ account owns."""@en ;
   :ZookeeperMechanEntryMTGArena ,
   :CrystalQuarryEntryMTGArena ,
   :ElvishMysticEntryMTGArena ,
-  :TempleGardenEntryMTGArena ,
+  :TempleGardenGuildsOfRavnica258EntryMTGArena ,
   :MindStoneHistoricAnthology119EntryMTGArena ,
   :SerraAscendantEntryMTGArena ,
   :SoulWardenHistoricAnthology12EntryMTGArena ,
@@ -509,21 +520,27 @@ account owns."""@en ;
   :ColdsteelHeartEntryMTGArena ,
   :RazortideBridgeHistoricAnthology615EntryMTGArena ,
   :WayfarersBaubleHistoricAnthology719EntryMTGArena ,
+  :WornPowerstoneHistoricAnthology718EntryMTGArena ,
   :GustOfWindIkoriaLairOfBehemoths54EntryMTGArena ,
   :JubilantSkybonderEntryMTGArena ,
   :SkycatSovereignEntryMTGArena ,
+  :HonoredHeirloomEntryMTGArena ,
   :VoiceOfTheBlessedEntryMTGArena ,
   :WashAwayEntryMTGArena ,
   :CatharCommandoInnistradMidnightHunt10EntryMTGArena ,
   :LunarchVeteranInnistradMidnightHunt27EntryMTGArena ,
+  :MoonsilverKeyEntryMTGArena ,
   :NebelgastIntruderEntryMTGArena ,
   :FavorableWindsEntryMTGArena ,
   :SirenStormtamerEntryMTGArena ,
   :AngelOfTheDireHourEntryMTGArena ,
   :AngelicEdictEntryMTGArena ,
+  :BuriedRuinJumpstart491EntryMTGArena ,
   :ChartACourseJumpstart142EntryMTGArena ,
   :CuriousObsessionEntryMTGArena ,
   :ExquisiteBloodJumpstart231EntryMTGArena ,
+  :GuardianIdolEntryMTGArena ,
+  :HedronArchiveJumpstart468EntryMTGArena ,
   :LawmagesBindingEntryMTGArena ,
   :SpectralSailorJumpstart178EntryMTGArena ,
   :ThrivingHeathJumpstart35EntryMTGArena ,
@@ -535,6 +552,7 @@ account owns."""@en ;
   :RestorationAngelJumpstartHistoricHorizons117EntryMTGArena ,
   :ScurryOakEntryMTGArena ,
   :CloudblazerKaladeshRemastered189EntryMTGArena ,
+  :FoundryInspectorKaladeshRemastered241EntryMTGArena ,
   :FumigateKaladeshRemastered19EntryMTGArena ,
   :ThopterArrestEntryMTGArena ,
   :WispweaverAngelEntryMTGArena ,
@@ -567,6 +585,7 @@ account owns."""@en ;
   :SwiftwaterCliffsKhansOfTarkir243EntryMTGArena ,
   :TombOfTheSpiritDragonKhansOfTarkir245EntryMTGArena ,
   :WindsweptHeathEntryMTGArena ,
+  :SpringleafDrumEntryMTGArena ,
   :AssertPerfectionEntryMTGArena ,
   :AuntiesSentenceEntryMTGArena ,
   :BarbedBloodletterEntryMTGArena ,
@@ -656,6 +675,7 @@ account owns."""@en ;
   :MagitekInfantryEntryMTGArena ,
   :PromptoArgentumEntryMTGArena ,
   :PuPuUFOEntryMTGArena ,
+  :RingOfTheLuciiEntryMTGArena ,
   :ShamblingCiethEntryMTGArena ,
   :SummonEsperRamuhEntryMTGArena ,
   :SyncopateMagicTheGatheringFinalFantasy80EntryMTGArena ,
@@ -737,6 +757,7 @@ account owns."""@en ;
   :EssenceScatterEntryMTGArena ,
   :EvolvingWildsMagicTheGatheringFoundations262EntryMTGArena ,
   :ExclusionMageEntryMTGArena ,
+  :ExpeditionMapEntryMTGArena ,
   :FaebloomTrickEntryMTGArena ,
   :FakeYourOwnDeathMagicTheGatheringFoundations174EntryMTGArena ,
   :FanaticalFirebrandEntryMTGArena ,
@@ -1008,6 +1029,7 @@ account owns."""@en ;
   :VivVisionTeenSynthezoidEntryMTGArena ,
   :WakandanRoyalGuardEntryMTGArena ,
   :WiccanRisingMagicianEntryMTGArena ,
+  :TalismanOfCuriosityModernHorizons232EntryMTGArena ,
   :BaskingBroodscaleEntryMTGArena ,
   :BreatheYourLastEntryMTGArena ,
   :CephalidColiseumEntryMTGArena ,
@@ -1015,6 +1037,7 @@ account owns."""@en ;
   :DistinguishedConjurerEntryMTGArena ,
   :DreamdrinkerVampireEntryMTGArena ,
   :GalvanicDischargeEntryMTGArena ,
+  :GlaringFleshrakerEntryMTGArena ,
   :HexgoldSlithEntryMTGArena ,
   :LethalThrowdownEntryMTGArena ,
   :PetrifyingMeddlerEntryMTGArena ,
@@ -1023,9 +1046,12 @@ account owns."""@en ;
   :RosheenRoaringProphetEntryMTGArena ,
   :SageOfTheUnknowableEntryMTGArena ,
   :SneakySnackerEntryMTGArena ,
+  :SolarTransformerModernHorizons3211EntryMTGArena ,
   :TheHungerTideRisesEntryMTGArena ,
   :TuneTheNarrativeEntryMTGArena ,
   :TwistedRiddlekeeperEntryMTGArena ,
+  :UlamogTheDefilerEntryMTGArena ,
+  :UrzasCaveEntryMTGArena ,
   :VexingBaubleEntryMTGArena ,
   :WirewoodSymbioteEntryMTGArena ,
   :AlleyAssailantEntryMTGArena ,
@@ -1047,6 +1073,7 @@ account owns."""@en ;
   :FlourishingBloomKinEntryMTGArena ,
   :ForensicResearcherEntryMTGArena ,
   :GalvanizeEntryMTGArena ,
+  :GetALegUpEntryMTGArena ,
   :GoblinMaskmakerEntryMTGArena ,
   :GravestoneStriderEntryMTGArena ,
   :IntrudeOnTheMindEntryMTGArena ,
@@ -1068,6 +1095,7 @@ account owns."""@en ;
   :TorchTheWitnessEntryMTGArena ,
   :UrgentNecropsyEntryMTGArena ,
   :WrenchEntryMTGArena ,
+  :AridArchwayEntryMTGArena ,
   :ArmoredArmadilloEntryMTGArena ,
   :BaronBertramGraywaterEntryMTGArena ,
   :BridledBighornEntryMTGArena ,
@@ -1082,6 +1110,7 @@ account owns."""@en ;
   :GiantBeaverEntryMTGArena ,
   :HighwayRobberyEntryMTGArena ,
   :HolyCowEntryMTGArena ,
+  :MakeYourOwnLuckEntryMTGArena ,
   :MineRaiderEntryMTGArena ,
   :NurturingPixieEntryMTGArena ,
   :OutlawsFuryEntryMTGArena ,
@@ -1089,6 +1118,7 @@ account owns."""@en ;
   :RaucousEntertainerEntryMTGArena ,
   :RodeoPyromancersEntryMTGArena ,
   :ScalestormSummonerEntryMTGArena ,
+  :ServantOfTheStingerEntryMTGArena ,
   :SlickshotVaultBusterEntryMTGArena ,
   :SpinewoodsArmadilloEntryMTGArena ,
   :StopColdEntryMTGArena ,
@@ -1102,14 +1132,21 @@ account owns."""@en ;
   :SkewerTheCriticsEntryMTGArena ,
   :SkullcrackEntryMTGArena ,
   :VoidslimeEntryMTGArena ,
+  :AmbulatoryEdificeEntryMTGArena ,
+  :AnnexSentryEntryMTGArena ,
   :AnnihilatingGlareEntryMTGArena ,
+  :AtraxasSkitterfangEntryMTGArena ,
+  :BasilicaSkullbombEntryMTGArena ,
   :BladeOfSharedSoulsEntryMTGArena ,
   :BladegraftAspirantEntryMTGArena ,
+  :BlightbellyRatEntryMTGArena ,
   :BloatedContaminatorEntryMTGArena ,
+  :CarnivorousCanopyEntryMTGArena ,
   :CephalopodSentryEntryMTGArena ,
   :CinderslashRavagerEntryMTGArena ,
   :ContagiousVorracEntryMTGArena ,
   :CopperLonglegsEntryMTGArena ,
+  :CutthroatCenturionEntryMTGArena ,
   :DragonwingGliderEntryMTGArena ,
   :DuneMoverEntryMTGArena ,
   :DuressPhyrexiaAllWillBeOne92EntryMTGArena ,
@@ -1119,30 +1156,49 @@ account owns."""@en ;
   :EzuriStalkerOfSpheresEntryMTGArena ,
   :ForgehammerCenturionEntryMTGArena ,
   :FreeFromFleshEntryMTGArena ,
+  :FurnaceStriderEntryMTGArena ,
   :GitaxianAnatomistEntryMTGArena ,
   :GitaxianRaptorEntryMTGArena ,
   :GulpingScraptrapEntryMTGArena ,
+  :HazardousBlastEntryMTGArena ,
   :IchorSynthesizerEntryMTGArena ,
   :IchormoonGauntletEntryMTGArena ,
+  :JaceThePerfectedMindEntryMTGArena ,
   :KothFireOfResistanceEntryMTGArena ,
   :LeoninLightbringerEntryMTGArena ,
+  :MazesMantleEntryMTGArena ,
   :MeldwebStriderEntryMTGArena ,
+  :MesmerizingDoseEntryMTGArena ,
+  :MondrakGloryDominusEntryMTGArena ,
+  :MyrConvertEntryMTGArena ,
+  :NahiriTheUnforgivingEntryMTGArena ,
+  :NecrosquitoEntryMTGArena ,
+  :NimraiserPaladinEntryMTGArena ,
+  :OrthodoxyEnforcerEntryMTGArena ,
   :OssificationEntryMTGArena ,
   :PestilentSyphonerEntryMTGArena ,
   :PhyrexianAtlasEntryMTGArena ,
   :PlagueNurseEntryMTGArena ,
   :PlanarDisruptionEntryMTGArena ,
   :PredationStewardEntryMTGArena ,
+  :PrologueToPhyresisEntryMTGArena ,
+  :PropheticPrismEntryMTGArena ,
+  :ProstheticInjectorEntryMTGArena ,
   :RazorvergeThicketEntryMTGArena ,
   :RibskiffEntryMTGArena ,
   :SkrelvsHivePhyrexiaAllWillBeOne34EntryMTGArena ,
+  :StingingHivemasterEntryMTGArena ,
   :SurgicalSkullbombEntryMTGArena ,
   :TerramorphicExpansePhyrexiaAllWillBeOne261EntryMTGArena ,
   :TheAutonomousFurnaceEntryMTGArena ,
+  :TheHunterMazeEntryMTGArena ,
   :ThirstingRootsEntryMTGArena ,
   :ThrillOfPossibilityPhyrexiaAllWillBeOne151EntryMTGArena ,
   :ThrummingbirdPhyrexiaAllWillBeOne72EntryMTGArena ,
+  :TransplantTheoristEntryMTGArena ,
   :TyvarsStandEntryMTGArena ,
+  :UnnaturalRestorationEntryMTGArena ,
+  :VivisurgeonsInsightEntryMTGArena ,
   :VraskasFallEntryMTGArena ,
   :WhisperOfTheDrossEntryMTGArena ,
   :AkoumWarriorEntryMTGArena ,
@@ -1154,6 +1210,7 @@ account owns."""@en ;
   :GustOfWindPioneerMasters57EntryMTGArena ,
   :HeartPiercerManticoreEntryMTGArena ,
   :KhalniAmbushEntryMTGArena ,
+  :KiorasFollowerEntryMTGArena ,
   :MedomaiTheAgelessPioneerMasters233EntryMTGArena ,
   :OathOfChandraEntryMTGArena ,
   :PossessedSkaabEntryMTGArena ,
@@ -1166,6 +1223,7 @@ account owns."""@en ;
   :WindriderPatrolEntryMTGArena ,
   :ZendikarIncarnateEntryMTGArena ,
   :AzoriusGuildgateRavnicaAllegiance244EntryMTGArena ,
+  :SimicSignetRavnicaRemastered269EntryMTGArena ,
   :AcademicAscentEntryMTGArena ,
   :AeridKonstrariEntryMTGArena ,
   :AfterthoughtSentryEntryMTGArena ,
@@ -1382,12 +1440,15 @@ account owns."""@en ;
   :OwlinHistorianEntryMTGArena ,
   :ParadoxGardensEntryMTGArena ,
   :ParadoxSurveyorEntryMTGArena ,
+  :PlanarEngineeringEntryMTGArena ,
+  :PostmortemProfessorEntryMTGArena ,
   :PotionersTroveEntryMTGArena ,
   :ProcrastinateEntryMTGArena ,
   :ProctorsGazeEntryMTGArena ,
   :PterafractylEntryMTGArena ,
   :PursueThePastEntryMTGArena ,
   :QuandrixCharmEntryMTGArena ,
+  :RabidAttackEntryMTGArena ,
   :RapierWitEntryMTGArena ,
   :RunBehindEntryMTGArena ,
   :ScathingShadelockEntryMTGArena ,
@@ -1433,64 +1494,87 @@ account owns."""@en ;
   :WolfkinBondEntryMTGArena ,
   :ParallelLivesEntryMTGArena ,
   :CavalierOfDawnEntryMTGArena ,
+  :AndromedanAutomatonsEntryMTGArena ,
+  :AnthropologicalMissionEntryMTGArena ,
   :ArmusSkinOfEvilEntryMTGArena ,
   :AstuteTerraformerEntryMTGArena ,
   :AutomatedWarfareSystemEntryMTGArena ,
+  :BloodCryptEntryMTGArena ,
   :BoardingActionEntryMTGArena ,
   :CaptainJamesTKirkEntryMTGArena ,
   :CaptainsTutelageEntryMTGArena ,
   :CardassiaPrimeEntryMTGArena ,
+  :CetaceanOpsEntryMTGArena ,
   :ChaDIchInvestigatorEntryMTGArena ,
+  :ClassFShuttlecraftEntryMTGArena ,
   :CloisteredTelepathEntryMTGArena ,
   :ColdBloodedCrewEntryMTGArena ,
   :CollectiveDroneEntryMTGArena ,
+  :CommanderRaffiMusikerEntryMTGArena ,
+  :ConquestMissionStarTrek10EntryMTGArena ,
   :ConsiderThePrimeDirectiveEntryMTGArena ,
   :CulberAndStametsStarCrossedEntryMTGArena ,
   :CyberneticSpecialistEntryMTGArena ,
+  :D7BattleCruiserEntryMTGArena ,
   :DGhorBloodletterEntryMTGArena ,
   :DOT7RepairSquadEntryMTGArena ,
   :DVanaTendiOptimisticEnsignEntryMTGArena ,
+  :DaharMasterEntryMTGArena ,
   :DataNewLifeEntryMTGArena ,
   :DathonAndPicardAtElAdrelEntryMTGArena ,
+  :DeathIsIrrelevantEntryMTGArena ,
+  :DeepSpace9EntryMTGArena ,
   :DominionAssaultForceEntryMTGArena ,
   :DominionSaboteurEntryMTGArena ,
   :DominionSupervisorEntryMTGArena ,
   :DrBeverlyCrusherEntryMTGArena ,
+  :DrLeonardBonesMcCoyStarTrek197EntryMTGArena ,
   :DrMcCoySurlySurgeonEntryMTGArena ,
   :EmergencyMedicalHologramEntryMTGArena ,
   :EnergizeEntryMTGArena ,
   :EricaOrtegasPluckyPilotEntryMTGArena ,
+  :FederationFieldMedicEntryMTGArena ,
   :FederationOutpostEntryMTGArena ,
   :FederationProbeEntryMTGArena ,
+  :FerenginarEntryMTGArena ,
   :FinalFrontierEntryMTGArena ,
   :FirstContactEntryMTGArena ,
   :FreeBorgRevolutionariesEntryMTGArena ,
   :FugitiveListenerEntryMTGArena ,
   :GeorgiouTerranEmperorEntryMTGArena ,
   :GowronEagerForBattleEntryMTGArena ,
+  :GuidanceFailureEntryMTGArena ,
   :GulDukatColonialPrefectEntryMTGArena ,
   :HesDeadJimEntryMTGArena ,
   :HortaEntryMTGArena ,
   :HumpbackWhalesEntryMTGArena ,
+  :ImADoctorNotAEntryMTGArena ,
   :InfiniteDiversityEntryMTGArena ,
   :IsolinearProcessorEntryMTGArena ,
   :JadziaDaxLivingLegacyEntryMTGArena ,
+  :JakeSiskoWarCorrespondentEntryMTGArena ,
   :KhaaaaaaaaaaaannnEntryMTGArena ,
   :KhanVengefulHeartEntryMTGArena ,
   :LieutenantCommanderDataEntryMTGArena ,
   :LocutusTheOneWhoSpeaksEntryMTGArena ,
   :MakeItSoEntryMTGArena ,
   :MalfunctioningHolodeckEntryMTGArena ,
+  :MaroonedEntryMTGArena ,
+  :MelkotianAdjudicatorEntryMTGArena ,
   :MrSpockScienceOfficerEntryMTGArena ,
   :MugatoEntryMTGArena ,
   :MunitionsEnthusiastEntryMTGArena ,
   :OberthClassStarshipEntryMTGArena ,
   :ObsidianOrderOperativeEntryMTGArena ,
+  :OpenCommunicationsEntryMTGArena ,
   :OrganicAvulsionUnitEntryMTGArena ,
+  :OrionStarTrek288EntryMTGArena ,
   :OvergrownTombEntryMTGArena ,
   :PahWraithEntryMTGArena ,
   :PatternBufferPreservationEntryMTGArena ,
+  :PeaceInOurTimeEntryMTGArena ,
   :PerilsOfThePastEntryMTGArena ,
+  :PetSehlatEntryMTGArena ,
   :PicardLeadingByExampleEntryMTGArena ,
   :PlanetaryBombardmentEntryMTGArena ,
   :PlasmaCascadeEntryMTGArena ,
@@ -1499,6 +1583,7 @@ account owns."""@en ;
   :QonoSEntryMTGArena ,
   :RecklessImpulseEntryMTGArena ,
   :RedAlertEntryMTGArena ,
+  :RelentlessDrednokEntryMTGArena ,
   :RisaEntryMTGArena ,
   :RogueArtificialIntelligenceEntryMTGArena ,
   :RokTahkBuddingScientistEntryMTGArena ,
@@ -1506,6 +1591,7 @@ account owns."""@en ;
   :RomulusEntryMTGArena ,
   :RutherfordUpgradedEnsignEntryMTGArena ,
   :SaavikStoicStudentEntryMTGArena ,
+  :SarcophagusShipOfTheDeadEntryMTGArena ,
   :SaurianExplorerEntryMTGArena ,
   :SavvyProfiteerEntryMTGArena ,
   :SetPhasersToEntryMTGArena ,
@@ -1513,33 +1599,45 @@ account owns."""@en ;
   :ShieldsUpEntryMTGArena ,
   :ShuttleAceEntryMTGArena ,
   :SilicateSurveyorEntryMTGArena ,
+  :SpockAlwaysYourFriendEntryMTGArena ,
   :StarfleetSecurityEntryMTGArena ,
   :StarfleetSpannerJockeyEntryMTGArena ,
+  :StrayFromHistoryEntryMTGArena ,
   :SubcommanderTPolEntryMTGArena ,
   :SubspaceAnomalyEntryMTGArena ,
   :SuurokClassScienceVesselEntryMTGArena ,
   :SuusMahnaPractitionerEntryMTGArena ,
   :SylviaTillyJoyOfDiscoveryEntryMTGArena ,
   :SyndicateLiquidatorsEntryMTGArena ,
+  :TacticalOfficerEntryMTGArena ,
   :TalShiarAnalystEntryMTGArena ,
   :TalShiarOperativeEntryMTGArena ,
   :TargWranglerEntryMTGArena ,
   :TeaEarlGreyHotEntryMTGArena ,
+  :TellMeWhatYouSeeEntryMTGArena ,
   :TemporalConquerorEntryMTGArena ,
   :TenaciousDroneEntryMTGArena ,
   :TestOfConvictionEntryMTGArena ,
   :TestOfIdentityEntryMTGArena ,
+  :TheMeasureOfAManEntryMTGArena ,
   :TheNakedTimeEntryMTGArena ,
-  :TheresCoffeeInThatNebulaEntryMTGArena ,
+  :TheTravelerEntryMTGArena ,
+  :TheresCoffeeInThatNebulaStarTrek40EntryMTGArena ,
   :TricorderEntryMTGArena ,
+  :TroublingTribblesEntryMTGArena ,
   :USSEnterpriseAFreeSpiritEntryMTGArena ,
+  :UnaChinRileyNumberOneEntryMTGArena ,
   :UnexploredTerritoryEntryMTGArena ,
   :VGerTheIntruderEntryMTGArena ,
   :VashFreelanceArchaeologistEntryMTGArena ,
   :VengeanceMissionEntryMTGArena ,
   :VexingDroneEntryMTGArena ,
   :WarpCoreEntryMTGArena ,
+  :WillRikerFirstInTheFieldEntryMTGArena ,
+  :WorfHonorBoundWarriorEntryMTGArena ,
   :XenobotanistEntryMTGArena ,
+  :XindiSurveyorsEntryMTGArena ,
+  :YearOfHellEntryMTGArena ,
   :ZeroIncorporealSensateEntryMTGArena ,
   :PhyrexianTowerEntryMTGArena ,
   :BrokersHideoutEntryMTGArena ,
@@ -1549,10 +1647,11 @@ account owns."""@en ;
   :ObscuraStorefrontEntryMTGArena ,
   :SkybridgeTowersEntryMTGArena ,
   :CounterspellEntryMTGArena ,
-  :CultivateEntryMTGArena ,
+  :CultivateStrixhavenMysticalArchive51EntryMTGArena ,
   :GrowthSpiralStrixhavenMysticalArchive61EntryMTGArena ,
   :OptStrixhavenMysticalArchive19EntryMTGArena ,
   :SwordsToPlowsharesStrixhavenMysticalArchive10EntryMTGArena ,
+  :StrictProctorEntryMTGArena ,
   :AbzanDevoteeEntryMTGArena ,
   :AleshasLegacyEntryMTGArena ,
   :ArashinSunshieldEntryMTGArena ,
@@ -1604,6 +1703,7 @@ account owns."""@en ;
   :StormshriekFeralEntryMTGArena ,
   :StrategicBetrayalEntryMTGArena ,
   :ThornwoodFallsTarkirDragonstorm269EntryMTGArena ,
+  :UginEyeOfTheStormsEntryMTGArena ,
   :UndergrowthLeopardEntryMTGArena ,
   :UnendingWhisperEntryMTGArena ,
   :VeteranIceClimberEntryMTGArena ,
@@ -1613,6 +1713,7 @@ account owns."""@en ;
   :AmbushParatrooperEntryMTGArena ,
   :BlitzAutomatonEntryMTGArena ,
   :CitanulStalwartEntryMTGArena ,
+  :DemolitionFieldTheBrothersWar260EntryMTGArena ,
   :DisenchantTheBrothersWar6EntryMTGArena ,
   :DisfigureEntryMTGArena ,
   :DredgingClawEntryMTGArena ,
@@ -1635,6 +1736,7 @@ account owns."""@en ;
   :SiegeVeteranEntryMTGArena ,
   :SimianSimulacrumEntryMTGArena ,
   :SternLessonEntryMTGArena ,
+  :TocasiasDigSiteEntryMTGArena ,
   :TomakulScrapsmithEntryMTGArena ,
   :TowerWorkerEntryMTGArena ,
   :TyrantOfKherRidgesEntryMTGArena ,
@@ -1805,12 +1907,17 @@ account owns."""@en ;
   :DovinsVetoEntryMTGArena ,
   :EliteGuardmageEntryMTGArena ,
   :EvolutionSageWarOfTheSpark159EntryMTGArena ,
+  :FiremindVesselEntryMTGArena ,
   :FluxChannelerEntryMTGArena ,
   :GratefulApparitionEntryMTGArena ,
+  :KioraBehemothBeckonerEntryMTGArena ,
   :NarsetParterOfVeilsEntryMTGArena ,
+  :ParadiseDruidEntryMTGArena ,
+  :UginTheIneffableEntryMTGArena ,
   :AgathaOfTheVileCauldronEntryMTGArena ,
   :ArchiveDragonEntryMTGArena ,
   :ChancellorOfTalesEntryMTGArena ,
+  :CollectorsVaultEntryMTGArena ,
   :CoopedUpEntryMTGArena ,
   :CruelSomnophageEntryMTGArena ,
   :FlickACoinEntryMTGArena ,
@@ -3506,6 +3613,12 @@ account owns."""@en ;
     :entryCard :HeapedHarvest ;
     :quantity "1"^^xsd:positiveInteger .
 
+:HiddenGrottoEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :HiddenGrotto ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :JunkbladeBruiserEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -3552,6 +3665,12 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :OsteomancerAdept ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:PersistentMarshstalkerEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :PersistentMarshstalker ;
     :quantity "1"^^xsd:positiveInteger .
 
 :PileatedProvisionerEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -3692,6 +3811,12 @@ account owns."""@en ;
     :entryCard :MeanderingRiver ;
     :quantity "1"^^xsd:positiveInteger .
 
+:ReliquaryTowerCoreSet2019254EntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :ReliquaryTowerCoreSet2019254 ;
+    :quantity "1"^^xsd:positiveInteger .
+
 # --- sets/CoreSet2020.ttl ---
 
 :BrinebornCutthroatCoreSet202050EntryMTGArena rdf:type owl:NamedIndividual ,
@@ -3723,6 +3848,12 @@ account owns."""@en ;
     :inCollection :MTGArenaCollection ;
     :entryCard :EvolvingWildsCoreSet2020246 ;
     :quantity "4"^^xsd:positiveInteger .
+
+:ManifoldKeyCoreSet2020230EntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :ManifoldKeyCoreSet2020230 ;
+    :quantity "1"^^xsd:positiveInteger .
 
 :TakeVengeanceEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -3772,6 +3903,12 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :LoftyDenial ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:PalladiumMyrCoreSet2021234EntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :PalladiumMyrCoreSet2021234 ;
     :quantity "1"^^xsd:positiveInteger .
 
 :RuggedHighlandsCoreSet2021249EntryMTGArena rdf:type owl:NamedIndividual ,
@@ -3824,6 +3961,12 @@ account owns."""@en ;
 
 # --- sets/Dominaria.ttl ---
 
+:JhoirasFamiliarDominaria220EntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :JhoirasFamiliarDominaria220 ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :LyraDawnbringerDominaria26EntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -3842,6 +3985,12 @@ account owns."""@en ;
     :entryCard :SealAway ;
     :quantity "1"^^xsd:positiveInteger .
 
+:ZhalfirinVoidEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :ZhalfirinVoid ;
+    :quantity "1"^^xsd:positiveInteger .
+
 # --- sets/DominariaUnited.ttl ---
 
 :AetherChannelerEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -3855,6 +4004,12 @@ account owns."""@en ;
     :inCollection :MTGArenaCollection ;
     :entryCard :BrokenWingsDominariaUnited157 ;
     :quantity "2"^^xsd:positiveInteger .
+
+:CrystalGrottoEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :CrystalGrotto ;
+    :quantity "1"^^xsd:positiveInteger .
 
 :DragonWhelpEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -3904,6 +4059,12 @@ account owns."""@en ;
     :entryCard :RagefireHellkite ;
     :quantity "1"^^xsd:positiveInteger .
 
+:RelicOfLegendsEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :RelicOfLegends ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :SamiteHerbalistEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -3947,6 +4108,12 @@ account owns."""@en ;
     :inCollection :MTGArenaCollection ;
     :entryCard :BleedingWoods ;
     :quantity "2"^^xsd:positiveInteger .
+
+:BreakDownTheDoorEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :BreakDownTheDoor ;
+    :quantity "1"^^xsd:positiveInteger .
 
 :CacklingSlasherEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -4286,6 +4453,12 @@ account owns."""@en ;
     :entryCard :FullBore ;
     :quantity "1"^^xsd:positiveInteger .
 
+:GlacierGodmawEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :GlacierGodmaw ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :GodlessShrineEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -4586,10 +4759,10 @@ account owns."""@en ;
 
 # --- sets/GuildsOfRavnica.ttl ---
 
-:TempleGardenEntryMTGArena rdf:type owl:NamedIndividual ,
+:TempleGardenGuildsOfRavnica258EntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
-    :entryCard :TempleGarden ;
+    :entryCard :TempleGardenGuildsOfRavnica258 ;
     :quantity "4"^^xsd:positiveInteger .
 
 # --- sets/HistoricAnthology1.ttl ---
@@ -4644,6 +4817,12 @@ account owns."""@en ;
     :entryCard :WayfarersBaubleHistoricAnthology719 ;
     :quantity "1"^^xsd:positiveInteger .
 
+:WornPowerstoneHistoricAnthology718EntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :WornPowerstoneHistoricAnthology718 ;
+    :quantity "1"^^xsd:positiveInteger .
+
 # --- sets/IkoriaLairOfBehemoths.ttl ---
 
 :GustOfWindIkoriaLairOfBehemoths54EntryMTGArena rdf:type owl:NamedIndividual ,
@@ -4665,6 +4844,12 @@ account owns."""@en ;
     :quantity "1"^^xsd:positiveInteger .
 
 # --- sets/InnistradCrimsonVow.ttl ---
+
+:HonoredHeirloomEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :HonoredHeirloom ;
+    :quantity "1"^^xsd:positiveInteger .
 
 :VoiceOfTheBlessedEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -4691,6 +4876,12 @@ account owns."""@en ;
     :inCollection :MTGArenaCollection ;
     :entryCard :LunarchVeteranInnistradMidnightHunt27 ;
     :quantity "4"^^xsd:positiveInteger .
+
+:MoonsilverKeyEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :MoonsilverKey ;
+    :quantity "1"^^xsd:positiveInteger .
 
 :NebelgastIntruderEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -4726,6 +4917,12 @@ account owns."""@en ;
     :entryCard :AngelicEdict ;
     :quantity "1"^^xsd:positiveInteger .
 
+:BuriedRuinJumpstart491EntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :BuriedRuinJumpstart491 ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :ChartACourseJumpstart142EntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -4742,6 +4939,18 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :ExquisiteBloodJumpstart231 ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:GuardianIdolEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :GuardianIdol ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:HedronArchiveJumpstart468EntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :HedronArchiveJumpstart468 ;
     :quantity "1"^^xsd:positiveInteger .
 
 :LawmagesBindingEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -4812,6 +5021,12 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :CloudblazerKaladeshRemastered189 ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:FoundryInspectorKaladeshRemastered241EntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :FoundryInspectorKaladeshRemastered241 ;
     :quantity "1"^^xsd:positiveInteger .
 
 :FumigateKaladeshRemastered19EntryMTGArena rdf:type owl:NamedIndividual ,
@@ -5012,6 +5227,14 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :WindsweptHeath ;
+    :quantity "1"^^xsd:positiveInteger .
+
+# --- sets/Lorwyn.ttl ---
+
+:SpringleafDrumEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :SpringleafDrum ;
     :quantity "1"^^xsd:positiveInteger .
 
 # --- sets/LorwynEclipsed.ttl ---
@@ -5554,6 +5777,12 @@ account owns."""@en ;
     :entryCard :PuPuUFO ;
     :quantity "1"^^xsd:positiveInteger .
 
+:RingOfTheLuciiEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :RingOfTheLucii ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :ShamblingCiethEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -5680,7 +5909,7 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :ArcaneEpiphany ;
-    :quantity "2"^^xsd:positiveInteger .
+    :quantity "3"^^xsd:positiveInteger .
 
 :ArcanisTheOmnipotentEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -5956,7 +6185,7 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :DrakeHatcher ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
 
 :DreadwingScavengerEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -6042,6 +6271,12 @@ account owns."""@en ;
     :entryCard :ExclusionMage ;
     :quantity "3"^^xsd:positiveInteger .
 
+:ExpeditionMapEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :ExpeditionMap ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :FaebloomTrickEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -6106,7 +6341,7 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :GarruksUprising ;
-    :quantity "2"^^xsd:positiveInteger .
+    :quantity "3"^^xsd:positiveInteger .
 
 :GenesisWaveEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -6418,7 +6653,7 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :NessianHornbeetle ;
-    :quantity "3"^^xsd:positiveInteger .
+    :quantity "4"^^xsd:positiveInteger .
 
 :NivMizzetVisionaryEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -7680,6 +7915,14 @@ account owns."""@en ;
     :entryCard :WiccanRisingMagician ;
     :quantity "1"^^xsd:positiveInteger .
 
+# --- sets/ModernHorizons.ttl ---
+
+:TalismanOfCuriosityModernHorizons232EntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :TalismanOfCuriosityModernHorizons232 ;
+    :quantity "1"^^xsd:positiveInteger .
+
 # --- sets/ModernHorizons3.ttl ---
 
 :BaskingBroodscaleEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -7722,6 +7965,12 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :GalvanicDischarge ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:GlaringFleshrakerEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :GlaringFleshraker ;
     :quantity "1"^^xsd:positiveInteger .
 
 :HexgoldSlithEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -7772,6 +8021,12 @@ account owns."""@en ;
     :entryCard :SneakySnacker ;
     :quantity "1"^^xsd:positiveInteger .
 
+:SolarTransformerModernHorizons3211EntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :SolarTransformerModernHorizons3211 ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :TheHungerTideRisesEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -7788,6 +8043,18 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :TwistedRiddlekeeper ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:UlamogTheDefilerEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :UlamogTheDefiler ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:UrzasCaveEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :UrzasCave ;
     :quantity "1"^^xsd:positiveInteger .
 
 :VexingBaubleEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -7918,6 +8185,12 @@ account owns."""@en ;
     :entryCard :Galvanize ;
     :quantity "1"^^xsd:positiveInteger .
 
+:GetALegUpEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :GetALegUp ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :GoblinMaskmakerEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -8046,6 +8319,12 @@ account owns."""@en ;
 
 # --- sets/OutlawsOfThunderJunction.ttl ---
 
+:AridArchwayEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :AridArchway ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :ArmoredArmadilloEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -8130,6 +8409,12 @@ account owns."""@en ;
     :entryCard :HolyCow ;
     :quantity "1"^^xsd:positiveInteger .
 
+:MakeYourOwnLuckEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :MakeYourOwnLuck ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :MineRaiderEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -8170,6 +8455,12 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :ScalestormSummoner ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:ServantOfTheStingerEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :ServantOfTheStinger ;
     :quantity "1"^^xsd:positiveInteger .
 
 :SlickshotVaultBusterEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -8254,10 +8545,34 @@ account owns."""@en ;
 
 # --- sets/PhyrexiaAllWillBeOne.ttl ---
 
+:AmbulatoryEdificeEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :AmbulatoryEdifice ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:AnnexSentryEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :AnnexSentry ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :AnnihilatingGlareEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :AnnihilatingGlare ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:AtraxasSkitterfangEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :AtraxasSkitterfang ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:BasilicaSkullbombEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :BasilicaSkullbomb ;
     :quantity "1"^^xsd:positiveInteger .
 
 :BladeOfSharedSoulsEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -8270,12 +8585,24 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :BladegraftAspirant ;
+    :quantity "2"^^xsd:positiveInteger .
+
+:BlightbellyRatEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :BlightbellyRat ;
     :quantity "1"^^xsd:positiveInteger .
 
 :BloatedContaminatorEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :BloatedContaminator ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:CarnivorousCanopyEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :CarnivorousCanopy ;
     :quantity "1"^^xsd:positiveInteger .
 
 :CephalopodSentryEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -8300,6 +8627,12 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :CopperLonglegs ;
+    :quantity "2"^^xsd:positiveInteger .
+
+:CutthroatCenturionEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :CutthroatCenturion ;
     :quantity "1"^^xsd:positiveInteger .
 
 :DragonwingGliderEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -8324,7 +8657,7 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :EscapedExperiment ;
-    :quantity "2"^^xsd:positiveInteger .
+    :quantity "3"^^xsd:positiveInteger .
 
 :ExpandTheSphereEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -8356,6 +8689,12 @@ account owns."""@en ;
     :entryCard :FreeFromFlesh ;
     :quantity "1"^^xsd:positiveInteger .
 
+:FurnaceStriderEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :FurnaceStrider ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :GitaxianAnatomistEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -8374,6 +8713,12 @@ account owns."""@en ;
     :entryCard :GulpingScraptrap ;
     :quantity "1"^^xsd:positiveInteger .
 
+:HazardousBlastEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :HazardousBlast ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :IchorSynthesizerEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -8384,6 +8729,12 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :IchormoonGauntlet ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:JaceThePerfectedMindEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :JaceThePerfectedMind ;
     :quantity "1"^^xsd:positiveInteger .
 
 :KothFireOfResistanceEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -8398,10 +8749,58 @@ account owns."""@en ;
     :entryCard :LeoninLightbringer ;
     :quantity "1"^^xsd:positiveInteger .
 
+:MazesMantleEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :MazesMantle ;
+    :quantity "2"^^xsd:positiveInteger .
+
 :MeldwebStriderEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :MeldwebStrider ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:MesmerizingDoseEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :MesmerizingDose ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:MondrakGloryDominusEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :MondrakGloryDominus ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:MyrConvertEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :MyrConvert ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:NahiriTheUnforgivingEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :NahiriTheUnforgiving ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:NecrosquitoEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :Necrosquito ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:NimraiserPaladinEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :NimraiserPaladin ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:OrthodoxyEnforcerEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :OrthodoxyEnforcer ;
     :quantity "1"^^xsd:positiveInteger .
 
 :OssificationEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -8432,12 +8831,30 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :PlanarDisruption ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
 
 :PredationStewardEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :PredationSteward ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:PrologueToPhyresisEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :PrologueToPhyresis ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:PropheticPrismEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :PropheticPrism ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:ProstheticInjectorEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :ProstheticInjector ;
     :quantity "1"^^xsd:positiveInteger .
 
 :RazorvergeThicketEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -8450,12 +8867,18 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :Ribskiff ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
 
 :SkrelvsHivePhyrexiaAllWillBeOne34EntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :SkrelvsHivePhyrexiaAllWillBeOne34 ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:StingingHivemasterEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :StingingHivemaster ;
     :quantity "1"^^xsd:positiveInteger .
 
 :SurgicalSkullbombEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -8468,7 +8891,7 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :TerramorphicExpansePhyrexiaAllWillBeOne261 ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "3"^^xsd:positiveInteger .
 
 :TheAutonomousFurnaceEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -8476,17 +8899,23 @@ account owns."""@en ;
     :entryCard :TheAutonomousFurnace ;
     :quantity "1"^^xsd:positiveInteger .
 
+:TheHunterMazeEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :TheHunterMaze ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :ThirstingRootsEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :ThirstingRoots ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
 
 :ThrillOfPossibilityPhyrexiaAllWillBeOne151EntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :ThrillOfPossibilityPhyrexiaAllWillBeOne151 ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
 
 :ThrummingbirdPhyrexiaAllWillBeOne72EntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -8494,10 +8923,28 @@ account owns."""@en ;
     :entryCard :ThrummingbirdPhyrexiaAllWillBeOne72 ;
     :quantity "1"^^xsd:positiveInteger .
 
+:TransplantTheoristEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :TransplantTheorist ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :TyvarsStandEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :TyvarsStand ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:UnnaturalRestorationEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :UnnaturalRestoration ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:VivisurgeonsInsightEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :VivisurgeonsInsight ;
     :quantity "1"^^xsd:positiveInteger .
 
 :VraskasFallEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -8566,6 +9013,12 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :KhalniAmbush ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:KiorasFollowerEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :KiorasFollower ;
     :quantity "1"^^xsd:positiveInteger .
 
 :MedomaiTheAgelessPioneerMasters233EntryMTGArena rdf:type owl:NamedIndividual ,
@@ -8640,6 +9093,14 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :AzoriusGuildgateRavnicaAllegiance244 ;
+    :quantity "1"^^xsd:positiveInteger .
+
+# --- sets/RavnicaRemastered.ttl ---
+
+:SimicSignetRavnicaRemastered269EntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :SimicSignetRavnicaRemastered269 ;
     :quantity "1"^^xsd:positiveInteger .
 
 # --- sets/RealityFracture.ttl ---
@@ -9674,7 +10135,7 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :VigorbloomCharm ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
 
 :VigorbloomVanguardEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -9942,6 +10403,18 @@ account owns."""@en ;
     :entryCard :ParadoxSurveyor ;
     :quantity "1"^^xsd:positiveInteger .
 
+:PlanarEngineeringEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :PlanarEngineering ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:PostmortemProfessorEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :PostmortemProfessor ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :PotionersTroveEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -9977,6 +10450,12 @@ account owns."""@en ;
     :inCollection :MTGArenaCollection ;
     :entryCard :QuandrixCharm ;
     :quantity "2"^^xsd:positiveInteger .
+
+:RabidAttackEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :RabidAttack ;
+    :quantity "1"^^xsd:positiveInteger .
 
 :RapierWitEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -10042,7 +10521,7 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :TranscendentArchaic ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
 
 :UlnaAlleyShopkeepEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -10260,6 +10739,18 @@ account owns."""@en ;
 
 # --- sets/StarTrek.ttl ---
 
+:AndromedanAutomatonsEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :AndromedanAutomatons ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:AnthropologicalMissionEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :AnthropologicalMission ;
+    :quantity "2"^^xsd:positiveInteger .
+
 :ArmusSkinOfEvilEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -10278,11 +10769,17 @@ account owns."""@en ;
     :entryCard :AutomatedWarfareSystem ;
     :quantity "1"^^xsd:positiveInteger .
 
+:BloodCryptEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :BloodCrypt ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :BoardingActionEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :BoardingAction ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
 
 :CaptainJamesTKirkEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -10294,12 +10791,18 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :CaptainsTutelage ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "3"^^xsd:positiveInteger .
 
 :CardassiaPrimeEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :CardassiaPrime ;
+    :quantity "2"^^xsd:positiveInteger .
+
+:CetaceanOpsEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :CetaceanOps ;
     :quantity "1"^^xsd:positiveInteger .
 
 :ChaDIchInvestigatorEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -10308,11 +10811,17 @@ account owns."""@en ;
     :entryCard :ChaDIchInvestigator ;
     :quantity "2"^^xsd:positiveInteger .
 
+:ClassFShuttlecraftEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :ClassFShuttlecraft ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :CloisteredTelepathEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :CloisteredTelepath ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
 
 :ColdBloodedCrewEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -10324,6 +10833,18 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :CollectiveDrone ;
+    :quantity "3"^^xsd:positiveInteger .
+
+:CommanderRaffiMusikerEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :CommanderRaffiMusiker ;
+    :quantity "2"^^xsd:positiveInteger .
+
+:ConquestMissionStarTrek10EntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :ConquestMissionStarTrek10 ;
     :quantity "1"^^xsd:positiveInteger .
 
 :ConsiderThePrimeDirectiveEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -10344,6 +10865,12 @@ account owns."""@en ;
     :entryCard :CyberneticSpecialist ;
     :quantity "1"^^xsd:positiveInteger .
 
+:D7BattleCruiserEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :D7BattleCruiser ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :DGhorBloodletterEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -10362,6 +10889,12 @@ account owns."""@en ;
     :entryCard :DVanaTendiOptimisticEnsign ;
     :quantity "1"^^xsd:positiveInteger .
 
+:DaharMasterEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :DaharMaster ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :DataNewLifeEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -10372,6 +10905,18 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :DathonAndPicardAtElAdrel ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:DeathIsIrrelevantEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :DeathIsIrrelevant ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:DeepSpace9EntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :DeepSpace9 ;
     :quantity "1"^^xsd:positiveInteger .
 
 :DominionAssaultForceEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -10398,17 +10943,23 @@ account owns."""@en ;
     :entryCard :DrBeverlyCrusher ;
     :quantity "1"^^xsd:positiveInteger .
 
+:DrLeonardBonesMcCoyStarTrek197EntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :DrLeonardBonesMcCoyStarTrek197 ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :DrMcCoySurlySurgeonEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :DrMcCoySurlySurgeon ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "3"^^xsd:positiveInteger .
 
 :EmergencyMedicalHologramEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :EmergencyMedicalHologram ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
 
 :EnergizeEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -10422,6 +10973,12 @@ account owns."""@en ;
     :entryCard :EricaOrtegasPluckyPilot ;
     :quantity "1"^^xsd:positiveInteger .
 
+:FederationFieldMedicEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :FederationFieldMedic ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :FederationOutpostEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -10432,25 +10989,31 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :FederationProbe ;
+    :quantity "2"^^xsd:positiveInteger .
+
+:FerenginarEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :Ferenginar ;
     :quantity "1"^^xsd:positiveInteger .
 
 :FinalFrontierEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :FinalFrontier ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
 
 :FirstContactEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :FirstContact ;
-    :quantity "2"^^xsd:positiveInteger .
+    :quantity "4"^^xsd:positiveInteger .
 
 :FreeBorgRevolutionariesEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :FreeBorgRevolutionaries ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
 
 :FugitiveListenerEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -10462,13 +11025,19 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :GeorgiouTerranEmperor ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
 
 :GowronEagerForBattleEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :GowronEagerForBattle ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
+
+:GuidanceFailureEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :GuidanceFailure ;
+    :quantity "2"^^xsd:positiveInteger .
 
 :GulDukatColonialPrefectEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -10486,13 +11055,19 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :Horta ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
 
 :HumpbackWhalesEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :HumpbackWhales ;
     :quantity "4"^^xsd:positiveInteger .
+
+:ImADoctorNotAEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :ImADoctorNotA ;
+    :quantity "3"^^xsd:positiveInteger .
 
 :InfiniteDiversityEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -10510,6 +11085,12 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :JadziaDaxLivingLegacy ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:JakeSiskoWarCorrespondentEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :JakeSiskoWarCorrespondent ;
     :quantity "1"^^xsd:positiveInteger .
 
 :KhaaaaaaaaaaaannnEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -10548,6 +11129,18 @@ account owns."""@en ;
     :entryCard :MalfunctioningHolodeck ;
     :quantity "1"^^xsd:positiveInteger .
 
+:MaroonedEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :Marooned ;
+    :quantity "2"^^xsd:positiveInteger .
+
+:MelkotianAdjudicatorEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :MelkotianAdjudicator ;
+    :quantity "2"^^xsd:positiveInteger .
+
 :MrSpockScienceOfficerEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -10576,13 +11169,25 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :ObsidianOrderOperative ;
+    :quantity "2"^^xsd:positiveInteger .
+
+:OpenCommunicationsEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :OpenCommunications ;
     :quantity "1"^^xsd:positiveInteger .
 
 :OrganicAvulsionUnitEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :OrganicAvulsionUnit ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
+
+:OrionStarTrek288EntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :OrionStarTrek288 ;
+    :quantity "2"^^xsd:positiveInteger .
 
 :OvergrownTombEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -10600,13 +11205,25 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :PatternBufferPreservation ;
-    :quantity "3"^^xsd:positiveInteger .
+    :quantity "4"^^xsd:positiveInteger .
+
+:PeaceInOurTimeEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :PeaceInOurTime ;
+    :quantity "1"^^xsd:positiveInteger .
 
 :PerilsOfThePastEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :PerilsOfThePast ;
-    :quantity "2"^^xsd:positiveInteger .
+    :quantity "3"^^xsd:positiveInteger .
+
+:PetSehlatEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :PetSehlat ;
+    :quantity "1"^^xsd:positiveInteger .
 
 :PicardLeadingByExampleEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -10636,7 +11253,7 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :PureEnergy ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
 
 :QonoSEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -10648,7 +11265,7 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :RecklessImpulse ;
-    :quantity "3"^^xsd:positiveInteger .
+    :quantity "4"^^xsd:positiveInteger .
 
 :RedAlertEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -10656,11 +11273,17 @@ account owns."""@en ;
     :entryCard :RedAlert ;
     :quantity "1"^^xsd:positiveInteger .
 
+:RelentlessDrednokEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :RelentlessDrednok ;
+    :quantity "2"^^xsd:positiveInteger .
+
 :RisaEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :Risa ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
 
 :RogueArtificialIntelligenceEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -10678,7 +11301,7 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :RomulanBirdOfPrey ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
 
 :RomulusEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -10698,11 +11321,17 @@ account owns."""@en ;
     :entryCard :SaavikStoicStudent ;
     :quantity "1"^^xsd:positiveInteger .
 
+:SarcophagusShipOfTheDeadEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :SarcophagusShipOfTheDead ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :SaurianExplorerEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :SaurianExplorer ;
-    :quantity "2"^^xsd:positiveInteger .
+    :quantity "3"^^xsd:positiveInteger .
 
 :SavvyProfiteerEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -10740,6 +11369,12 @@ account owns."""@en ;
     :entryCard :SilicateSurveyor ;
     :quantity "2"^^xsd:positiveInteger .
 
+:SpockAlwaysYourFriendEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :SpockAlwaysYourFriend ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :StarfleetSecurityEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -10751,6 +11386,12 @@ account owns."""@en ;
     :inCollection :MTGArenaCollection ;
     :entryCard :StarfleetSpannerJockey ;
     :quantity "2"^^xsd:positiveInteger .
+
+:StrayFromHistoryEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :StrayFromHistory ;
+    :quantity "1"^^xsd:positiveInteger .
 
 :SubcommanderTPolEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -10788,6 +11429,12 @@ account owns."""@en ;
     :entryCard :SyndicateLiquidators ;
     :quantity "1"^^xsd:positiveInteger .
 
+:TacticalOfficerEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :TacticalOfficer ;
+    :quantity "3"^^xsd:positiveInteger .
+
 :TalShiarAnalystEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -10812,11 +11459,17 @@ account owns."""@en ;
     :entryCard :TeaEarlGreyHot ;
     :quantity "1"^^xsd:positiveInteger .
 
+:TellMeWhatYouSeeEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :TellMeWhatYouSee ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :TemporalConquerorEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :TemporalConqueror ;
-    :quantity "3"^^xsd:positiveInteger .
+    :quantity "4"^^xsd:positiveInteger .
 
 :TenaciousDroneEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -10836,16 +11489,28 @@ account owns."""@en ;
     :entryCard :TestOfIdentity ;
     :quantity "1"^^xsd:positiveInteger .
 
+:TheMeasureOfAManEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :TheMeasureOfAMan ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :TheNakedTimeEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :TheNakedTime ;
     :quantity "1"^^xsd:positiveInteger .
 
-:TheresCoffeeInThatNebulaEntryMTGArena rdf:type owl:NamedIndividual ,
+:TheTravelerEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
-    :entryCard :TheresCoffeeInThatNebula ;
+    :entryCard :TheTraveler ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:TheresCoffeeInThatNebulaStarTrek40EntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :TheresCoffeeInThatNebulaStarTrek40 ;
     :quantity "1"^^xsd:positiveInteger .
 
 :TricorderEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -10854,17 +11519,29 @@ account owns."""@en ;
     :entryCard :Tricorder ;
     :quantity "1"^^xsd:positiveInteger .
 
+:TroublingTribblesEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :TroublingTribbles ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :USSEnterpriseAFreeSpiritEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :USSEnterpriseAFreeSpirit ;
     :quantity "1"^^xsd:positiveInteger .
 
+:UnaChinRileyNumberOneEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :UnaChinRileyNumberOne ;
+    :quantity "3"^^xsd:positiveInteger .
+
 :UnexploredTerritoryEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :UnexploredTerritory ;
-    :quantity "2"^^xsd:positiveInteger .
+    :quantity "4"^^xsd:positiveInteger .
 
 :VGerTheIntruderEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
@@ -10896,10 +11573,34 @@ account owns."""@en ;
     :entryCard :WarpCore ;
     :quantity "3"^^xsd:positiveInteger .
 
+:WillRikerFirstInTheFieldEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :WillRikerFirstInTheField ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:WorfHonorBoundWarriorEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :WorfHonorBoundWarrior ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :XenobotanistEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :Xenobotanist ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:XindiSurveyorsEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :XindiSurveyors ;
+    :quantity "2"^^xsd:positiveInteger .
+
+:YearOfHellEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :YearOfHell ;
     :quantity "1"^^xsd:positiveInteger .
 
 :ZeroIncorporealSensateEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -10962,10 +11663,10 @@ account owns."""@en ;
     :entryCard :Counterspell ;
     :quantity "1"^^xsd:positiveInteger .
 
-:CultivateEntryMTGArena rdf:type owl:NamedIndividual ,
+:CultivateStrixhavenMysticalArchive51EntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
-    :entryCard :Cultivate ;
+    :entryCard :CultivateStrixhavenMysticalArchive51 ;
     :quantity "1"^^xsd:positiveInteger .
 
 :GrowthSpiralStrixhavenMysticalArchive61EntryMTGArena rdf:type owl:NamedIndividual ,
@@ -10985,6 +11686,14 @@ account owns."""@en ;
     :inCollection :MTGArenaCollection ;
     :entryCard :SwordsToPlowsharesStrixhavenMysticalArchive10 ;
     :quantity "1"^^xsd:positiveInteger .
+
+# --- sets/StrixhavenSchoolOfMages.ttl ---
+
+:StrictProctorEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :StrictProctor ;
+    :quantity "2"^^xsd:positiveInteger .
 
 # --- sets/TarkirDragonstorm.ttl ---
 
@@ -11294,6 +12003,12 @@ account owns."""@en ;
     :entryCard :ThornwoodFallsTarkirDragonstorm269 ;
     :quantity "1"^^xsd:positiveInteger .
 
+:UginEyeOfTheStormsEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :UginEyeOfTheStorms ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :UndergrowthLeopardEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -11348,6 +12063,12 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :CitanulStalwart ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:DemolitionFieldTheBrothersWar260EntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :DemolitionFieldTheBrothersWar260 ;
     :quantity "1"^^xsd:positiveInteger .
 
 :DisenchantTheBrothersWar6EntryMTGArena rdf:type owl:NamedIndividual ,
@@ -11480,6 +12201,12 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :SternLesson ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:TocasiasDigSiteEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :TocasiasDigSite ;
     :quantity "1"^^xsd:positiveInteger .
 
 :TomakulScrapsmithEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -12518,6 +13245,12 @@ account owns."""@en ;
     :entryCard :EvolutionSageWarOfTheSpark159 ;
     :quantity "1"^^xsd:positiveInteger .
 
+:FiremindVesselEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :FiremindVessel ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :FluxChannelerEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
@@ -12530,10 +13263,28 @@ account owns."""@en ;
     :entryCard :GratefulApparition ;
     :quantity "1"^^xsd:positiveInteger .
 
+:KioraBehemothBeckonerEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :KioraBehemothBeckoner ;
+    :quantity "1"^^xsd:positiveInteger .
+
 :NarsetParterOfVeilsEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :NarsetParterOfVeils ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:ParadiseDruidEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :ParadiseDruid ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:UginTheIneffableEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :UginTheIneffable ;
     :quantity "1"^^xsd:positiveInteger .
 
 # --- sets/WildsOfEldraine.ttl ---
@@ -12554,6 +13305,12 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :ChancellorOfTales ;
+    :quantity "1"^^xsd:positiveInteger .
+
+:CollectorsVaultEntryMTGArena rdf:type owl:NamedIndividual ,
+                  :CollectionEntry ;
+    :inCollection :MTGArenaCollection ;
+    :entryCard :CollectorsVault ;
     :quantity "1"^^xsd:positiveInteger .
 
 :CoopedUpEntryMTGArena rdf:type owl:NamedIndividual ,
@@ -12674,7 +13431,7 @@ account owns."""@en ;
                   :CollectionEntry ;
     :inCollection :MTGArenaCollection ;
     :entryCard :SolitarySanctuary ;
-    :quantity "1"^^xsd:positiveInteger .
+    :quantity "2"^^xsd:positiveInteger .
 
 :SpellscornCovenEntryMTGArena rdf:type owl:NamedIndividual ,
                   :CollectionEntry ;
