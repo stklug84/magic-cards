@@ -400,6 +400,11 @@ def cmd_pull(args: argparse.Namespace) -> int:
         f"Moxfield lists {counted(len(rows), 'row')}: {len(paper)} located in "
         f"paper, {len(arena)} on MTG Arena",
     )
+    if moxfield.totals_are_partial(pages):
+        say(
+            "note: Moxfield marks its totals as partial: the rows read were held "
+            "to its count of rows, the copies to nothing",
+        )
     _refuse_digital_paper(paper)
     snapshot = render.build_snapshot(paper)
     say("", *render.summary_lines(snapshot), *_price_note_lines(snapshot))

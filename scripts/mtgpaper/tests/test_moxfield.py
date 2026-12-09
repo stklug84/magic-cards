@@ -471,6 +471,20 @@ class CollectTests(unittest.TestCase):
             self.assertIn("the pages held 3 rows and 9 copies", str(caught.exception))
             self.assertIn("changed while it was read", str(caught.exception))
 
+    def test_partial_totals_hold_the_rows_only(self) -> None:
+        """Where Moxfield marks its totals as partial, the copies are not checked."""
+        answers = pages_of(list(self.ROWS))
+        answers[-1]["meta"].update(totalOverall=1, areTotalsPartial=True)
+        pages = self._pages(answers)
+        self.assertTrue(moxfield.totals_are_partial(pages))
+        self.assertEqual(len(moxfield.collect(pages)), 3)
+        answers[-1]["meta"].update(totalResults=4)  # a row short still stops
+        with self.assertRaises(SystemExit):
+            moxfield.collect(self._pages(answers))
+        whole = self._pages(pages_of(list(self.ROWS)))
+        self.assertFalse(moxfield.totals_are_partial(whole))
+        self.assertFalse(moxfield.totals_are_partial([]))
+
     def test_a_response_without_totals_is_a_format_error(self) -> None:
         """No count to check against is a changed response."""
         answers = pages_of(list(self.ROWS))

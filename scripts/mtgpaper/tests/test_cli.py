@@ -324,6 +324,15 @@ class PullTests(unittest.TestCase):
         self.assertIn("no arena-collection.moxfield.csv in", printed)
         self.assertNotIn("signed", printed)  # a note's text is not printed
 
+    def test_partial_totals_are_said(self) -> None:
+        """The pull says when Moxfield's count of copies could not be used."""
+        page = _collection()
+        page.answers[-1]["meta"].update(totalOverall=1, areTotalsPartial=True)
+        with tempfile.TemporaryDirectory() as tmp:
+            status, printed = _pull(page, Path(tmp), "--dry-run")
+        self.assertEqual(status, 0)
+        self.assertIn("note: Moxfield marks its totals as partial", printed)
+
     def test_dry_run_writes_nothing(self) -> None:
         """--dry-run reads and reports, and leaves the directory alone."""
         with tempfile.TemporaryDirectory() as tmp:

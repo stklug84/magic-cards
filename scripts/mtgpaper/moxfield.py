@@ -755,13 +755,23 @@ def _elsewhere(strangers: dict[str, list[str]]) -> str:
     )
 
 
+def totals_are_partial(pages: list[RowPage]) -> bool:
+    """Tell whether Moxfield marks the totals of its response as partial.
+
+    The response then counts its rows, which the paging rests on, but its
+    number of copies may not cover the whole collection.
+    """
+    return bool(pages) and pages[-1].meta.get("areTotalsPartial") is True
+
+
 def collect(pages: list[RowPage]) -> list[Owned]:
     """Return every row of the collection once, in the tool's own words.
 
     The pages must hold exactly the rows and copies Moxfield counts: a row
     that moved from one page to the next while the collection was read is
     kept once, and a missing one stops the run. So does a row located
-    somewhere else than in paper or on MTG Arena.
+    somewhere else than in paper or on MTG Arena. Where Moxfield marks its
+    totals as partial (totals_are_partial), only the rows are held to them.
     """
     rows: dict[str, Owned] = {}
     strangers: dict[str, list[str]] = {}
@@ -788,7 +798,8 @@ def collect(pages: list[RowPage]) -> list[Owned]:
         msg = "the response counts neither its rows (totalResults) nor its copies"
         raise CollectionFormatError(msg)
     copies = sum(row.quantity for row in rows.values())
-    if len(rows) != listed or copies != counted:
+    copies_differ = copies != counted and not totals_are_partial(pages)
+    if len(rows) != listed or copies_differ:
         msg = (
             f"Moxfield counts {listed} rows and {counted} copies, the pages held "
             f"{len(rows)} rows and {copies} copies: the collection changed while "
