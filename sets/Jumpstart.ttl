@@ -447,10 +447,10 @@ Flying
     :hasRuling
       [ rdf:type :Ruling ;
         :rulingDate "2012-05-01"^^xsd:date ;
-        :rulingText """If you and an opponent both lose life simultaneously, and this causes your life total to become 0 or less, you'll lose the game before Exquisite Blood's triggered ability can resolve."""@en ] ,
+        :rulingText """Damage dealt to an opponent usually causes that opponent to lose life. An opponent paying life also causes loss of life."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2012-05-01"^^xsd:date ;
-        :rulingText """Damage dealt to an opponent usually causes that opponent to lose life. An opponent paying life also causes loss of life."""@en ] .
+        :rulingText """If you and an opponent both lose life simultaneously, and this causes your life total to become 0 or less, you'll lose the game before Exquisite Blood's triggered ability can resolve."""@en ] .
 
 :LawmagesBinding rdf:type owl:NamedIndividual ,
                   :Card ;

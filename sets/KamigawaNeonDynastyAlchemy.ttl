@@ -76,10 +76,10 @@ legality definitions."""@en .
     :toughnessValue "1"^^xsd:integer ;
     :hasAbilityWord :Channel ;
     # Note: keyword "Conjure" not defined in MagicCardsOntology
-    :printedText """When Kami of Bamboo Groves enters the battlefield, you may put a land card from your hand onto the battlefield tapped.
-Channel — {2}{G}, Discard Kami of Bamboo Groves: Conjure two cards named Forest into your hand."""@en ;
-    :oracleText """When Kami of Bamboo Groves enters the battlefield, you may put a land card from your hand onto the battlefield tapped.
-Channel — {2}{G}, Discard Kami of Bamboo Groves: Conjure two cards named Forest into your hand."""@en ;
+    :printedText """When this creature enters, you may put a land card from your hand onto the battlefield tapped.
+Channel — {2}{G}, Discard this card: Conjure two cards named Forest into your hand."""@en ;
+    :oracleText """When this creature enters, you may put a land card from your hand onto the battlefield tapped.
+Channel — {2}{G}, Discard this card: Conjure two cards named Forest into your hand."""@en ;
     :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=555195"^^xsd:anyURI ;
     :scryfallUrl "https://scryfall.com/card/yneo/24/kami-of-bamboo-groves"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;

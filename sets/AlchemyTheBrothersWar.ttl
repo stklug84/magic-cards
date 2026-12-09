@@ -109,10 +109,10 @@ legality definitions."""@en .
     :powerValue "1"^^xsd:integer ;
     :toughness "4" ;
     :toughnessValue "4"^^xsd:integer ;
-    :printedText """When Hurkyl's Prodigy enters, create a tapped Powerstone token.
-Whenever Hurkyl's Prodigy attacks, you may pay {2}. If you do, Hurkyl's Prodigy can't be blocked this turn and it perpetually gets +2/+0."""@en ;
-    :oracleText """When Hurkyl's Prodigy enters, create a tapped Powerstone token.
-Whenever Hurkyl's Prodigy attacks, you may pay {2}. If you do, Hurkyl's Prodigy can't be blocked this turn and it perpetually gets +2/+0."""@en ;
+    :printedText """When this creature enters, create a tapped Powerstone token.
+Whenever this creature attacks, you may pay {2}. If you do, this creature can't be blocked this turn and it perpetually gets +2/+0."""@en ;
+    :oracleText """When this creature enters, create a tapped Powerstone token.
+Whenever this creature attacks, you may pay {2}. If you do, this creature can't be blocked this turn and it perpetually gets +2/+0."""@en ;
     :scryfallUrl "https://scryfall.com/card/ybro/4/hurkyls-prodigy"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
     :arenaId "84171"^^xsd:positiveInteger ;
@@ -147,11 +147,11 @@ Whenever Hurkyl's Prodigy attacks, you may pay {2}. If you do, Hurkyl's Prodigy 
     :hasLanguage :English ;
     # Note: keyword "Intensity" not defined in MagicCardsOntology
     :printedText """Starting intensity 1
-Draw a card. If Piece It Together's intensity is 4, instead take an extra turn after this one.
-Cards you own named Piece It Together intensify by 1."""@en ;
+Draw a card. If this spell's intensity is 4, instead take an extra turn after this one.
+Cards you own named Piece It Together intensify."""@en ;
     :oracleText """Starting intensity 1
-Draw a card. If Piece It Together's intensity is 4, instead take an extra turn after this one.
-Cards you own named Piece It Together intensify by 1."""@en ;
+Draw a card. If this spell's intensity is 4, instead take an extra turn after this one.
+Cards you own named Piece It Together intensify."""@en ;
     :scryfallUrl "https://scryfall.com/card/ybro/5/piece-it-together"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
     :arenaId "84172"^^xsd:positiveInteger ;
@@ -185,9 +185,9 @@ Cards you own named Piece It Together intensify by 1."""@en ;
     :artist "Artur Treffner" ;
     :hasLanguage :English ;
     :printedText """At the beginning of your end step, choose a creature with the least toughness among creatures your opponents control. It perpetually gets -1/-1.
-When your opponents control no creatures, sacrifice Penregon Besieged."""@en ;
+When your opponents control no creatures, sacrifice this enchantment."""@en ;
     :oracleText """At the beginning of your end step, choose a creature with the least toughness among creatures your opponents control. It perpetually gets -1/-1.
-When your opponents control no creatures, sacrifice Penregon Besieged."""@en ;
+When your opponents control no creatures, sacrifice this enchantment."""@en ;
     :flavorText """"Save our arrows," Kayla said. "We will need them tomorrow.\""""@en ;
     :scryfallUrl "https://scryfall.com/card/ybro/7/penregon-besieged"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
@@ -413,12 +413,12 @@ Choose a nonland card in your hand. It perpetually gains flash."""@en ;
     # Note: keyword "Intensity" not defined in MagicCardsOntology
     :printedText """Starting intensity 1
 Menace
-At the beginning of your upkeep, sacrifice Great Desert Hellion unless you discard a card. If you discard a card this way, Great Desert Hellion intensifies by 1.
-When Great Desert Hellion leaves the battlefield, you may discard your hand. If you do, draw cards equal to Great Desert Hellion's intensity."""@en ;
+At the beginning of your upkeep, sacrifice this creature unless you discard a card. If you discard a card this way, this creature intensifies.
+When this creature leaves the battlefield, you may discard your hand. If you do, draw cards equal to this creature's intensity."""@en ;
     :oracleText """Starting intensity 1
 Menace
-At the beginning of your upkeep, sacrifice Great Desert Hellion unless you discard a card. If you discard a card this way, Great Desert Hellion intensifies by 1.
-When Great Desert Hellion leaves the battlefield, you may discard your hand. If you do, draw cards equal to Great Desert Hellion's intensity."""@en ;
+At the beginning of your upkeep, sacrifice this creature unless you discard a card. If you discard a card this way, this creature intensifies.
+When this creature leaves the battlefield, you may discard your hand. If you do, draw cards equal to this creature's intensity."""@en ;
     :scryfallUrl "https://scryfall.com/card/ybro/19/great-desert-hellion"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
     :arenaId "84186"^^xsd:positiveInteger ;
@@ -500,9 +500,9 @@ When Great Desert Hellion leaves the battlefield, you may discard your hand. If 
     :toughnessValue "4"^^xsd:integer ;
     :hasKeywordAbility :Hexproof ;
     # Note: keyword "Draft from a spellbook" not defined in MagicCardsOntology
-    :printedText """Hexproof from white and from black
+    :printedText """Hexproof from white, Hexproof from black
 Whenever one or more Knights you control attack, draft a card from Raddic, Tal Zealot's spellbook."""@en ;
-    :oracleText """Hexproof from white and from black
+    :oracleText """Hexproof from white, Hexproof from black
 Whenever one or more Knights you control attack, draft a card from Raddic, Tal Zealot's spellbook."""@en ;
     :flavorText """"The age of machine magic is dead. You may die with it, or live with us.\""""@en ;
     :scryfallUrl "https://scryfall.com/card/ybro/22/raddic-tal-zealot"^^xsd:anyURI ;
@@ -548,11 +548,11 @@ Whenever one or more Knights you control attack, draft a card from Raddic, Tal Z
     :hasKeywordAbility :Flying ;
     # Note: keyword "Seek" not defined in MagicCardsOntology
     :printedText """Flying
-Whenever Yotian Courier attacks, choose one that wasn't chosen during your last combat —
+Whenever this creature attacks, choose one that wasn't chosen during your last combat —
 • Create a tapped Powerstone token.
 • Seek a nonland card with mana value equal to the number of Powerstones you control."""@en ;
     :oracleText """Flying
-Whenever Yotian Courier attacks, choose one that wasn't chosen during your last combat —
+Whenever this creature attacks, choose one that wasn't chosen during your last combat —
 • Create a tapped Powerstone token.
 • Seek a nonland card with mana value equal to the number of Powerstones you control."""@en ;
     :scryfallUrl "https://scryfall.com/card/ybro/25/yotian-courier"^^xsd:anyURI ;
@@ -593,10 +593,10 @@ Whenever Yotian Courier attacks, choose one that wasn't chosen during your last 
     :toughnessValue "3"^^xsd:integer ;
     # Note: keyword "Seek" not defined in MagicCardsOntology
     # Note: keyword "Conjure" not defined in MagicCardsOntology
-    :printedText """When Urza's Construction Drone enters, conjure cards named Urza's Mine, Urza's Power Plant, and Urza's Tower into your library, then shuffle.
-Whenever Urza's Construction Drone attacks or dies, seek an Urza's land card."""@en ;
-    :oracleText """When Urza's Construction Drone enters, conjure cards named Urza's Mine, Urza's Power Plant, and Urza's Tower into your library, then shuffle.
-Whenever Urza's Construction Drone attacks or dies, seek an Urza's land card."""@en ;
+    :printedText """When this creature enters, conjure cards named Urza's Mine, Urza's Power Plant, and Urza's Tower into your library, then shuffle.
+Whenever this creature attacks or dies, seek an Urza's land card."""@en ;
+    :oracleText """When this creature enters, conjure cards named Urza's Mine, Urza's Power Plant, and Urza's Tower into your library, then shuffle.
+Whenever this creature attacks or dies, seek an Urza's land card."""@en ;
     :scryfallUrl "https://scryfall.com/card/ybro/29/urzas-construction-drone"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
     :arenaId "84197"^^xsd:positiveInteger ;

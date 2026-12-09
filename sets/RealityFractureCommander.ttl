@@ -89,6 +89,7 @@ Jace, Multiverse Architect can be your commander."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106576"^^xsd:positiveInteger ;
     :arenaName "Jace, Multiverse Architect" ;
     :arenaSetCode "FRC" ;
     :hasLegality
@@ -142,6 +143,7 @@ Landfall — Whenever a land you control enters, draw a card. Then if this is th
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106577"^^xsd:positiveInteger ;
     :arenaName "Nissa, Leyline Tamer" ;
     :arenaSetCode "FRC" ;
     :hasLegality
@@ -188,6 +190,7 @@ Landfall — Whenever a land you control enters, add {C}{C}."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "107936"^^xsd:positiveInteger ;
     :arenaName "Omnath, Locus of the Void" ;
     :arenaSetCode "FRC" ;
     :hasLegality
@@ -284,6 +287,7 @@ At the beginning of each end step, if you gained life this turn, create a 4/4 wh
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "107938"^^xsd:positiveInteger ;
     :arenaName "Ob Nixilis, the Ascended" ;
     :arenaSetCode "FRC" ;
     :hasLegality
@@ -451,6 +455,7 @@ Whenever Avacyn or another nontoken creature you control dies, return that card 
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "107940"^^xsd:positiveInteger ;
     :arenaName "Avacyn, Angel of Horror" ;
     :arenaSetCode "FRC" ;
     :hasLegality
@@ -497,6 +502,7 @@ Whenever Avacyn or another nontoken creature you control dies, return that card 
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "107941"^^xsd:positiveInteger ;
     :arenaName "Jhoira, Weatherlight Corsair" ;
     :arenaSetCode "FRC" ;
     :hasLegality
@@ -546,6 +552,7 @@ When Venser enters, choose one —
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "107942"^^xsd:positiveInteger ;
     :arenaName "Venser, Fervent Forger" ;
     :arenaSetCode "FRC" ;
     :hasLegality
@@ -636,6 +643,7 @@ Whenever you gain life, you may pay that much life. If you do, draw that many ca
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "107943"^^xsd:positiveInteger ;
     :arenaName "Niv-Mizzet, Ghost Counsel" ;
     :arenaSetCode "FRC" ;
     :hasLegality
@@ -692,6 +700,7 @@ Whenever one or more creatures deal combat damage to you while you're the monarc
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "107944"^^xsd:positiveInteger ;
     :arenaName "Tamiyo, Upriser Crowned" ;
     :arenaSetCode "FRC" ;
     :hasLegality
@@ -761,6 +770,7 @@ Whenever one or more Sphinxes you control attack, each player mills that many ca
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "107945"^^xsd:positiveInteger ;
     :arenaName "The Ur-Sphinx" ;
     :arenaSetCode "FRC" ;
     :hasLegality
@@ -869,6 +879,7 @@ At the beginning of each upkeep, if you're the monarch, create a Gingerbrute tok
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "107947"^^xsd:positiveInteger ;
     :arenaName "Ginger, Queen of Sweets" ;
     :arenaSetCode "FRC" ;
     :hasLegality
@@ -934,6 +945,7 @@ Whenever Memnarch attacks, draw a card for each artifact you control."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "107948"^^xsd:positiveInteger ;
     :arenaName "Memnarch, the Warden" ;
     :arenaSetCode "FRC" ;
     :hasLegality
@@ -1170,6 +1182,7 @@ Morph {3}{R}{R}{R} (You may cast this card face down as a 2/2 creature for {3}. 
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "107953"^^xsd:positiveInteger ;
     :arenaName "Arcane Signet" ;
     :arenaSetCode "FRC" ;
     :hasLegality
@@ -1188,13 +1201,13 @@ Morph {3}{R}{R}{R} (You may cast this card face down as a 2/2 creature for {3}. 
     :hasRuling
       [ rdf:type :Ruling ;
         :rulingDate "2020-11-10"^^xsd:date ;
-        :rulingText """If you have two commanders, the ability adds one mana of any color in their combined color identities."""@en ] ,
-      [ rdf:type :Ruling ;
-        :rulingDate "2020-11-10"^^xsd:date ;
         :rulingText """If your commander is a card that has no colors in its color identity, Arcane Signet's ability produces no mana. It doesn't produce {C}."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2020-11-10"^^xsd:date ;
-        :rulingText """If you don't have a commander, Arcane Signet's ability produces no mana."""@en ] .
+        :rulingText """If you don't have a commander, Arcane Signet's ability produces no mana."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2020-11-10"^^xsd:date ;
+        :rulingText """If you have two commanders, the ability adds one mana of any color in their combined color identities."""@en ] .
 
 :SolRingRealityFractureCommander21 rdf:type owl:NamedIndividual ,
                   :Card ;
@@ -1250,6 +1263,7 @@ Morph {3}{R}{R}{R} (You may cast this card face down as a 2/2 creature for {3}. 
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "107955"^^xsd:positiveInteger ;
     :arenaName "Command Tower" ;
     :arenaSetCode "FRC" ;
     :hasLegality
@@ -1299,6 +1313,7 @@ Morph {3}{R}{R}{R} (You may cast this card face down as a 2/2 creature for {3}. 
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "107956"^^xsd:positiveInteger ;
     :arenaName "Reflecting Pool" ;
     :arenaSetCode "FRC" ;
     :hasLegality
@@ -2186,10 +2201,10 @@ Whenever you create one or more creature tokens, put a story counter on this art
       [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :NotLegal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
-      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :NotLegal ] ,
-      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
-      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] ;
     :hasRuling
       [ rdf:type :Ruling ;
@@ -3346,19 +3361,19 @@ Cycling {W}{U}{B} ({W}{U}{B}, Discard this card: Draw a card.)"""@en ;
     :hasRuling
       [ rdf:type :Ruling ;
         :rulingDate "2009-02-01"^^xsd:date ;
+        :rulingText """Exotic Orchard doesn't care about any restrictions or riders your opponents' lands (such as Ancient Ziggurat or Hall of the Bandit Lord) put on the mana they produce. It just cares about colors of mana."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2009-02-01"^^xsd:date ;
+        :rulingText """Exotic Orchard checks the effects of all mana-producing abilities of lands your opponents control, but it doesn't check their costs. For example, Vivid Crag has the ability "{T}, Remove a charge counter from Vivid Crag: Add one mana of any color." If an opponent controls Vivid Crag and you control Exotic Orchard, you can tap Exotic Orchard for any color of mana. It doesn't matter whether Vivid Crag has a charge counter on it, and it doesn't matter whether it's untapped."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2009-02-01"^^xsd:date ;
         :rulingText """The colors of mana are white, blue, black, red, and green. Exotic Orchard can't be tapped for colorless mana, even if a land an opponent controls could produce colorless mana."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2009-02-01"^^xsd:date ;
         :rulingText """Lands that produce mana based only on what other lands "could produce" won't help each other unless some other land allows one of them to actually produce some type of mana. For example, if you control an Exotic Orchard and your opponent controls an Exotic Orchard and a Reflecting Pool, none of those lands would produce mana if their mana abilities were activated. On the other hand, if you control a Forest and an Exotic Orchard, and your opponent controls an Exotic Orchard and a Reflecting Pool, then each of those lands can be tapped to produce {G}. Your opponent's Exotic Orchard can produce {G} because you control a Forest. Your Exotic Orchard and your opponent's Reflecting Pool can each produce {G} because your opponent's Exotic Orchard can produce {G}."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2009-02-01"^^xsd:date ;
-        :rulingText """Exotic Orchard doesn't care about any restrictions or riders your opponents' lands (such as Ancient Ziggurat or Hall of the Bandit Lord) put on the mana they produce. It just cares about colors of mana."""@en ] ,
-      [ rdf:type :Ruling ;
-        :rulingDate "2009-02-01"^^xsd:date ;
-        :rulingText """When determining what colors of mana your opponents' lands could produce, Exotic Orchard takes into account any applicable replacement effects that would apply to those lands' mana abilities (such as Contamination's effect, for example). If there are more than one, consider them in any possible order."""@en ] ,
-      [ rdf:type :Ruling ;
-        :rulingDate "2009-02-01"^^xsd:date ;
-        :rulingText """Exotic Orchard checks the effects of all mana-producing abilities of lands your opponents control, but it doesn't check their costs. For example, Vivid Crag has the ability "{T}, Remove a charge counter from Vivid Crag: Add one mana of any color." If an opponent controls Vivid Crag and you control Exotic Orchard, you can tap Exotic Orchard for any color of mana. It doesn't matter whether Vivid Crag has a charge counter on it, and it doesn't matter whether it's untapped."""@en ] .
+        :rulingText """When determining what colors of mana your opponents' lands could produce, Exotic Orchard takes into account any applicable replacement effects that would apply to those lands' mana abilities (such as Contamination's effect, for example). If there are more than one, consider them in any possible order."""@en ] .
 
 :FabledPassage rdf:type owl:NamedIndividual ,
                   :Card ;
@@ -3628,7 +3643,7 @@ Cycling {W}{U}{B} ({W}{U}{B}, Discard this card: Draw a card.)"""@en ;
     :hasRuling
       [ rdf:type :Ruling ;
         :rulingDate "2020-11-10"^^xsd:date ;
-        :rulingText """If Path of Ancestry's last ability produces two mana (most likely due to Mana Reflection), spending those two mana to cast creature spells that share a creature type with your commander will cause two abilities to trigger. Each of those abilities will cause you to scry 1. You won't scry 2. This is true whether you spend the mana on one creature spell or two."""@en ] ,
+        :rulingText """If your commander has no creature types, it can't share a creature type with any spell that you cast."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2020-11-10"^^xsd:date ;
         :rulingText """If you cast your commander with mana from Path of Ancestry, and your commander hasn't somehow lost all of its creature types while on the stack, you'll scry 1."""@en ] ,
@@ -3637,7 +3652,7 @@ Cycling {W}{U}{B} ({W}{U}{B}, Discard this card: Draw a card.)"""@en ;
         :rulingText """If you don't have a commander, Path of Ancestry's ability produces no mana."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2020-11-10"^^xsd:date ;
-        :rulingText """If your commander has no creature types, it can't share a creature type with any spell that you cast."""@en ] ,
+        :rulingText """If Path of Ancestry's last ability produces two mana (most likely due to Mana Reflection), spending those two mana to cast creature spells that share a creature type with your commander will cause two abilities to trigger. Each of those abilities will cause you to scry 1. You won't scry 2. This is true whether you spend the mana on one creature spell or two."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2020-11-10"^^xsd:date ;
         :rulingText """If your commander is a card that has no colors in its color identity, Path of Ancestry's ability produces no mana. It doesn't produce {C}."""@en ] ,

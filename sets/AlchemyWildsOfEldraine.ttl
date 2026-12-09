@@ -70,11 +70,11 @@ legality definitions."""@en .
     :artist "Volkan Baǵa" ;
     :hasLanguage :English ;
     # Note: keyword "Seek" not defined in MagicCardsOntology
-    :printedText """(As this Saga enters and after your draw step add a lore counter. Sacrifice after III.)
+    :printedText """(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
 I — Seek a card with mana value less than the number of cards in your hand.
 II — Seek a card with mana value greater than the number of cards in your hand.
 III — Count the number of cards in your hand. You may cast a spell with mana value equal to that number from your hand without paying its mana cost."""@en ;
-    :oracleText """(As this Saga enters and after your draw step add a lore counter. Sacrifice after III.)
+    :oracleText """(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
 I — Seek a card with mana value less than the number of cards in your hand.
 II — Seek a card with mana value greater than the number of cards in your hand.
 III — Count the number of cards in your hand. You may cast a spell with mana value equal to that number from your hand without paying its mana cost."""@en ;
@@ -123,11 +123,11 @@ III — Count the number of cards in your hand. You may cast a spell with mana v
     :printedText """Flash
 Bargain
 Flying
-When Talion's Throneguard enters, return up to one target spell or nonland permanent to its owner's hand. If Talion's Throneguard was bargained, that card perpetually gains "This spell costs {2} more to cast.\""""@en ;
+When this creature enters, return up to one target spell or nonland permanent to its owner's hand. If this creature was bargained, that card perpetually gains "This spell costs {2} more to cast.\""""@en ;
     :oracleText """Flash
 Bargain
 Flying
-When Talion's Throneguard enters, return up to one target spell or nonland permanent to its owner's hand. If Talion's Throneguard was bargained, that card perpetually gains "This spell costs {2} more to cast.\""""@en ;
+When this creature enters, return up to one target spell or nonland permanent to its owner's hand. If this creature was bargained, that card perpetually gains "This spell costs {2} more to cast.\""""@en ;
     :flavorText """"You spent your life toiling to learn a few simple tricks, and you call yourself an archmage? Truly, the arrogance of mortals knows no bounds.\""""@en ;
     :scryfallUrl "https://scryfall.com/card/ywoe/5/talions-throneguard"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
@@ -170,9 +170,9 @@ When Talion's Throneguard enters, return up to one target spell or nonland perma
     :hasKeywordAbility :Bargain ;
     # Note: keyword "Role token" not defined in MagicCardsOntology
     :printedText """Bargain
-When Dunbarrow Revivalist enters, you get a one-time boon with "When one or more creatures enter under your control, create a Wicked Role token attached to one of them." Then if Dunbarrow Revivalist was bargained, return a creature card from your graveyard to your hand."""@en ;
+When this creature enters, you get a one-time boon with "When one or more creatures you control enter, create a Wicked Role token attached to one of them." Then if this creature was bargained, return a creature card from your graveyard to your hand."""@en ;
     :oracleText """Bargain
-When Dunbarrow Revivalist enters, you get a one-time boon with "When one or more creatures enter under your control, create a Wicked Role token attached to one of them." Then if Dunbarrow Revivalist was bargained, return a creature card from your graveyard to your hand."""@en ;
+When this creature enters, you get a one-time boon with "When one or more creatures you control enter, create a Wicked Role token attached to one of them." Then if this creature was bargained, return a creature card from your graveyard to your hand."""@en ;
     :flavorText """"The Wicked Slumber was just the beginning.\""""@en ;
     :scryfallUrl "https://scryfall.com/card/ywoe/7/dunbarrow-revivalist"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
@@ -243,12 +243,12 @@ The next Dragon creature spell you cast costs {X} less to cast."""@en ;
     :cardNumber "12"^^xsd:integer ;
     :artist "Xabi Gaztelua" ;
     :hasLanguage :English ;
-    :printedText """(As this Saga enters and after your draw step add a lore counter. Sacrifice after III.)
-I — Victory of the Pyrohammer deals 4 damage to each creature and each planeswalker. Victory of the Pyrohammer gains "Damage isn't removed from creatures during cleanup steps."
-II, III — Victory of the Pyrohammer deals 1 damage to each creature and each planeswalker."""@en ;
-    :oracleText """(As this Saga enters and after your draw step add a lore counter. Sacrifice after III.)
-I — Victory of the Pyrohammer deals 4 damage to each creature and each planeswalker. Victory of the Pyrohammer gains "Damage isn't removed from creatures during cleanup steps."
-II, III — Victory of the Pyrohammer deals 1 damage to each creature and each planeswalker."""@en ;
+    :printedText """(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+I — This Saga deals 4 damage to each creature and each planeswalker. This Saga gains "Damage isn't removed from creatures during cleanup steps."
+II, III — This Saga deals 1 damage to each creature and each planeswalker."""@en ;
+    :oracleText """(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+I — This Saga deals 4 damage to each creature and each planeswalker. This Saga gains "Damage isn't removed from creatures during cleanup steps."
+II, III — This Saga deals 1 damage to each creature and each planeswalker."""@en ;
     :flavorText """Tales of Will and Imodane's duel spread through the kingdom like wildfire, though the specifics varied greatly based on which side the teller supported."""@en ;
     :scryfallUrl "https://scryfall.com/card/ywoe/12/victory-of-the-pyrohammer"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
@@ -376,11 +376,11 @@ Until end of turn, target creature loses all abilities and becomes a blue Frog w
     :toughnessValue "3"^^xsd:integer ;
     :hasKeywordAbility :Ward ;
     :printedText """Ward {2}
-Whenever you attack, Steady Tortoise perpetually gets +1/+1. This ability also triggers if Steady Tortoise is in exile.
+Whenever you attack, Steady Tortoise perpetually gets +1/+1. This ability also triggers if this card is in exile.
 //
 Create a 1/1 white Rabbit creature token. It gains haste until end of turn."""@en ;
     :oracleText """Ward {2}
-Whenever you attack, Steady Tortoise perpetually gets +1/+1. This ability also triggers if Steady Tortoise is in exile.
+Whenever you attack, Steady Tortoise perpetually gets +1/+1. This ability also triggers if this card is in exile.
 //
 Create a 1/1 white Rabbit creature token. It gains haste until end of turn."""@en ;
     :scryfallUrl "https://scryfall.com/card/ywoe/25/steady-tortoise-harried-dash"^^xsd:anyURI ;
@@ -416,10 +416,10 @@ Create a 1/1 white Rabbit creature token. It gains haste until end of turn."""@e
     :producesMana :Blue ;
     :entersTapped "true"^^xsd:boolean ;
     :hasKeywordAction :Scry ;
-    :printedText """Loch Larent enters tapped.
+    :printedText """This land enters tapped.
 {T}: Add {U}.
 {1}{U}, {T}: Scry 3. Target opponent gets a one-time boon with "When you cast a creature spell, that creature enters tapped and with a stun counter on it." Activate only during your turn and only once."""@en ;
-    :oracleText """Loch Larent enters tapped.
+    :oracleText """This land enters tapped.
 {T}: Add {U}.
 {1}{U}, {T}: Scry 3. Target opponent gets a one-time boon with "When you cast a creature spell, that creature enters tapped and with a stun counter on it." Activate only during your turn and only once."""@en ;
     :flavorText """"The Ice Witch thinks this place silent and still. But beneath the surface, my people thrive."

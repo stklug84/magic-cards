@@ -74,8 +74,8 @@ legality definitions."""@en .
     :powerValue "2"^^xsd:integer ;
     :toughness "2" ;
     :toughnessValue "2"^^xsd:integer ;
-    :printedText """When Cottontail Caretaker enters, choose a white creature card in your hand. That card perpetually gains offspring {1}."""@en ;
-    :oracleText """When Cottontail Caretaker enters, choose a white creature card in your hand. That card perpetually gains offspring {1}."""@en ;
+    :printedText """When this creature enters, choose a white creature card in your hand. That card perpetually gains offspring {1}."""@en ;
+    :oracleText """When this creature enters, choose a white creature card in your hand. That card perpetually gains offspring {1}."""@en ;
     :flavorText """"Quickly now, gather around. We're about to set off on today's adventure!\""""@en ;
     :scryfallUrl "https://scryfall.com/card/yblb/2/cottontail-caretaker"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
@@ -116,9 +116,9 @@ legality definitions."""@en .
     :toughness "4" ;
     :toughnessValue "4"^^xsd:integer ;
     # Note: keyword "Conjure" not defined in MagicCardsOntology
-    :printedText """When Sandcloud Harbinger enters, conjure three cards named Sunscorched Desert into the top ten cards of each player's library at random.
+    :printedText """When this creature enters, conjure three cards named Sunscorched Desert into the top ten cards of each player's library at random.
 Whenever a player plays a Desert, that player draws a card and you gain 3 life."""@en ;
-    :oracleText """When Sandcloud Harbinger enters, conjure three cards named Sunscorched Desert into the top ten cards of each player's library at random.
+    :oracleText """When this creature enters, conjure three cards named Sunscorched Desert into the top ten cards of each player's library at random.
 Whenever a player plays a Desert, that player draws a card and you gain 3 life."""@en ;
     :scryfallUrl "https://scryfall.com/card/yblb/3/sandcloud-harbinger"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
@@ -234,9 +234,9 @@ Shuffle your hand and graveyard into your library, then draw seven cards. If the
     :toughnessValue "3"^^xsd:integer ;
     :hasKeywordAbility :Offspring ;
     :printedText """Offspring {2}
-When Fountainport Charmer enters, creature cards in your hand perpetually gain "This spell costs {1} less to cast.\""""@en ;
+When this creature enters, creature cards in your hand perpetually gain "This spell costs {1} less to cast.\""""@en ;
     :oracleText """Offspring {2}
-When Fountainport Charmer enters, creature cards in your hand perpetually gain "This spell costs {1} less to cast.\""""@en ;
+When this creature enters, creature cards in your hand perpetually gain "This spell costs {1} less to cast.\""""@en ;
     :scryfallUrl "https://scryfall.com/card/yblb/17/fountainport-charmer"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
     :arenaId "94209"^^xsd:positiveInteger ;
@@ -310,9 +310,9 @@ Seek a nonbasic land card. If this spell was kicked, put that card onto the batt
     :artist "Jakob Eirich" ;
     :hasLanguage :English ;
     :producesMana :Green ;
-    :printedText """Lands you control enter the battlefield untapped.
+    :printedText """Lands you control enter untapped.
 At the beginning of your end step, the topmost land card in your library perpetually gains "Whenever this land is tapped for mana, add an additional {G}.\""""@en ;
-    :oracleText """Lands you control enter the battlefield untapped.
+    :oracleText """Lands you control enter untapped.
 At the beginning of your end step, the topmost land card in your library perpetually gains "Whenever this land is tapped for mana, add an additional {G}.\""""@en ;
     :scryfallUrl "https://scryfall.com/card/yblb/19/vigorous-farming"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
@@ -356,10 +356,10 @@ At the beginning of your end step, the topmost land card in your library perpetu
     :toughnessValue "1"^^xsd:integer ;
     :hasAbilityWord :Valiant ;
     # Note: keyword "Draft from a spellbook" not defined in MagicCardsOntology
-    :printedText """Whenever Recruit Instructor attacks, draft a card from Recruit Instructor's spellbook.
-Valiant — Whenever Recruit Instructor becomes the target of a spell or ability you control for the first time each turn, create a 1/1 white Mouse creature token."""@en ;
-    :oracleText """Whenever Recruit Instructor attacks, draft a card from Recruit Instructor's spellbook.
-Valiant — Whenever Recruit Instructor becomes the target of a spell or ability you control for the first time each turn, create a 1/1 white Mouse creature token."""@en ;
+    :printedText """Whenever this creature attacks, draft a card from Recruit Instructor's spellbook.
+Valiant — Whenever this creature becomes the target of a spell or ability you control for the first time each turn, create a 1/1 white Mouse creature token."""@en ;
+    :oracleText """Whenever this creature attacks, draft a card from Recruit Instructor's spellbook.
+Valiant — Whenever this creature becomes the target of a spell or ability you control for the first time each turn, create a 1/1 white Mouse creature token."""@en ;
     :scryfallUrl "https://scryfall.com/card/yblb/28/recruit-instructor"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
     :arenaId "94221"^^xsd:positiveInteger ;
