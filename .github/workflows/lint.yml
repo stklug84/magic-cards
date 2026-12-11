@@ -68,8 +68,9 @@ jobs:
   # tooling. All three tools read their configuration from
   # pyproject.toml (ruff select = ALL with permanent, individually
   # justified ignores only; [tool.mypy] strict = true). mypy gets rdflib
-  # (mtgvalidate) and Playwright (the type hints of mtgarena, the MTG Arena
-  # collection tool, which imports it only in its live commands).
+  # (mtgvalidate) and Playwright (the type hints of the two collection
+  # tools, mtgarena and mtgpaper, and of mtgbrowser, the browser they
+  # share; all three import it only in a live session).
   python:
     # A reusable-workflow path plus a 40-character SHA cannot fit in 120
     # columns; the trailing version comment stays because that is the form
