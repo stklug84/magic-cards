@@ -111,9 +111,15 @@ later check meaningless.
    (`mtgpaper` runs its page script in Node.js and skips those tests
    without `node`: say so). When the change touched `rust/`, the
    simulator's `cargo test --workspace --all-features` from `rust/` (needs
-   `MagicCompRules-*.txt` at the repo root, the pinned toolchain — `cargo`
-   through rustup, not a toolchain's own binary — and a few GB of free
-   disk: check `df` first and say when you skip it for lack of space).
+   `MagicCompRules-*.txt` at the repo root and a few GB of free disk: check
+   `df` first and say when you skip it for lack of space). Run it with the
+   pinned toolchain and check that it is: `cargo --version` and
+   `rustc --version` must name the release in `rust/rust-toolchain.toml`.
+   A toolchain's own `bin` directory on `PATH` defeats the pin, and
+   `rustup run <release> cargo …` then pins `cargo` alone: `rustc` and
+   cargo's subcommands (`clippy`, `fmt`) still come from `PATH`. Put the
+   pinned toolchain's `bin` directory first on `PATH` for the run, or say
+   which compiler the result is from.
 6. Only when asked, or when the change touched class axioms:
    `python3 scripts/generate_catalog.py && robot reason --reasoner hermit`.
    HermiT needs minutes (on CI's runners 2–3 for the ontology and 8–25 for
