@@ -22,15 +22,19 @@ both public and cached under ~/.cache/mtga-collection/catalog; a card the
 lookups cannot place is picked by hand in arena-picks.json.  The files are
 written to the repository root: arena-collection.json (the generator's
 input), arena-collection.moxfield.csv and arena-collection.txt, all three
-local and untracked like collection.csv.  They are sorted and carry no
+local and untracked like paper-collection.json.  They are sorted and carry no
 timestamps or account data, so an unchanged collection gives no diff.  A
 collection that shrank is refused unless --allow-shrink is given: Arena
 collections only grow, so a smaller one means a stale or partial sync.
 
 The Moxfield CSV is Moxfield's own collection format (Archidekt's importer
 has a preset for it); ManaBox and other Arena-aware importers read the TXT.
-Neither replaces collection.csv, the inventory of the paper collection: the
-generator reads the JSON and writes MagicArenaCollection.ttl from it.
+Neither is an inventory of the paper collection (that is
+paper-collection.json, which scripts/paper_collection.py pulls from Moxfield):
+the generator reads the JSON and writes MagicArenaCollection.ttl from it.
+Imported into Moxfield with the location MTG Arena, the CSV gives Moxfield a
+copy of the MTG Arena collection; ``scripts/paper_collection.py pull`` then
+says what that copy lacks.
 """
 
 from __future__ import annotations
@@ -59,7 +63,7 @@ if TYPE_CHECKING:
     from playwright.sync_api import Page
 
 REPO = Path(__file__).resolve().parents[2]
-#: where the three files go: the repository root, next to collection.csv
+#: where the three files go: the repository root, next to paper-collection.json
 OUT_DIR = REPO
 #: the tool's Chrome profile, the account ids and the card-data cache
 STATE_DIR = Path("~/.cache/mtga-collection").expanduser()

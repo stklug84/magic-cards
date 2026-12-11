@@ -1,8 +1,9 @@
 # magic-cards — repo guide
 
 An OWL/RDF knowledge graph of a personal Magic: The Gathering collection:
-a hand-authored schema, per-set card individuals generated from a private
-Moxfield export, card-to-card synergies, a catalog of reusable SPARQL
+a hand-authored schema, per-set card individuals generated from two private
+inventories (the paper collection kept on Moxfield, the MTG Arena
+collection), card-to-card synergies, a catalog of reusable SPARQL
 queries, and a CR-grounded Commander simulator that reads the graph (the
 Rust workspace under `rust/`; the Python it replaced is git history).
 
@@ -36,13 +37,15 @@ To change a generated file, change the generator and regenerate.
 
 ## Licensing rules that must not be relaxed
 
-- **Never commit `collection.csv` or `arena-collection.json`.** They are the
-  private inventories and the generator's inputs: the paper collection's
-  Moxfield export, and the MTG Arena collection that
-  `scripts/arena_collection.py pull` reads from Untapped.gg. `.gitignore`'s
-  `*.csv` and `arena-collection.*` rules guard them; the latter also keeps
-  the tool's `arena-collection.moxfield.csv` and `arena-collection.txt` out,
-  in any directory, and `*.tmp` an interrupted write's temporary copy. Only
+- **Never commit `paper-collection.json` or `arena-collection.json`.** They
+  are the private inventories and the generator's inputs: the paper
+  collection that `scripts/paper_collection.py pull` reads from Moxfield,
+  and the MTG Arena collection that `scripts/arena_collection.py pull` reads
+  from Untapped.gg. `.gitignore`'s `paper-collection.*` and
+  `arena-collection.*` rules guard them; the latter also keeps the tools'
+  `arena-collection.moxfield.csv`, `arena-collection.moxfield-missing.csv`
+  and `arena-collection.txt` out, in any directory, `*.csv` a Moxfield
+  export, and `*.tmp` an interrupted write's temporary copy. Only
   `arena-picks.json` is tracked.
 - **Never commit `MagicCompRules-*.txt`.** Wizards' Comprehensive Rules are
   not redistributable. `.gitignore`'s `*.txt` rule is load-bearing — it is
@@ -51,7 +54,10 @@ To change a generated file, change the generator and regenerate.
 - Hand-authored modelling files carry `SPDX-License-Identifier:
   CC-BY-SA-4.0`; every TTL carries the Wizards Fan Content Policy
   disclaimer banner. Keep both when adding a file.
-- The graph models **no valuation data**. Prices stay in the local CSV.
+- The graph models **no valuation data**. Prices stay in Moxfield: the
+  paper snapshot records none, and a collector's note, which is published
+  with the graph, states none (`check_consistency.py` check 8 fails on one
+  that does).
 
 ## The pipeline
 
@@ -60,6 +66,7 @@ first; `collection` reads `sets/`, so it comes after `generate`.
 
 ```sh
 uv run scripts/arena_collection.py pull             # Untapped.gg -> arena-collection.json (Chrome; when Arena changed)
+uv run scripts/paper_collection.py pull             # Moxfield -> paper-collection.json (Chrome; when the paper collection changed)
 python3 scripts/build_vocab.py                      # ontology -> vocabulary extract
 python3 scripts/generate_individuals.py fetch       # Scryfall -> cache (network)
 python3 scripts/generate_individuals.py generate    # -> sets/*.ttl, imports.json
@@ -72,8 +79,16 @@ missing: `generate` rewrites every set file, so a run without the Arena
 snapshot would drop the individuals only the MTG Arena collection holds.
 `collection` resolves individuals from the existing `sets/*.ttl`, so it can
 run standalone after an inventory-only change. There is no CI
-regeneration: the inventories never leave the machine, and `pull` needs a
-signed-in Chrome.
+regeneration: the inventories never leave the machine, and each `pull`
+needs a signed-in Chrome.
+
+Run the MTG Arena pull first: the paper pull also compares the rows
+Moxfield locates on MTG Arena with `arena-collection.moxfield.csv` and
+writes what Moxfield lacks to `arena-collection.moxfield-missing.csv`, to be
+imported into Moxfield by hand. Those rows are Moxfield's copy of the MTG
+Arena collection and never reach the graph: Moxfield's location decides
+which collection a row belongs to, and `MagicArenaCollection.ttl` comes from
+Untapped.gg alone.
 
 ## Validation
 
@@ -87,6 +102,7 @@ cd scripts && python3 -m unittest discover -s mtgcards/tests -t .   # generator 
 cd scripts && python3 -m unittest discover -s mtgarena/tests -t .   # MTG Arena collection tool (offline)
 cd scripts && python3 -m unittest discover -s mtgbrowser/tests -t . # the Chrome session both collection tools share
 cd scripts && python3 -m unittest discover -s mtgpaper/tests -t .   # paper collection tool (offline; needs node for the page script)
+cd scripts && python3 -m unittest discover -s mtgvalidate/tests -t . # the consistency checks, on graphs written for them (needs rdflib)
 ```
 
 The simulator's gates run from `rust/` (toolchain pinned by
@@ -139,6 +155,12 @@ deleting the query that used it.
   distinct (printing, finish, condition); its quantity is the total held.
   IRIs encode the attributes (`:SolRing…EntryFoilNearMint`), so a new
   finish or condition never renames an existing entry.
+- **Where copies are kept is a placement, not an entry.** The copies of an
+  entry that share a binder and a note are one `:CollectionPlacement`, an
+  anonymous individual written on one line under `:hasPlacement`, as
+  behavior hooks are; copies in no binder and without a note have none.
+  Moving copies to another binder changes placement lines and never an
+  entry's IRI. Every entry names its collection with `:inCollection`.
 
 ## The trap: text-based readers
 
@@ -153,6 +175,14 @@ those readers and covered by `rust/crates/mtgcards/tests/ttl_loader.rs`.
 `GRAPH-MANIFEST.json`'s `graph_schema` versions that predicate vocabulary:
 bump it (`scripts/mtgcards/graph.py` and `rust/crates/mtgcards/src/graph.rs`)
 when the vocabulary changes, not when a set is added.
+
+The collection graphs have a text-based reader too, outside this
+repository: magic-decks splits them at blank lines and takes each block's
+first `:entryCard` and `:quantity`. So an entry stays one block (a note is
+written on one line, never with a blank line in it), `:entryCard` and
+`:quantity` come before the placements, and no other predicate of an entry
+block may be spelled `:entryCard` or `:quantity`
+(`:placementQuantity` is not).
 
 ## Two lists that must not drift
 
@@ -186,8 +216,10 @@ Arena collection tool), `mtgpaper` (the paper collection tool, which reads
 Moxfield) and `mtgbrowser` (the Chrome session they share) are repository
 tooling, not part of the wheel, and import Playwright only inside the live
 commands, so their offline tests and the generator run without it. The
-generator and the validator restate the MTG Arena snapshot's file name:
-`scripts/mtgarena/tests/test_contract.py` keeps the three in step.
+generator and the validator restate what they share with the two tools -
+the snapshots' file names, the paper snapshot's finishes and conditions,
+the pattern of a note that states a price: the `test_contract.py` of
+`scripts/mtgpaper/tests` and of `scripts/mtgarena/tests` keep them in step.
 
 `mtgpaper/moxfield.py` holds the one piece of JavaScript in the repository,
 `HOOK_JS`, which runs inside Moxfield's page. It must never return a request

@@ -114,6 +114,10 @@ See [`README.md`](README.md) for prefix conventions, running instructions, and t
 | 4 | [`04_most_duplicated_cards.rq`](10_collection/04_most_duplicated_cards.rq) | Cards owned in the most physical copies | `?collection`, `?minCopies` |
 | 5 | [`05_arena_import_list.rq`](10_collection/05_arena_import_list.rq) | Collection printings available on MTG Arena as Arena import lines `N Name (SET) number`, with Arena's own collector number where it differs | `?collection` |
 | 6 | [`06_cards_by_platform.rq`](10_collection/06_cards_by_platform.rq) | Copies of every card held in the paper and in the MTG Arena collection; cards held on one platform only | `?onlyOn` |
+| 7 | [`07_binders_overview.rq`](10_collection/07_binders_overview.rq) | The binders of the collection with the entries and copies each holds, plus one line for the copies in no binder; the copies add up to the collection size | `?collection` |
+| 8 | [`08_binder_contents.rq`](10_collection/08_binder_contents.rq) | What is in a binder: card, printing, finish, condition, copies in the binder and the collector's note | `?collection`, `?binderName` (`""` = every binder) |
+| 9 | [`09_card_locations.rq`](10_collection/09_card_locations.rq) | Where the copies of a card are: per printing, finish and condition the copies in each binder (with note) and the copies without a placement | `?collection`, `?cardName` |
+| 10 | [`10_copies_with_note.rq`](10_collection/10_copies_with_note.rq) | Copies that carry a note of the collector: card, printing, copies, binder if any, note text | `?collection` |
 
 ## 11 — Mechanic Synergies
 

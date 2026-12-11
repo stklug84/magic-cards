@@ -75,8 +75,8 @@ legality definitions."""@en .
     :toughness "2" ;
     :toughnessValue "2"^^xsd:integer ;
     :hasAbilityWord :Survival ;
-    :printedText """Survival — At the beginning of your second main phase, if Improvising Aerialist is tapped, Improvising Aerialist and the top creature card in your library without flying perpetually gain flying."""@en ;
-    :oracleText """Survival — At the beginning of your second main phase, if Improvising Aerialist is tapped, Improvising Aerialist and the top creature card in your library without flying perpetually gain flying."""@en ;
+    :printedText """Survival — At the beginning of your second main phase, if this creature is tapped, this creature and the topmost creature card in your library without flying perpetually gain flying."""@en ;
+    :oracleText """Survival — At the beginning of your second main phase, if this creature is tapped, this creature and the topmost creature card in your library without flying perpetually gain flying."""@en ;
     :flavorText """"Uh, what did you mean, 'First time for everything'?\""""@en ;
     :scryfallUrl "https://scryfall.com/card/ydsk/2/improvising-aerialist"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
@@ -153,8 +153,8 @@ Whenever one or more enchantment creatures you control deal combat damage to a p
     :artist "Septian Fajrianto" ;
     :hasLanguage :English ;
     # Note: keyword "Conjure" not defined in MagicCardsOntology
-    :printedText """Each opponent sacrifices a nontoken creature. For each creature sacrificed this way, conjure a duplicate of it into your graveyard."""@en ;
-    :oracleText """Each opponent sacrifices a nontoken creature. For each creature sacrificed this way, conjure a duplicate of it into your graveyard."""@en ;
+    :printedText """Each opponent sacrifices a nontoken creature of their choice. For each creature sacrificed this way, conjure a duplicate of it into your graveyard."""@en ;
+    :oracleText """Each opponent sacrifices a nontoken creature of their choice. For each creature sacrificed this way, conjure a duplicate of it into your graveyard."""@en ;
     :flavorText """Endless terror leads to an endless feast."""@en ;
     :scryfallUrl "https://scryfall.com/card/ydsk/10/replicating-terror"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
@@ -365,9 +365,9 @@ Whenever this creature attacks, heist target opponent's library."""@en ;
     :toughnessValue "2"^^xsd:integer ;
     :hasKeywordAbility :Flying ;
     :printedText """Flying
-When Wingbright Thief enters, target opponent reveals each nonland card in their hand. You choose one of them. That card perpetually gains "When you cast this spell, each opponent draws a card and gains 3 life.\""""@en ;
+When this creature enters, target opponent reveals each nonland card in their hand. You choose one of them. That card perpetually gains "When you cast this spell, each opponent draws a card and gains 3 life.\""""@en ;
     :oracleText """Flying
-When Wingbright Thief enters, target opponent reveals each nonland card in their hand. You choose one of them. That card perpetually gains "When you cast this spell, each opponent draws a card and gains 3 life.\""""@en ;
+When this creature enters, target opponent reveals each nonland card in their hand. You choose one of them. That card perpetually gains "When you cast this spell, each opponent draws a card and gains 3 life.\""""@en ;
     :scryfallUrl "https://scryfall.com/card/ydsk/29/wingbright-thief"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
     :arenaId "95365"^^xsd:positiveInteger ;

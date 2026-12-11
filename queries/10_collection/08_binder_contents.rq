@@ -1,0 +1,45 @@
+# What is in a binder: one row per placement that names the binder, with the
+# card name, the set code and collector number of the printing, the finish
+# and condition of the entry, the number of copies of that entry kept in the
+# binder, and the collector's note where the placement carries one.
+#
+# An entry appears once per binder and note: copies of one entry that share a
+# binder but carry different notes are separate placements, so sum ?copies to
+# get the copies of a printing in a binder.
+#
+# PARAMETERS:
+#   ?collection - the collection to query
+#   ?binderName - the name of the binder (its rdfs:label, matched exactly),
+#                 or "" for every binder
+
+PREFIX mc:   <urn:stklug84:MagicCardsOntology:2026-02-27#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?binder ?cardName ?setCode ?number ?finish ?condition ?copies ?note
+WHERE {
+  VALUES ?collection { mc:MagicCardCollection }
+  VALUES ?binderName { "" }
+
+  ?collection mc:hasBinder ?b .
+  ?b rdfs:label ?binder .
+  FILTER (?binderName = "" || STR(?binder) = ?binderName)
+
+  ?p mc:inBinder          ?b ;
+     mc:placementQuantity ?copies .
+  ?e mc:hasPlacement ?p ;
+     mc:entryCard    ?c .
+  ?collection mc:hasCollectionEntry ?e .
+  OPTIONAL { ?p mc:collectionNote ?note }
+  OPTIONAL { ?e mc:hasFinish ?f .
+             ?f rdfs:label ?finish }
+  OPTIONAL { ?e mc:hasCondition ?cond .
+             ?cond rdfs:label ?condition }
+
+  ?c mc:cardName ?cardName ;
+     mc:isInSet  ?s .
+  ?s mc:setCode ?setCode .
+  OPTIONAL { ?c mc:cardNumber ?num }
+  OPTIONAL { ?c mc:cardNumberString ?numStr }
+  BIND(COALESCE(STR(?num), ?numStr, "?") AS ?number)
+}
+ORDER BY ?binder ?cardName ?setCode ?num ?numStr ?finish ?condition ?note

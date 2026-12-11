@@ -248,10 +248,10 @@ At the beginning of your second main phase, if you gained 4 or more life this tu
     :hasKeywordAbility :Saddle ,
                        :Haste ;
     :printedText """Haste
-Whenever Switchgrass Grazer attacks, it deals 1 damage to any target. If Switchgrass Grazer is saddled and a creature was dealt damage this way, that creature perpetually gains "This creature can't block" and "Damage isn't removed from this creature during cleanup steps."
+Whenever this creature attacks, it deals 1 damage to any target. If this creature is saddled and a creature was dealt damage this way, that creature perpetually gains "This creature can't block" and "Damage isn't removed from this creature during cleanup steps."
 Saddle 1"""@en ;
     :oracleText """Haste
-Whenever Switchgrass Grazer attacks, it deals 1 damage to any target. If Switchgrass Grazer is saddled and a creature was dealt damage this way, that creature perpetually gains "This creature can't block" and "Damage isn't removed from this creature during cleanup steps."
+Whenever this creature attacks, it deals 1 damage to any target. If this creature is saddled and a creature was dealt damage this way, that creature perpetually gains "This creature can't block" and "Damage isn't removed from this creature during cleanup steps."
 Saddle 1"""@en ;
     :scryfallUrl "https://scryfall.com/card/yotj/14/switchgrass-grazer"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
@@ -335,8 +335,8 @@ Saddle 1"""@en ;
     :toughness "4" ;
     :toughnessValue "4"^^xsd:integer ;
     # Note: keyword "Seek" not defined in MagicCardsOntology
-    :printedText """Whenever another creature enters under your control, that creature perpetually gains haste if its power is 4 or greater. If its toughness is 4 or greater, you gain 4 life. If its mana value is 4 or greater, seek a creature card."""@en ;
-    :oracleText """Whenever another creature enters under your control, that creature perpetually gains haste if its power is 4 or greater. If its toughness is 4 or greater, you gain 4 life. If its mana value is 4 or greater, seek a creature card."""@en ;
+    :printedText """Whenever another creature you control enters, that creature perpetually gains haste if its power is 4 or greater. If its toughness is 4 or greater, you gain 4 life. If its mana value is 4 or greater, seek a creature card."""@en ;
+    :oracleText """Whenever another creature you control enters, that creature perpetually gains haste if its power is 4 or greater. If its toughness is 4 or greater, you gain 4 life. If its mana value is 4 or greater, seek a creature card."""@en ;
     :scryfallUrl "https://scryfall.com/card/yotj/21/emperor-apatzec-intli-iv"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
     :arenaId "91505"^^xsd:positiveInteger ;

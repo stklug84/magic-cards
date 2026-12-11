@@ -21,6 +21,12 @@ paper printings, overrides Scryfall's Arena identity of the printings it
 holds, and renders as a collection held on MTG Arena with one entry per
 printing.
 
+The paper collection tests pin how the snapshot pulled from Moxfield becomes
+rows (a language, finish or condition the generator has no individual for
+fails the import), printings and collected variants - one entry per
+printing, finish and condition, whatever binder the copies are kept in -
+and how an entry's placements name the binders and the notes.
+
 The generator is a script next to the packages in scripts/, so this module
 only runs from a checkout (``python3 -m unittest discover -s
 mtgcards/tests -t .`` in scripts/); from an installed wheel it skips.
@@ -29,6 +35,7 @@ mtgcards/tests -t .`` in scripts/); from an installed wheel it skips.
 from __future__ import annotations
 
 import importlib
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -581,8 +588,342 @@ class TestArenaPlatformLines(_GeneratorTestCase):
         )
 
 
+def _paper(**fields: Any) -> dict[str, Any]:  # noqa: ANN401 - snapshot JSON values are heterogeneous
+    """Return an entry of paper-collection.json: copies of one printing kept alike."""
+    entry: dict[str, Any] = {
+        "name": "Starfield Vocalist",
+        "set": "eoe",
+        "collector_number": "81",
+        "scryfall_id": "0b2b5e1b",
+        "quantity": 1,
+        "finish": "nonfoil",
+        "condition": "near_mint",
+        "language": "en",
+        "binder": None,
+        "notes": None,
+        "alter": False,
+        "proxy": False,
+    }
+    entry.update(fields)
+    return entry
+
+
+#: the card individuals sets/ defines for the paper tests
+_CARD_MAP = {
+    ("EOE", "81"): ("StarfieldVocalist", "EdgeOfEternities.ttl"),
+    ("DFT", "199"): ("DebrisBeetle", "Aetherdrift.ttl"),
+}
+
+
+class TestPaperRows(_GeneratorTestCase):
+    """The paper snapshot as rows the generator has individuals for."""
+
+    def test_a_row_names_language_finish_and_condition(self) -> None:
+        """The snapshot's values become the language name and the individuals."""
+        entry = _paper(
+            quantity=2,
+            finish="etched",
+            condition="lightly_played",
+            language="de",
+            binder=" Trade ",
+            notes="signed",
+        )
+        self.assertEqual(
+            self.gen.paper_rows({"cards": [entry]}),
+            [
+                self.gen.PaperRow(
+                    name="Starfield Vocalist",
+                    set_code="eoe",
+                    collector_number="81",
+                    language="German",
+                    finish="EtchedFoil",
+                    condition="LightlyPlayed",
+                    quantity=2,
+                    binder="Trade",
+                    note="signed",
+                ),
+            ],
+        )
+
+    def test_no_binder_and_no_note(self) -> None:
+        """Absent, null and blank all mean: none."""
+        for entry in (
+            _paper(),
+            _paper(binder="", notes="  "),
+            {k: v for k, v in _paper().items() if k not in {"binder", "notes"}},
+        ):
+            with self.subTest(entry=entry):
+                row = self.gen.paper_rows({"cards": [entry]})[0]
+                self.assertEqual((row.binder, row.note), (None, None))
+
+    def test_an_unknown_value_fails_the_import(self) -> None:
+        """A row is never dropped, and never written as something it is not."""
+        bad: tuple[tuple[dict[str, Any], str], ...] = (
+            (_paper(finish="glossy"), "has the finish 'glossy'; known: nonfoil, foil"),
+            (_paper(condition="mint"), "has the condition 'mint'; known: near_mint"),
+            (_paper(language="fr"), "has the language 'fr'; known: en, de"),
+            (_paper(finish=None), "has the finish None"),
+            (_paper(quantity=0), "has the quantity 0"),
+            (_paper(quantity="2"), "has the quantity '2'"),
+            (_paper(quantity=True), "has the quantity True"),
+        )
+        for entry, expected in bad:
+            with (
+                self.subTest(expected=expected),
+                self.assertRaises(SystemExit) as caught,
+            ):
+                self.gen.paper_rows({"cards": [entry]})
+            self.assertIn(expected, str(caught.exception))
+            self.assertIn(
+                "paper-collection.json: 'Starfield Vocalist'", str(caught.exception)
+            )
+
+    def test_the_snapshot_and_the_ontology_agree(self) -> None:
+        """Every finish and condition the snapshot may name has its individual."""
+        self.assertEqual(set(self.gen.FINISH.values()), set(self.gen.FINISH_ORDER))
+        self.assertEqual(
+            set(self.gen.CONDITION.values()), set(self.gen.CONDITION_ORDER)
+        )
+        self.assertLessEqual(set(self.gen.LANGUAGE_NAMES.values()), set(self.gen.LANG))
+
+    def test_missing_snapshot_stops_the_run(self) -> None:
+        """No snapshot, no run: the message says how to pull one."""
+        with (
+            tempfile.TemporaryDirectory() as tmp,
+            mock.patch.object(self.gen, "ROOT", Path(tmp)),
+            self.assertRaises(SystemExit) as caught,
+        ):
+            self.gen.load_paper()
+        self.assertIn("scripts/paper_collection.py pull", str(caught.exception))
+
+    def test_a_snapshot_is_read_from_the_repository_root(self) -> None:
+        """load_paper reads paper-collection.json next to the ontology."""
+        with (
+            tempfile.TemporaryDirectory() as tmp,
+            mock.patch.object(self.gen, "ROOT", Path(tmp)),
+        ):
+            path = Path(tmp) / self.gen.PAPER_JSON_NAME
+            path.write_text(json.dumps({"cards": [_paper(quantity=4)]}), "utf-8")
+            rows = self.gen.load_paper()
+        self.assertEqual([row.quantity for row in rows], [4])
+
+
+class TestPaperPrintings(_GeneratorTestCase):
+    """The paper rows as unique printings."""
+
+    def test_rows_of_a_printing_add_up(self) -> None:
+        """Finish, condition and binder split rows, not printings."""
+        rows = self.gen.paper_rows(
+            {
+                "cards": [
+                    _paper(quantity=2),
+                    _paper(finish="foil", binder="Trade"),
+                    _paper(name="Debris Beetle", set="DFT", collector_number="199"),
+                ],
+            },
+        )
+        self.assertEqual(
+            self.gen.paper_printings(rows),
+            {
+                ("eoe", "81"): {
+                    "name": "Starfield Vocalist",
+                    "set": "eoe",
+                    "num": "81",
+                    "language": "English",
+                    "count": 3,
+                },
+                ("dft", "199"): {
+                    "name": "Debris Beetle",
+                    "set": "dft",
+                    "num": "199",
+                    "language": "English",
+                    "count": 1,
+                },
+            },
+        )
+
+    def test_a_translated_copy_names_the_printings_language(self) -> None:
+        """One German row makes the printing German, wherever it comes."""
+        for order in ((0, 1), (1, 0)):
+            entries = [_paper(), _paper(language="de")]
+            rows = self.gen.paper_rows({"cards": [entries[i] for i in order]})
+            with self.subTest(order=order):
+                printing = self.gen.paper_printings(rows)[("eoe", "81")]
+                self.assertEqual(printing["language"], "German")
+
+
+class TestCollectionVariants(_GeneratorTestCase):
+    """The paper rows as collected variants and their placements."""
+
+    def variants(self, *entries: dict[str, Any]) -> dict[Any, Any]:
+        """Return the variants of *entries*; none of them may be missing."""
+        rows = self.gen.paper_rows({"cards": list(entries)})
+        variants, missing = self.gen.collection_variants(rows, _CARD_MAP)
+        self.assertEqual(missing, [])
+        result: dict[Any, Any] = variants
+        return result
+
+    def test_one_variant_per_printing_finish_and_condition(self) -> None:
+        """Rows of one variant are one stack, wherever its copies are kept."""
+        variants = self.variants(
+            _paper(quantity=2),
+            _paper(binder="Trade"),
+            _paper(finish="foil"),
+            _paper(condition="damaged"),
+        )
+        key = ("StarfieldVocalist", "EdgeOfEternities.ttl", "Nonfoil", "NearMint")
+        self.assertEqual(
+            {k[2:]: v.count for k, v in variants.items()},
+            {
+                ("Nonfoil", "NearMint"): 3,
+                ("Foil", "NearMint"): 1,
+                ("Nonfoil", "Damaged"): 1,
+            },
+        )
+        self.assertEqual(variants[key].placements, {("Trade", None): 1})
+
+    def test_placements_group_copies_by_binder_and_note(self) -> None:
+        """Copies in the same binder with the same note are one placement."""
+        variants = self.variants(
+            _paper(quantity=2, binder="Trade"),
+            _paper(binder="Trade"),
+            _paper(binder="Trade", notes="signed"),
+            _paper(notes="signed"),
+            _paper(quantity=5),
+        )
+        (variant,) = variants.values()
+        self.assertEqual(variant.count, 10)
+        self.assertEqual(
+            variant.placements,
+            {("Trade", None): 3, ("Trade", "signed"): 1, (None, "signed"): 1},
+        )
+
+    def test_a_printing_without_individual_is_reported(self) -> None:
+        """A row sets/ has no card for is reported, not counted."""
+        rows = self.gen.paper_rows({"cards": [_paper(set="xyz"), _paper()]})
+        variants, missing = self.gen.collection_variants(rows, _CARD_MAP)
+        self.assertEqual(missing, [("XYZ", "81")])
+        self.assertEqual(len(variants), 1)
+
+
+class TestBinders(_GeneratorTestCase):
+    """The individuals binders are named by."""
+
+    def test_a_binder_is_named_by_its_name(self) -> None:
+        """Trade -> :BinderTrade; accents and punctuation do not name."""
+        self.assertEqual(
+            self.gen.binder_individuals({"Trade", "EDH: Länder & more", "2026"}, set()),
+            {
+                "2026": "Binder2026",
+                "EDH: Länder & more": "BinderEDHLanderMore",
+                "Trade": "BinderTrade",
+            },
+        )
+        self.assertEqual(self.gen.binder_individuals(set(), set()), {})
+
+    def test_a_binder_that_would_merge_with_something_stops_the_run(self) -> None:
+        """No individual, another binder's, a card's: rename it in Moxfield."""
+        cases: tuple[tuple[set[str], set[str], str], ...] = (
+            ({"!!!"}, set(), "has no letter or digit"),
+            ({"Trade", "trade!"}, set(), "'Trade' and 'trade!' would share"),
+            ({"of Souls"}, {"BinderOfSouls"}, "share the individual :BinderOfSouls"),
+        )
+        for names, taken, expected in cases:
+            with (
+                self.subTest(expected=expected),
+                self.assertRaises(SystemExit) as caught,
+            ):
+                self.gen.binder_individuals(names, taken)
+            self.assertIn(expected, str(caught.exception))
+            self.assertIn("in Moxfield", str(caught.exception))
+
+
 class TestCollectionGraphs(_GeneratorTestCase):
     """The paper and the MTG Arena collection graphs."""
+
+    def paper_blocks(self, *entries: dict[str, Any]) -> tuple[list[Any], int]:
+        """Return the entry blocks of *entries* in one set file, and the copies."""
+        rows = self.gen.paper_rows({"cards": list(entries)})
+        variants, _ = self.gen.collection_variants(rows, _CARD_MAP)
+        binders = {
+            "Commander Staples": "BinderCommanderStaples",
+            "Trade": "BinderTrade",
+        }
+        by_file, total = self.gen.paper_entries(variants, binders)
+        blocks: list[Any] = by_file["EdgeOfEternities.ttl"]
+        return blocks, total
+
+    def test_a_paper_entry_names_collection_card_copies_finish_condition(self) -> None:
+        """An entry without placements: what it always was, and its collection."""
+        blocks, total = self.paper_blocks(_paper(quantity=2), _paper(finish="foil"))
+        self.assertEqual(total, 3)
+        plain = (
+            ":StarfieldVocalistEntryNonfoilNearMint rdf:type owl:NamedIndividual ,\n"
+            "                  :CollectionEntry ;\n"
+            "    :inCollection :MagicCardCollection ;\n"
+            "    :entryCard :StarfieldVocalist ;\n"
+            '    :quantity "2"^^xsd:positiveInteger ;\n'
+            "    :hasFinish :Nonfoil ;\n"
+            "    :hasCondition :NearMint ."
+        )
+        foil = (
+            ":StarfieldVocalistEntryFoilNearMint rdf:type owl:NamedIndividual ,\n"
+            "                  :CollectionEntry ;\n"
+            "    :inCollection :MagicCardCollection ;\n"
+            "    :entryCard :StarfieldVocalist ;\n"
+            '    :quantity "1"^^xsd:positiveInteger ;\n'
+            "    :hasFinish :Foil ;\n"
+            "    :hasCondition :NearMint ."
+        )
+        self.assertEqual(
+            blocks,
+            [
+                ("StarfieldVocalistEntryNonfoilNearMint", plain),
+                ("StarfieldVocalistEntryFoilNearMint", foil),
+            ],
+        )
+
+    def test_placements_follow_the_entry_one_line_each(self) -> None:
+        """By binder, un-noted copies first; copies with neither have none."""
+        blocks, total = self.paper_blocks(
+            _paper(quantity=3),
+            _paper(notes="signed"),
+            _paper(binder="Trade", notes='a "gift"\nfrom\\to'),
+            _paper(quantity=2, binder="Trade"),
+            _paper(binder="Commander Staples"),
+        )
+        self.assertEqual(total, 8)
+        placed = "      [ rdf:type :CollectionPlacement ;"
+        one = ':placementQuantity "1"^^xsd:positiveInteger'
+        two = ':placementQuantity "2"^^xsd:positiveInteger'
+        gift = ':collectionNote "a \\"gift\\"\\nfrom\\\\to"'
+        self.assertEqual(
+            blocks[0][1].split("\n")[4:],
+            [
+                '    :quantity "8"^^xsd:positiveInteger ;',
+                "    :hasFinish :Nonfoil ;",
+                "    :hasCondition :NearMint ;",
+                "    :hasPlacement",
+                f"{placed} :inBinder :BinderCommanderStaples ; {one} ] ,",
+                f"{placed} :inBinder :BinderTrade ; {two} ] ,",
+                f"{placed} :inBinder :BinderTrade ; {one} ; {gift} ] ,",
+                f'{placed} {one} ; :collectionNote "signed" ] .',
+            ],
+        )
+
+    def test_an_entry_stays_one_block(self) -> None:
+        """No blank line inside an entry: a note is written on one line."""
+        blocks, _ = self.paper_blocks(_paper(notes="first\n\nthird\r\nfourth"))
+        self.assertNotIn("\n\n", blocks[0][1])
+        self.assertNotIn("\r", blocks[0][1])
+        self.assertIn(':collectionNote "first\\n\\nthird\\r\\nfourth"', blocks[0][1])
+
+    def test_moving_copies_never_renames_an_entry(self) -> None:
+        """The entry is named by card, finish and condition alone."""
+        before, _ = self.paper_blocks(_paper(quantity=2))
+        after, _ = self.paper_blocks(_paper(binder="Trade"), _paper(notes="signed"))
+        self.assertEqual([name for name, _ in before], [name for name, _ in after])
+        self.assertIn('    :quantity "2"^^xsd:positiveInteger ;', after[0][1])
 
     def test_arena_entries_have_no_finish_or_condition(self) -> None:
         """One entry per printing, named after the platform, with its copies."""
@@ -593,6 +934,7 @@ class TestCollectionGraphs(_GeneratorTestCase):
         block = (
             ":StarfieldVocalistEntryMTGArena rdf:type owl:NamedIndividual ,\n"
             "                  :CollectionEntry ;\n"
+            "    :inCollection :MTGArenaCollection ;\n"
             "    :entryCard :StarfieldVocalist ;\n"
             '    :quantity "3"^^xsd:positiveInteger .'
         )
@@ -619,6 +961,38 @@ class TestCollectionGraphs(_GeneratorTestCase):
         paper = self.gen.render_collection(self.gen.PAPER_COLLECTION, {})
         self.assertIn("    :isHeldOn :PaperMagic .\n", paper)
         self.assertNotIn(":hasCollectionEntry", paper)
+        self.assertNotIn(":hasBinder", paper)
+        self.assertNotIn("# Binders", paper)
+
+    def test_a_collection_lists_and_defines_its_binders(self) -> None:
+        """The binders come between the collection and its entries, by individual."""
+        entries = {"EdgeOfEternities.ttl": [("XEntryNonfoilNearMint", ":X .")]}
+        binders = {"Trade": "BinderTrade", 'My "best"': "BinderMyBest"}
+        paper = self.gen.render_collection(self.gen.PAPER_COLLECTION, entries, binders)
+        self.assertIn(
+            "    :isHeldOn :PaperMagic ;\n"
+            "    :hasBinder\n  :BinderMyBest ,\n  :BinderTrade ;\n"
+            "    :hasCollectionEntry\n  :XEntryNonfoilNearMint .\n",
+            paper,
+        )
+        self.assertIn(
+            "# Binders\n#\n" + "#" * 80 + "\n\n"
+            ":BinderMyBest rdf:type owl:NamedIndividual ,\n"
+            "                  :Binder ;\n"
+            '    rdfs:label "My \\"best\\"" .\n\n'
+            ":BinderTrade rdf:type owl:NamedIndividual ,\n"
+            "                  :Binder ;\n"
+            '    rdfs:label "Trade" .\n',
+            paper,
+        )
+        self.assertLess(paper.index("# Binders"), paper.index("# Collection Entries"))
+
+    def test_binders_without_entries(self) -> None:
+        """A list always ends the collection individual with a full stop."""
+        paper = self.gen.render_collection(
+            self.gen.PAPER_COLLECTION, {}, {"Trade": "BinderTrade"}
+        )
+        self.assertIn("    :hasBinder\n  :BinderTrade .\n", paper)
 
 
 if __name__ == "__main__":

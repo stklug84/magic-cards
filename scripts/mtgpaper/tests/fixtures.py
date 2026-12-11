@@ -7,8 +7,11 @@ starts Chrome and nothing reaches Moxfield.  The rows are made up.
 
 from __future__ import annotations
 
+import csv
+import io
 from typing import TYPE_CHECKING, Any
 
+from mtgarena import render as arena_render
 from mtgpaper import moxfield
 
 if TYPE_CHECKING:
@@ -70,6 +73,121 @@ ROWS: list[moxfield.Row] = [
     row("d4", "Swords to Plowshares", condition="lightlyPlayed"),
     row("e5", "Thought Vessel", tradeBinder={"id": "b5PJ7", "name": "Trade"}),
 ]
+
+
+#: the printings of the cards the tests name
+PRINTINGS = {
+    "Sol Ring": ("cmm", "400"),
+    "Arcane Signet": ("cmm", "367"),
+    "Swamp": ("blb", "270"),
+    "Island": ("blb", "266"),
+    "Forest": ("blb", "280"),
+}
+
+
+def printing_of(name: str) -> tuple[str, str]:
+    """Return a printing for a card called *name*: a set code and a number.
+
+    A card the tests do not name is numbered by the digits in its name.
+    """
+    if name in PRINTINGS:
+        return PRINTINGS[name]
+    return "tst", "".join(ch for ch in name if ch.isdigit()) or str(len(name))
+
+
+def owned(
+    name: str = "Sol Ring",
+    quantity: int = 1,
+    **fields: Any,  # noqa: ANN401 - the fields of Owned vary in type
+) -> moxfield.Owned:
+    """Return a row of the collection in the tool's own words: a paper Sol Ring."""
+    set_code, number = printing_of(name)
+    values: dict[str, Any] = {
+        "name": name,
+        "set_code": set_code,
+        "collector_number": number,
+        "scryfall_id": f"scryfall-{name.lower().replace(' ', '-')}",
+        "quantity": quantity,
+        "finish": "nonfoil",
+        "condition": "near_mint",
+        "language": "en",
+        "location": "paper",
+    }
+    values.update(fields)
+    return moxfield.Owned(**values)
+
+
+def csv_row(name: str, edition: str, number: str, count: int = 1) -> dict[str, str]:
+    """Return a row of arena-collection.moxfield.csv as the MTG Arena tool writes it."""
+    values = [str(count), "0", name, edition, "Near Mint", "English", "", "mtga", ""]
+    values += [number, "False", "False", ""]
+    return dict(zip(arena_render.MOXFIELD_COLUMNS, values, strict=True))
+
+
+def arena_csv(*rows: dict[str, str]) -> str:
+    """Return the text of arena-collection.moxfield.csv with *rows*."""
+    buffer = io.StringIO()
+    writer = csv.DictWriter(
+        buffer,
+        arena_render.MOXFIELD_COLUMNS,
+        quoting=csv.QUOTE_ALL,
+        lineterminator="\n",
+    )
+    writer.writeheader()
+    writer.writerows(rows)
+    return buffer.getvalue()
+
+
+def picked(
+    row_id: str,
+    name: str = "Sol Ring",
+    quantity: int = 1,
+    **fields: object,
+) -> moxfield.Row:
+    """Return a row as the page hands it to ``pull``: the picked fields only.
+
+    *fields* name a picked field by its constant in ``moxfield``, lower-case
+    (``location="arena"``, ``binder="Trade"``); None leaves the field out.
+    """
+    set_code, number = printing_of(name)
+    row: moxfield.Row = {
+        moxfield.ROW_ID: row_id,
+        moxfield.QUANTITY: quantity,
+        moxfield.FINISH: "nonFoil",
+        moxfield.CONDITION: "nearMint",
+        moxfield.LOCATION: "paper",
+        moxfield.ALTER: False,
+        moxfield.PROXY: False,
+        moxfield.LANGUAGE: "en",
+        moxfield.NAME: name,
+        moxfield.SET_CODE: set_code,
+        moxfield.NUMBER: number,
+        moxfield.SCRYFALL_ID: f"scryfall-{name.lower().replace(' ', '-')}",
+        moxfield.DIGITAL: False,
+    }
+    for key, value in fields.items():
+        path = getattr(moxfield, key.upper())
+        if value is None:
+            row.pop(path, None)
+        else:
+            row[path] = value
+    return row
+
+
+def pages_of(rows: list[moxfield.Row], size: int = 2) -> list[dict[str, Any]]:
+    """Return READ_JS's answers for *rows*, *size* rows a page, with their totals."""
+    chunks = [rows[i : i + size] for i in range(0, len(rows), size)] or [[]]
+    copies = sum(int(row.get(moxfield.QUANTITY, 0)) for row in rows)
+    return [
+        answer(
+            number,
+            chunk,
+            len(chunks),
+            totalResults=len(rows),
+            totalOverall=copies,
+        )
+        for number, chunk in enumerate(chunks, start=1)
+    ]
 
 
 def answer(

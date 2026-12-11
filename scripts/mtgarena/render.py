@@ -2,8 +2,8 @@
 
 ``arena-collection.json``          one entry per owned Arena printing; the source
                                    of the other two and the generator's input
-``arena-collection.moxfield.csv``  Moxfield's collection CSV -- the same 13
-                                   columns as ``collection.csv``, so Moxfield,
+``arena-collection.moxfield.csv``  Moxfield's collection CSV -- the 13 columns
+                                   of Moxfield's own export, so Moxfield,
                                    Archidekt and ManaBox import it
 ``arena-collection.txt``           Arena's own import format, ``N Name (SET)
                                    num``, with Arena's set codes

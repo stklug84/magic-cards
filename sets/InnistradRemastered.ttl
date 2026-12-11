@@ -2865,22 +2865,22 @@ Flashback {2}{R} (You may cast this card from your graveyard for its flashback c
         :rulingText """You draw two cards and discard two cards all while Faithless Looting is resolving. Nothing can happen between the two, and no player may choose to take actions."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2025-06-06"^^xsd:date ;
-        :rulingText """"Flashback [cost]" means "You may cast this card from your graveyard if the resulting spell is an instant or sorcery spell by paying [cost] rather than paying its mana cost" and "If the flashback cost was paid, exile this card instead of putting it anywhere else any time it would leave the stack.\""""@en ] ,
-      [ rdf:type :Ruling ;
-        :rulingDate "2025-06-06"^^xsd:date ;
-        :rulingText """You can cast a spell using flashback even if it was somehow put into your graveyard without having been cast."""@en ] ,
-      [ rdf:type :Ruling ;
-        :rulingDate "2025-06-06"^^xsd:date ;
-        :rulingText """You must still follow any timing restrictions and permissions, including those based on the card's type. For instance, you can cast a sorcery using flashback only when you could normally cast a sorcery."""@en ] ,
+        :rulingText """To determine the total cost of a spell, start with the mana cost or alternative cost (such as a flashback cost) you're paying, add any cost increases, then apply any cost reductions. The mana value of the spell is determined only by its mana cost, no matter what the total cost to cast the spell was."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2025-06-06"^^xsd:date ;
         :rulingText """If a card with flashback is put into your graveyard during your turn, you can cast it if it's legal to do so before any other player can take any actions."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2025-06-06"^^xsd:date ;
-        :rulingText """To determine the total cost of a spell, start with the mana cost or alternative cost (such as a flashback cost) you're paying, add any cost increases, then apply any cost reductions. The mana value of the spell is determined only by its mana cost, no matter what the total cost to cast the spell was."""@en ] ,
+        :rulingText """A spell cast using flashback will always be exiled afterward, whether it resolves, is countered, or leaves the stack in some other way."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2025-06-06"^^xsd:date ;
-        :rulingText """A spell cast using flashback will always be exiled afterward, whether it resolves, is countered, or leaves the stack in some other way."""@en ] .
+        :rulingText """You must still follow any timing restrictions and permissions, including those based on the card's type. For instance, you can cast a sorcery using flashback only when you could normally cast a sorcery."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2025-06-06"^^xsd:date ;
+        :rulingText """You can cast a spell using flashback even if it was somehow put into your graveyard without having been cast."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2025-06-06"^^xsd:date ;
+        :rulingText """"Flashback [cost]" means "You may cast this card from your graveyard if the resulting spell is an instant or sorcery spell by paying [cost] rather than paying its mana cost" and "If the flashback cost was paid, exile this card instead of putting it anywhere else any time it would leave the stack.\""""@en ] .
 
 :FestivalCrasher rdf:type owl:NamedIndividual ,
                   :Card ;

@@ -248,6 +248,73 @@ Flying"""@en ;
         :rulingDate "2025-01-24"^^xsd:date ;
         :rulingText """If you cast a spell for another cost “rather than paying its mana cost,” such as an emerge cost, you can’t choose to cast it for any other alternative costs. You can, however, pay additional costs, such as kicker costs. If the spell has any mandatory additional costs, those must be paid to cast it."""@en ] .
 
+:UlamogTheDefiler rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Ulamog, the Defiler" ;
+    :manaCost "{10}" ;
+    :manaValue "10"^^xsd:nonNegativeInteger ;
+    :hasSuperType :Legendary ;
+    :hasCardType :Creature ;
+    :hasSubType :Eldrazi ;
+    :hasRarity :MythicRare ;
+    :isInSet :ModernHorizons3 ;
+    :cardNumber "15"^^xsd:integer ;
+    :artist "Chase Stone" ;
+    :hasLanguage :English ;
+    :power "7" ;
+    :powerValue "7"^^xsd:integer ;
+    :toughness "7" ;
+    :toughnessValue "7"^^xsd:integer ;
+    :hasKeywordAbility :Ward ;
+    :printedText """When you cast this spell, target opponent exiles the top half of their library, rounded up.
+Ward—Sacrifice two permanents.
+Ulamog enters with a number of +1/+1 counters on it equal to the greatest mana value among cards in exile.
+Ulamog has annihilator X, where X is the number of +1/+1 counters on it."""@en ;
+    :oracleText """When you cast this spell, target opponent exiles the top half of their library, rounded up.
+Ward—Sacrifice two permanents.
+Ulamog enters with a number of +1/+1 counters on it equal to the greatest mana value among cards in exile.
+Ulamog has annihilator X, where X is the number of +1/+1 counters on it."""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=662167"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/mh3/15/ulamog-the-defiler"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "90864"^^xsd:positiveInteger ;
+    :arenaName "Ulamog, the Defiler" ;
+    :arenaSetCode "MH3" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] ;
+    :hasRuling
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-06-07"^^xsd:date ;
+        :rulingText """If Ulamog is entering the battlefield directly from exile, it will see itself when determining which card has the greatest mana value among cards in exile. If that's Ulamog, which seems likely, it will enter with ten +1/+1 counters on it."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-06-07"^^xsd:date ;
+        :rulingText """Ulamog, the Defiler's first ability will resolve before Ulamog does. If Ulamog is countered or otherwise leaves the stack in response to its triggered ability, the triggered ability will still resolve as normal."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-06-07"^^xsd:date ;
+        :rulingText """Use the number of +1/+1 counters on Ulamog at the time its annihilator ability resolves to determine how many permanents defending player should sacrifice."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-06-07"^^xsd:date ;
+        :rulingText """Annihilator abilities trigger and resolve during the declare attackers step. The defending player sacrifices the required number of permanents of their choice before they declare blockers. Any creatures sacrificed this way won't be able to block."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-06-07"^^xsd:date ;
+        :rulingText """If a creature with annihilator is attacking a planeswalker, and the defending player chooses to sacrifice that planeswalker, the attacking creature continues to attack. It may be blocked. If it isn't blocked, it simply won't deal combat damage to anything."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-06-07"^^xsd:date ;
+        :rulingText """Ulamog, the Defiler has received a minor update to clarify that the target of the first ability exiles the top half of their library. Its updated Oracle text appears above."""@en ] .
+
 :GuideOfSouls rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Guide of Souls" ;
@@ -1783,7 +1850,7 @@ Whenever one or more +1/+1 counters are put on this creature, you may create a 0
     :hasLegality
       [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
-      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Banned ] ,
       [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :NotLegal ] ,
@@ -2603,6 +2670,46 @@ When this artifact enters, you get {E}{E}{E} (three energy counters).
         :rulingDate "2024-06-07"^^xsd:date ;
         :rulingText """When calculating a spell's total cost, include any alternative costs, additional costs, or anything else that increases or reduces the cost to cast the spell. Improvise applies after the total cost is calculated. Improvise doesn't change a spell's mana cost or mana value."""@en ] .
 
+:UrzasCave rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Urza's Cave" ;
+    :manaValue "0"^^xsd:nonNegativeInteger ;
+    :hasCardType :Land ;
+    :hasSubType :Urzas ,
+                :Cave ;
+    :hasRarity :Uncommon ;
+    :isInSet :ModernHorizons3 ;
+    :cardNumber "234"^^xsd:integer ;
+    :artist "Mark Poole" ;
+    :hasLanguage :English ;
+    :producesMana :Colorless ;
+    :printedText """{T}: Add {C}.
+{3}, {T}, Sacrifice this land: Search your library for a land card, put it onto the battlefield tapped, then shuffle."""@en ;
+    :oracleText """{T}: Add {C}.
+{3}, {T}, Sacrifice this land: Search your library for a land card, put it onto the battlefield tapped, then shuffle."""@en ;
+    :flavorText """No matter how deep Urza delved, he couldn't escape his regrets."""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=662386"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/mh3/234/urzas-cave"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "91085"^^xsd:positiveInteger ;
+    :arenaName "Urza's Cave" ;
+    :arenaSetCode "MH3" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .
+
 :DistinguishedConjurer rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Distinguished Conjurer" ;
@@ -2750,7 +2857,7 @@ When this artifact enters, you get {E}{E}{E} (three energy counters).
         :rulingDate "2024-06-07"^^xsd:date ;
         :rulingText """You can target any creature with Wirewood Symbiote's ability, not just a tapped creature."""@en ] .
 
-:WornPowerstone rdf:type owl:NamedIndividual ,
+:WornPowerstoneModernHorizons3298 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Worn Powerstone" ;
     :manaCost "{3}" ;

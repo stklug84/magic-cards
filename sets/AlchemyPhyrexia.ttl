@@ -74,10 +74,10 @@ legality definitions."""@en .
     :powerValue "2"^^xsd:integer ;
     :toughness "1" ;
     :toughnessValue "1"^^xsd:integer ;
-    :printedText """When Kemba's Outfitter enters, choose one —
+    :printedText """When this creature enters, choose one —
 • Choose an Equipment card in your hand. It perpetually gains equip {1}.
 • Target Equipment you control perpetually gains equip {1}."""@en ;
-    :oracleText """When Kemba's Outfitter enters, choose one —
+    :oracleText """When this creature enters, choose one —
 • Choose an Equipment card in your hand. It perpetually gains equip {1}.
 • Target Equipment you control perpetually gains equip {1}."""@en ;
     :scryfallUrl "https://scryfall.com/card/yone/2/kembas-outfitter"^^xsd:anyURI ;
@@ -117,11 +117,11 @@ legality definitions."""@en .
                        :Equip ;
     # Note: keyword "Conjure" not defined in MagicCardsOntology
     :printedText """For Mirrodin!
-When Hexgold Sledge enters, conjure a card named Goblin Gaveleer onto the battlefield.
+When this Equipment enters, conjure a card named Goblin Gaveleer onto the battlefield.
 Equipped creature gets +1/+0.
 Equip {1}"""@en ;
     :oracleText """For Mirrodin!
-When Hexgold Sledge enters, conjure a card named Goblin Gaveleer onto the battlefield.
+When this Equipment enters, conjure a card named Goblin Gaveleer onto the battlefield.
 Equipped creature gets +1/+0.
 Equip {1}"""@en ;
     :flavorText """Krol decide to personally put the nail in every Phyrexian coffin."""@en ;
@@ -213,9 +213,9 @@ Equip {1}"""@en ;
     :hasKeywordAction :Double ;
     # Note: keyword "Conjure" not defined in MagicCardsOntology
     :printedText """Trample
-When Mephidross Slime dies, conjure a card named Mephidross Slime into your graveyard. Perpetually double the power and toughness of Mephidross Slime and that card, then shuffle them into their owner's library."""@en ;
+When this creature dies, conjure a card named Mephidross Slime into your graveyard. Perpetually double the power and toughness of this card and that card, then shuffle them into their owner's library."""@en ;
     :oracleText """Trample
-When Mephidross Slime dies, conjure a card named Mephidross Slime into your graveyard. Perpetually double the power and toughness of Mephidross Slime and that card, then shuffle them into their owner's library."""@en ;
+When this creature dies, conjure a card named Mephidross Slime into your graveyard. Perpetually double the power and toughness of this card and that card, then shuffle them into their owner's library."""@en ;
     :flavorText """The ground in the Hunter Maze was already dangerous enough before it seeped in."""@en ;
     :scryfallUrl "https://scryfall.com/card/yone/25/mephidross-slime"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
@@ -258,8 +258,8 @@ When Mephidross Slime dies, conjure a card named Mephidross Slime into your grav
     :toughness "1" ;
     :toughnessValue "1"^^xsd:integer ;
     # Note: keyword "Conjure" not defined in MagicCardsOntology
-    :printedText """When Quicksilver Lapidary enters, conjure a card named Mox Opal into your hand."""@en ;
-    :oracleText """When Quicksilver Lapidary enters, conjure a card named Mox Opal into your hand."""@en ;
+    :printedText """When this creature enters, conjure a card named Mox Opal into your hand."""@en ;
+    :oracleText """When this creature enters, conjure a card named Mox Opal into your hand."""@en ;
     :scryfallUrl "https://scryfall.com/card/yone/26/quicksilver-lapidary"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
     :arenaId "86485"^^xsd:positiveInteger ;

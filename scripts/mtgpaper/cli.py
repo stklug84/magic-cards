@@ -4,12 +4,32 @@ Moxfield's CSV export leaves out what the collection page shows next to a
 card: the binder it is in, its location (paper or MTG Arena) and its notes.
 The page loads all of that from Moxfield's private API, which answers the
 signed-in page only.  So this drives a real Chrome on a dedicated profile:
-``login`` opens a plain window to sign in once; ``probe`` attaches to that
-profile over CDP, opens the collection page and lets the page itself read
-the collection, one request a second.  The login never leaves Chrome.
+``login`` opens a plain window to sign in once; ``probe`` and ``pull`` attach
+to that profile over CDP, open the collection page and let the page itself
+read the collection, one request a second.  The login never leaves Chrome.
 
-    uv run scripts/paper_collection.py login   # once: sign in, then Cmd+Q
-    uv run scripts/paper_collection.py probe   # signed in? the rows' fields
+    uv run scripts/paper_collection.py login           # once: sign in, then Cmd+Q
+    uv run scripts/paper_collection.py probe           # signed in? the rows' fields
+    uv run scripts/paper_collection.py pull --dry-run  # read, check, show changes
+    uv run scripts/paper_collection.py pull            # write the snapshot
+
+``pull`` writes ``paper-collection.json`` to the repository root: the rows
+Moxfield locates in paper, with their binders and notes; the generator's
+input, local and untracked.  It is sorted and carries no id, timestamp, price
+or account data, so an unchanged collection gives no diff.  The pull stops
+rather than write a collection that is not the paper one: when the pages do
+not hold the rows and copies Moxfield counts, when a row is located neither in
+paper nor on MTG Arena, when a paper row is a printing that exists on MTG
+Arena only, and when the paper rows gained what Moxfield's MTG Arena cards
+lack (an import that landed with the wrong location).
+
+The rows Moxfield locates on MTG Arena are its copy of the MTG Arena
+collection, imported from ``arena-collection.moxfield.csv``.  ``pull``
+compares them with that file and writes what Moxfield lacks to
+``arena-collection.moxfield-missing.csv``: import it into Moxfield once, with
+the location MTG Arena, and the copy is up to date; the next pull removes the
+file.  What Moxfield holds beyond the MTG Arena collection is listed, to be
+removed there by hand: the tool only reads.
 
 ``probe`` reads every row and prints the names and types of its fields, how
 many rows carry each, and the values of the fields that are a choice (a
@@ -38,10 +58,21 @@ from mtgbrowser.chrome import (
     recorded_chrome,
 )
 from mtgbrowser.script import say
-from mtgpaper import moxfield
+from mtgpaper import moxfield, render
+from mtgpaper.render import counted
 
+REPO = Path(__file__).resolve().parents[2]
+#: where the files go: the repository root, where the generator reads them
+OUT_DIR = REPO
 #: the tool's Chrome profile and the probe's files, outside the repository
 STATE_DIR = Path("~/.cache/moxfield-collection").expanduser()
+#: messages list at most this many cards, then say how many more there are
+SAMPLE = 12
+#: paper copies gained that are also MTG Arena cards Moxfield lacks: from this
+#: many on, when they are this share of all it lacks, they are an import that
+#: landed in paper
+LOOKALIKE_COPIES = 3
+LOOKALIKE_SHARE = 0.8
 #: numbers next to the rows that are no count: never printed
 _VALUED = ("price", "value", "usd", "eur", "tix")
 
@@ -74,12 +105,12 @@ def cmd_login(args: argparse.Namespace) -> int:
         "page shows your cards, QUIT THAT CHROME WITH Cmd+Q -- Chrome only saves",
         "the login on a clean quit (not when the window is closed by this tool).",
         "The tool then deletes any Google / Discord / Twitch cookies from the",
-        "profile, so it keeps the Moxfield session only. Then run `probe`.",
+        "profile, so it keeps the Moxfield session only. Then run `probe` or `pull`.",
     )
     if not args.wait:
         say(
-            "Not waiting: the next `probe` deletes the sign-in providers' cookies",
-            "from the profile.",
+            "Not waiting: the next `probe` or `pull` deletes the sign-in providers'",
+            "cookies from the profile.",
         )
         return 0
     say("waiting for that Chrome to quit ...")
@@ -205,6 +236,196 @@ def cmd_probe(args: argparse.Namespace) -> int:
     return 1 if problem else 0
 
 
+def _shown(path: Path) -> Path:
+    """Return *path* relative to the repository when it lies inside it."""
+    return path.relative_to(REPO) if path.is_relative_to(REPO) else path
+
+
+def _sample(items: list[str]) -> list[str]:
+    """Return the first SAMPLE items, and how many more there are."""
+    rest = len(items) - SAMPLE
+    return [*items[:SAMPLE], *([f"... and {rest} more"] if rest > 0 else [])]
+
+
+def _printing(row: moxfield.Owned) -> str:
+    """Write ``Name (SET) num`` of a row, for messages."""
+    return f"{row.name} ({row.set_code.upper()}) {row.collector_number}"
+
+
+def _read_collection(reader: moxfield.Reader) -> list[moxfield.RowPage]:
+    """Read every page of the collection, with the fields ``pull`` needs."""
+    pages: list[moxfield.RowPage] = []
+    for page in reader.pages(pick=moxfield.PICK):
+        if not pages:
+            total = page.count("totalPages")
+            say(
+                f"reading {counted(total or 1, 'page')} of the collection, "
+                f"{moxfield.PAUSE:g} s apart ...",
+            )
+        pages.append(page)
+    return pages
+
+
+def _refuse_digital_paper(paper: list[moxfield.Owned]) -> None:
+    """Stop when Moxfield locates a printing in paper that was never printed."""
+    digital = sorted({_printing(row) for row in paper if row.digital})
+    if not digital:
+        return
+    msg = (
+        f"Moxfield locates {counted(len(digital), 'printing')} in paper that "
+        "were released in a video game only:\n  "
+        + "\n  ".join(_sample(digital))
+        + "\nNobody holds these in paper: an import of MTG Arena cards landed "
+        "with the wrong location. Give them the location MTG Arena in Moxfield "
+        "(or remove them), then retry."
+    )
+    raise SystemExit(msg)
+
+
+def _price_note_lines(snapshot: render.Snapshot) -> list[str]:
+    """Warn about the notes that state a price: the graph may not carry them."""
+    noted = [render.label(card) for card in render.price_notes(snapshot)]
+    if not noted:
+        return []
+    return [
+        (
+            f"warning: {counted(len(noted), 'note states', 'notes state')} a price. "
+            "The graph models no valuation data, and check_consistency.py fails on "
+            "such a note once the collection graph is generated; reword them in "
+            "Moxfield:"
+        ),
+        *(f"  {line}" for line in _sample(noted)),
+    ]
+
+
+def _arena_import_in_paper(
+    args: argparse.Namespace,
+    snapshot: render.Snapshot,
+    previous: render.Snapshot | None,
+    gap: render.ArenaGap,
+) -> list[str]:
+    """Report paper copies gained that are also MTG Arena cards Moxfield lacks.
+
+    Importing the missing-copies CSV with the location left at paper adds the
+    MTG Arena cards to the paper collection: Moxfield's MTG Arena cards then
+    lack what they lacked before, and the paper rows gained exactly that.
+    Enough of them stop the run, unless --paper-is-right says they are held
+    in paper too; a few are a note.
+    """
+    lacking = gap.missing_by_printing()
+    gained = render.gained_copies(snapshot, previous)
+    both = {key: min(n, lacking[key]) for key, n in gained.items() if key in lacking}
+    copies = sum(both.values())
+    if not copies:
+        return []
+    names = sorted(
+        {
+            f"{card['name']} ({card['set'].upper()}) {card['collector_number']}"
+            for card in snapshot["cards"]
+            if (card["set"], card["collector_number"]) in both
+        },
+    )
+    listed = [f"  {line}" for line in _sample(names)]
+    alike = copies >= LOOKALIKE_COPIES and copies >= LOOKALIKE_SHARE * (
+        gap.missing_copies
+    )
+    if alike and not args.paper_is_right:
+        msg = (
+            f"\nrefusing to write: the paper collection gained "
+            f"{counted(copies, 'copy', 'copies')} since the last pull that are "
+            f"{'all' if copies == gap.missing_copies else 'most'} of the MTG Arena "
+            "cards Moxfield lacks:\n" + "\n".join(listed) + "\n"
+            f"This looks like an import of {render.MISSING_NAME} that landed with "
+            "the location paper. Give those rows the location MTG Arena in "
+            "Moxfield and retry, or pass --paper-is-right if you hold them in "
+            "paper too."
+        )
+        raise SystemExit(msg)
+    gained_copies = counted(copies, "paper copy", "paper copies")
+    also = "is also an MTG Arena card" if copies == 1 else "are also MTG Arena cards"
+    note = (
+        f"note: {gained_copies} gained since the last pull {also} Moxfield lacks "
+        "(fine if held in paper too):"
+    )
+    return [note, *listed]
+
+
+def _write_outputs(
+    args: argparse.Namespace,
+    snapshot: render.Snapshot,
+    gap: render.ArenaGap | None,
+) -> int:
+    """Write the snapshot and the missing-copies CSV, unless --dry-run."""
+    if args.dry_run:
+        say(f"\ndry run: nothing written to {args.out_dir}")
+        return 0
+    written, removed = render.write_outputs(args.out_dir, snapshot, gap)
+    say(
+        "",
+        *(f"wrote {_shown(path)}" for path in written),
+        *(
+            f"removed {_shown(path)}: Moxfield lacks no MTG Arena card any more"
+            for path in removed
+        ),
+    )
+    if not written and not removed:
+        say(f"{args.out_dir}: unchanged")
+    if gap is not None and gap.missing:
+        say(
+            f"Import {render.MISSING_NAME} into Moxfield once, with the location "
+            "MTG Arena, then pull again:",
+            "it lists what Moxfield lacked at this pull, so a second import would "
+            "double those copies.",
+        )
+    return 0
+
+
+def cmd_pull(args: argparse.Namespace) -> int:
+    """Read the collection from Moxfield; write the snapshot and what is missing."""
+    cfg = chrome_config(args)
+    previous = render.load_snapshot(args.out_dir / render.SNAPSHOT_NAME)
+    arena_csv = render.load_arena_csv(args.out_dir / render.ARENA_CSV_NAME)
+    with chrome_session(cfg, "about:blank") as page:
+        reader = moxfield.Reader(page)
+        reader.open()
+        pages = _read_collection(reader)
+    try:
+        rows = moxfield.collect(pages)
+    except moxfield.CollectionFormatError as exc:
+        msg = f"collection response: {exc}; {moxfield.RUN_PROBE}"
+        raise SystemExit(msg) from None
+    paper = [row for row in rows if row.location == "paper"]
+    arena = [row for row in rows if row.location == "arena"]
+    say(
+        f"Moxfield lists {counted(len(rows), 'row')}: {len(paper)} located in "
+        f"paper, {len(arena)} on MTG Arena",
+    )
+    if moxfield.totals_are_partial(pages):
+        say(
+            "note: Moxfield marks its totals as partial: the rows read were held "
+            "to its count of rows, the copies to nothing",
+        )
+    _refuse_digital_paper(paper)
+    snapshot = render.build_snapshot(paper)
+    say("", *render.summary_lines(snapshot), *_price_note_lines(snapshot))
+    say("", *render.changes(snapshot, previous))
+    gap = None
+    if arena_csv is None:
+        say(
+            "",
+            f"no {render.ARENA_CSV_NAME} in {args.out_dir}: Moxfield's MTG Arena "
+            "cards were not compared (run the MTG Arena tool's pull first)",
+        )
+    else:
+        gap = render.compare_arena(arena, arena_csv)
+        say(
+            "",
+            *render.arena_lines(gap),
+            *_arena_import_in_paper(args, snapshot, previous, gap),
+        )
+    return _write_outputs(args, snapshot, gap)
+
+
 # -------------------------------------------------------------------------- main
 
 
@@ -213,6 +434,12 @@ def _parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         description=__doc__,
         formatter_class=argparse.RawDescriptionHelpFormatter,
+    )
+    parser.add_argument(
+        "--out-dir",
+        type=Path,
+        default=OUT_DIR,
+        help="where the snapshot goes (default: the repository root)",
     )
     parser.add_argument("--chrome-binary", type=Path, default=DEFAULT_BINARY)
     parser.add_argument(
@@ -239,7 +466,7 @@ def _parser() -> argparse.ArgumentParser:
         default=True,
         help="wait for that Chrome to quit, then delete the sign-in providers' "
         "cookies from the profile (default); --no-wait returns at once and "
-        "leaves that to the next probe",
+        "leaves that to the next probe or pull",
     )
     p_login.set_defaults(func=cmd_login)
 
@@ -254,6 +481,19 @@ def _parser() -> argparse.ArgumentParser:
         help="read this many pages of 100 rows only (default: the whole collection)",
     )
     p_probe.set_defaults(func=cmd_probe)
+
+    p_pull = sub.add_parser(
+        "pull",
+        help="read the collection and write the snapshot and the missing copies",
+    )
+    p_pull.add_argument("--dry-run", action="store_true", help="write nothing")
+    p_pull.add_argument(
+        "--paper-is-right",
+        action="store_true",
+        help="write even if the paper collection gained what Moxfield's MTG Arena "
+        "cards lack: those cards are held in paper too",
+    )
+    p_pull.set_defaults(func=cmd_pull)
     return parser
 
 

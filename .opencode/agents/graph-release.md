@@ -115,7 +115,8 @@ the other moved.
 `BUNDLE_PATHS` in `build_graph_bundle.py` is the allowlist. Two
 exclusions are deliberate and must stay:
 
-- `collection.csv` and `arena-collection.json` — the private inventories;
+- `paper-collection.json` and `arena-collection.json` — the private
+  inventories;
 - `MagicCompRules-*.txt` — not redistributable.
 
 `MagicCardIndividuals.ttl` *is* included even though the simulator ignores
@@ -162,8 +163,8 @@ every consumer to update for nothing.
    mtg-validate --check ttl --check consistency /tmp/bundle
    ```
 
-   Expect the `collection.csv not found` and `arena-collection.json not
-   found` notices; they are correct for a bundle and not a failure.
+   Expect the `paper-collection.json not found` and `arena-collection.json
+   not found` notices; they are correct for a bundle and not a failure.
 
 ## Rules
 

@@ -16,6 +16,9 @@ from mtgpaper.tests.fixtures import (
     FakePage,
     FakeResponse,
     answer,
+    owned,
+    pages_of,
+    picked,
     refusal,
     row,
     three_pages,
@@ -321,6 +324,204 @@ class RowPageTests(unittest.TestCase):
         self.assertIn("totalResults", str(caught_fields.exception))
 
 
+class OwnedRowTests(unittest.TestCase):
+    """One picked row in the tool's own words."""
+
+    def test_a_row_in_the_tools_own_words(self) -> None:
+        """Moxfield's finish, condition and location become the tool's."""
+        raw = picked(
+            "r1",
+            quantity=2,
+            finish="etched",
+            condition="lightlyPlayed",
+            language="DE",
+            location="arena",
+            binder=" Trade ",
+            notes="signed  \r\nby the artist\r",
+            alter=True,
+            proxy=True,
+            digital=True,
+        )
+        self.assertEqual(
+            moxfield.owned_row(raw),
+            owned(
+                quantity=2,
+                finish="etched",
+                condition="lightly_played",
+                language="de",
+                location="arena",
+                binder="Trade",
+                notes="signed\nby the artist",
+                alter=True,
+                proxy=True,
+                digital=True,
+            ),
+        )
+
+    def test_what_a_row_may_leave_out(self) -> None:
+        """No binder, no note, no flag: none, and no three times."""
+        raw = picked(
+            "r1",
+            binder=None,
+            notes=None,
+            alter=None,
+            proxy=None,
+            digital=None,
+            scryfall_id=None,
+        )
+        row_ = moxfield.owned_row(raw)
+        self.assertEqual((row_.binder, row_.notes, row_.scryfall_id), (None,) * 3)
+        self.assertEqual((row_.alter, row_.proxy, row_.digital), (False,) * 3)
+        blank = moxfield.owned_row(picked("r1", binder="  ", notes="\n"))
+        self.assertEqual((blank.binder, blank.notes), (None, None))
+
+    def test_every_word_of_moxfield_has_one_of_the_tool(self) -> None:
+        """Each finish and condition Moxfield names is one the snapshot knows."""
+        for raw_word, word in moxfield.FINISHES.items():
+            with self.subTest(finish=raw_word):
+                self.assertEqual(
+                    moxfield.owned_row(picked("r1", finish=raw_word)).finish, word
+                )
+        for raw_word, word in moxfield.CONDITIONS.items():
+            with self.subTest(condition=raw_word):
+                made = moxfield.owned_row(picked("r1", condition=raw_word))
+                self.assertEqual(made.condition, word)
+
+    def _without(self, path: str) -> moxfield.Row:
+        """Return a picked row that lacks the field at *path*."""
+        raw = picked("r1")
+        del raw[path]
+        return raw
+
+    def test_a_field_the_tool_does_not_know_is_a_format_error(self) -> None:
+        """A changed response is never written out as the collection."""
+        bad: tuple[tuple[moxfield.Row, str], ...] = (
+            (picked("r1", finish="glossy"), "finish is 'glossy', none of nonFoil"),
+            (picked("r1", condition="mint"), "condition is 'mint', none of nearMint"),
+            (picked("r1", finish=None), "finish is None"),
+            (picked("r1", quantity=0), "quantity is 0, not a count"),
+            (self._without(moxfield.QUANTITY), "quantity is None"),
+            (self._without(moxfield.NAME), "no card.name"),
+            (picked("r1", set_code=None), "no card.set"),
+            (picked("r1", number=""), "no card.cn"),
+            (picked("r1", language=None), "no language.code"),
+            (picked("r1", notes=["a", "b"]), "notes is not text"),
+            (picked("r1", proxy="no"), "isProxy is not true or false"),
+            (picked("r1", location=None), "game is None"),
+        )
+        for raw, expected in bad:
+            with (
+                self.subTest(expected=expected),
+                self.assertRaises(moxfield.CollectionFormatError) as caught,
+            ):
+                moxfield.owned_row(raw)
+            self.assertIn(expected, str(caught.exception))
+        for wrong in ("2", True, 1.5):
+            raw = picked("r1")
+            raw[moxfield.QUANTITY] = wrong
+            with self.subTest(quantity=wrong), self.assertRaises(ValueError):
+                moxfield.owned_row(raw)
+
+
+class CollectTests(unittest.TestCase):
+    """Every row of the collection once, checked against Moxfield's totals."""
+
+    def _pages(self, answers: list[dict[str, Any]]) -> list[moxfield.RowPage]:
+        """Return the pages of READ_JS's *answers*."""
+        return [
+            moxfield.row_page(number, result)
+            for number, result in enumerate(answers, start=1)
+        ]
+
+    ROWS = (
+        picked("a1", "Arcane Signet", 2, binder="Trade"),
+        picked("b2", "Sol Ring", 3, location="arena"),
+        picked("c3", "Swamp", 4),
+    )
+
+    def test_every_row_in_the_tools_words(self) -> None:
+        """Paper and MTG Arena rows alike; the cli tells them apart."""
+        rows = moxfield.collect(self._pages(pages_of(list(self.ROWS))))
+        self.assertEqual(
+            [(r.name, r.quantity, r.location, r.binder) for r in rows],
+            [
+                ("Arcane Signet", 2, "paper", "Trade"),
+                ("Sol Ring", 3, "arena", None),
+                ("Swamp", 4, "paper", None),
+            ],
+        )
+
+    def test_a_row_listed_on_two_pages_is_one_row(self) -> None:
+        """A row that moved to the next page while reading is kept once."""
+        answers = pages_of([self.ROWS[0], self.ROWS[1], self.ROWS[1], self.ROWS[2]])
+        for result in answers:
+            result["meta"].update(totalResults=3, totalOverall=9)
+        self.assertEqual(len(moxfield.collect(self._pages(answers))), 3)
+
+    def test_the_pages_hold_what_moxfield_counts(self) -> None:
+        """A row or a copy short is a collection that changed while it was read."""
+        for totals in ({"totalResults": 4}, {"totalOverall": 10}):
+            answers = pages_of(list(self.ROWS))
+            answers[-1]["meta"].update(totals)
+            with (
+                self.subTest(totals=totals),
+                self.assertRaises(SystemExit) as caught,
+            ):
+                moxfield.collect(self._pages(answers))
+            self.assertIn("the pages held 3 rows and 9 copies", str(caught.exception))
+            self.assertIn("changed while it was read", str(caught.exception))
+
+    def test_partial_totals_hold_the_rows_only(self) -> None:
+        """Where Moxfield marks its totals as partial, the copies are not checked."""
+        answers = pages_of(list(self.ROWS))
+        answers[-1]["meta"].update(totalOverall=1, areTotalsPartial=True)
+        pages = self._pages(answers)
+        self.assertTrue(moxfield.totals_are_partial(pages))
+        self.assertEqual(len(moxfield.collect(pages)), 3)
+        answers[-1]["meta"].update(totalResults=4)  # a row short still stops
+        with self.assertRaises(SystemExit):
+            moxfield.collect(self._pages(answers))
+        whole = self._pages(pages_of(list(self.ROWS)))
+        self.assertFalse(moxfield.totals_are_partial(whole))
+        self.assertFalse(moxfield.totals_are_partial([]))
+
+    def test_a_response_without_totals_is_a_format_error(self) -> None:
+        """No count to check against is a changed response."""
+        answers = pages_of(list(self.ROWS))
+        del answers[-1]["meta"]["totalOverall"]
+        with self.assertRaises(moxfield.CollectionFormatError):
+            moxfield.collect(self._pages(answers))
+        with self.assertRaises(moxfield.CollectionFormatError):
+            moxfield.collect([])
+
+    def test_a_row_without_an_id_is_a_format_error(self) -> None:
+        """The id tells a row listed twice from two rows alike."""
+        answers = pages_of([picked("")])
+        with self.assertRaises(moxfield.CollectionFormatError) as caught:
+            moxfield.collect(self._pages(answers))
+        self.assertIn("page 1: a row has no id", str(caught.exception))
+
+    def test_a_format_error_names_the_page_and_the_card(self) -> None:
+        """The message says where to look."""
+        answers = pages_of([*self.ROWS, picked("d4", "Island", finish="glossy")])
+        with self.assertRaises(moxfield.CollectionFormatError) as caught:
+            moxfield.collect(self._pages(answers))
+        self.assertIn("page 2, 'Island': finish is 'glossy'", str(caught.exception))
+
+    def test_a_row_located_elsewhere_stops_the_run(self) -> None:
+        """Neither in paper nor on MTG Arena: no collection of this graph."""
+        rows = [
+            *self.ROWS,
+            picked("d4", "Island", location="mtgo"),
+            picked("e5", "Forest", location="mtgo"),
+        ]
+        with self.assertRaises(SystemExit) as caught:
+            moxfield.collect(self._pages(pages_of(rows)))
+        message = str(caught.exception)
+        self.assertIn("'mtgo': 2 rows, e.g. Forest, Island", message)
+        self.assertIn("it knows paper and arena", message)
+
+
 class FieldStatsTests(unittest.TestCase):
     """The probe's view of the rows: names, types, counts, a few values."""
 
@@ -361,7 +562,14 @@ class FieldStatsTests(unittest.TestCase):
         self.assertNotIn("0000-a1", text)  # a card's Scryfall id
         self.assertNotIn("1.23", text)  # a price
         self.assertNotIn("cardmarket.com", text)
-        for name in ("notes", "id", "tradeBinderId", "scryfall_id", "userName"):
+        for name in (
+            "notes",
+            "annotation",
+            "id",
+            "tradeBinderId",
+            "scryfall_id",
+            "userName",
+        ):
             with self.subTest(name=name):
                 self.assertTrue(moxfield.is_private(name))
         for name in ("game", "condition", "name", "location", "set"):

@@ -16,9 +16,12 @@ Checks:
                        mc: property is typed (rdf:type) somewhere in the repo.
   3. card-entries    - every DeckEntry / CollectionEntry references an
                        existing card individual and carries a positive
-                       :quantity; CollectionEntries carry finish + condition;
-                       each Commander deck's entries total 100 cards; the
-                       collection's entry quantities match collection.csv.
+                       :quantity; a physical collection's entries carry finish
+                       + condition, and every entry names the collection that
+                       lists it; each Commander deck's entries total 100
+                       cards; the two collections' entries match the local
+                       snapshots (paper-collection.json, arena-collection.json)
+                       where those are present.
   4. synergy-domain  - synergy properties only connect card individuals.
   5. behavior-hooks  - every :hasBehaviorHook subject is a Card individual,
                        every hook carries exactly one whitelisted
@@ -32,6 +35,11 @@ Checks:
                        collection, MagicArenaSynergies.ttl only cards of the
                        MTG Arena collection, each card through one canonical
                        individual per card name.
+  8. placements      - where an entry's copies are kept: every placement
+                       counts its copies and names a binder of the entry's
+                       collection, a note, or both, and an entry's placements
+                       hold no more copies than the entry; binders are named
+                       apart; no note states a price.
 
 Exit code 0 on success, 1 on any failure.
 
