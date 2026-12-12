@@ -10,4 +10,4 @@
 #   the FROM line and runs the image as it is; this file is never built.
 #   It exists so Dependabot (the docker ecosystem in dependabot.yml) keeps
 #   the tag and its digest current.
-FROM quay.io/pypa/manylinux_2_28_aarch64:2026.11.21-1@sha256:126d9eea9d6b1717f3e17b2b3ac51da04ef159a5f935dac36fe92d621dc8f246
+FROM quay.io/pypa/manylinux_2_28_aarch64:2026.12.11-1@sha256:daedec8eee37001857cff8e048a301ccb6b70ac8e3c7200b6c431a8748028e96
