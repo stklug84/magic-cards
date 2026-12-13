@@ -1,0 +1,65 @@
+# Where the copies of a card are kept. For every entry of the card (one per
+# printing, finish and condition) the query returns one row per placement -
+# the copies kept in one binder and carrying one note - and one more row for
+# the copies of the entry that have no placement.
+#
+# Reading a row: ?binder bound means the copies are in that binder; ?binder
+# unbound and ?note bound means they are in no binder but carry a note; both
+# unbound means the copies have no placement (the entry's mc:quantity minus
+# the mc:placementQuantity of all its placements). ?copies adds up to the
+# copies of the card in the collection (10_collection/02).
+#
+# PARAMETERS:
+#   ?collection - the collection to query
+#   ?cardName   - the name of the card (mc:cardName, matched exactly)
+
+PREFIX mc:   <urn:stklug84:MagicCardsOntology:2026-02-27#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?cardName ?setCode ?number ?finish ?condition ?copies ?binder ?note
+WHERE {
+  VALUES ?collection { mc:MagicCardCollection }
+  VALUES ?cardName   { "Sol Ring" }
+
+  ?c mc:cardName ?cardName ;
+     mc:isInSet  ?s .
+  ?s mc:setCode ?setCode .
+  OPTIONAL { ?c mc:cardNumber ?num }
+  OPTIONAL { ?c mc:cardNumberString ?numStr }
+  BIND(COALESCE(STR(?num), ?numStr, "?") AS ?number)
+
+  ?collection mc:hasCollectionEntry ?e .
+  ?e mc:entryCard ?c .
+  OPTIONAL { ?e mc:hasFinish ?f .
+             ?f rdfs:label ?finish }
+  OPTIONAL { ?e mc:hasCondition ?cond .
+             ?cond rdfs:label ?condition }
+
+  {
+    # the placed copies: one row per placement
+    ?e mc:hasPlacement ?p .
+    ?p mc:placementQuantity ?placementCopies .
+    BIND(xsd:integer(?placementCopies) AS ?copies)
+    OPTIONAL { ?p mc:inBinder ?b .
+               ?b rdfs:label ?binder }
+    OPTIONAL { ?p mc:collectionNote ?note }
+  }
+  UNION
+  {
+    # the copies without a placement; an entry without placements has no
+    # row in the subquery and keeps its whole quantity
+    ?e mc:quantity ?qty .
+    OPTIONAL {
+      SELECT ?e (SUM(?n) AS ?placed) WHERE {
+        ?e mc:hasPlacement ?anyPlacement .
+        ?anyPlacement mc:placementQuantity ?n .
+      }
+      GROUP BY ?e
+    }
+    BIND(?qty - COALESCE(?placed, 0) AS ?copies)
+    FILTER (?copies > 0)
+  }
+}
+ORDER BY ?setCode ?num ?numStr ?finish ?condition
+         DESC(BOUND(?binder)) ?binder DESC(BOUND(?note)) ?note

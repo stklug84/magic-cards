@@ -10,7 +10,7 @@ from unittest import mock
 from mtgarena import render
 from mtgarena.tests.fixtures import PAYLOAD, make_snapshot, owned
 
-#: the 13 columns of a Moxfield collection export, as collection.csv has them
+#: the 13 columns of Moxfield's own collection CSV export
 MOXFIELD_HEADER = ",".join(
     f'"{column}"'
     for column in (

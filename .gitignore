@@ -32,20 +32,26 @@ dist/
 # workspace builds binaries, so the lock file pins their dependencies)
 rust/target/
 
-# ignore any structured list files — the collection inventory
-# (collection.csv) is a local, untracked generator input and is
-# deliberately not distributed
+# ignore any structured list files — a collection export (Moxfield's
+# CSV, the CSVs the two collection tools write for Moxfield) is private
+# and deliberately not distributed
 *.csv
 *.dsv
 *.tsv
 
-# ignore the MTG Arena collection snapshot — like collection.csv a local,
-# untracked generator input, written by scripts/arena_collection.py pull
-# with its .moxfield.csv and .txt, here or wherever --out-dir points; only
-# arena-picks.json, the printings picked by hand, is tracked. *.tmp covers
-# the temporary files of an interrupted write.
+# ignore the MTG Arena collection snapshot — a local, untracked generator
+# input, written by scripts/arena_collection.py pull with its
+# .moxfield.csv and .txt, here or wherever --out-dir points (and
+# .moxfield-missing.csv, written by scripts/paper_collection.py pull);
+# only arena-picks.json, the printings picked by hand, is tracked. *.tmp
+# covers the temporary files of an interrupted write.
 arena-collection.*
 *.tmp
+
+# ignore the paper collection snapshot — like the MTG Arena one a local,
+# untracked generator input, read from Moxfield by
+# scripts/paper_collection.py pull, here or wherever --out-dir points
+paper-collection.*
 
 # ignore plain text files — this rule is load-bearing: it is what keeps
 # the WotC Comprehensive Rules text (MagicCompRules-*.txt, downloaded

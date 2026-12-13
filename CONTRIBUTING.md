@@ -16,11 +16,13 @@ to be reusable — contributions to either are welcome.
   `.ruff_cache/`, generated reports). They are gitignored; keep it that
   way.
 - Keep gitignored data files out of PRs; the committed TTL files are the
-  source of truth. The inventories (`collection.csv`, the paper
-  collection, and `arena-collection.json`, the MTG Arena collection that
-  `scripts/arena_collection.py` pulls, with its `.moxfield.csv` and `.txt`)
-  are local, untracked generator inputs containing private data — never
-  commit them. `arena-picks.json` holds no private data and is tracked.
+  source of truth. The inventories (`paper-collection.json`, the paper
+  collection that `scripts/paper_collection.py` pulls from Moxfield, and
+  `arena-collection.json`, the MTG Arena collection that
+  `scripts/arena_collection.py` pulls from Untapped.gg, with its
+  `.moxfield.csv`, `.moxfield-missing.csv` and `.txt`) are local, untracked
+  generator inputs containing private data — never commit them.
+  `arena-picks.json` holds no private data and is tracked.
 
 ## Repository layout
 
@@ -32,6 +34,8 @@ to be reusable — contributions to either are welcome.
 | `scripts/mtgcards/` | The graph-bundle contract (`graph.py`) and the behavior-key whitelist (`behaviors.py`) shared with the simulator |
 | `scripts/mtgvalidate/` | Graph/query validators, root-parameterized (needs rdflib; the `validate` extra) |
 | `scripts/mtgarena/` | The MTG Arena collection tool behind `scripts/arena_collection.py` (repository tooling, not in the wheel) |
+| `scripts/mtgpaper/` | The paper collection tool behind `scripts/paper_collection.py`, which reads the Moxfield collection page (repository tooling, not in the wheel) |
+| `scripts/mtgbrowser/` | What the two collection tools share: Chrome on a dedicated profile and the scripts' start (repository tooling, not in the wheel) |
 | `scripts/*.py` | Entry points: validator wrappers, generators, graph-bundle builder |
 | `sets/` | Per-set TTL slices (generated card individuals) |
 
@@ -130,14 +134,21 @@ graph because `xsd:date` is outside the OWL 2 datatype map (plain
 `reason` is unaffected). Strip `^^xsd:date` literals into strings on a
 scratch copy first, then explain that copy.
 
-Graph tooling tests (the generator's helpers, the bundle builder and the
-MTG Arena collection tool, offline with synthetic data; must stay green
-after every change to `scripts/`):
+Graph tooling tests (the generator's helpers, the bundle builder, the two
+collection tools and the browser module they share, offline with synthetic
+data; must stay green after every change to `scripts/`). The paper tool's
+page script is JavaScript: its tests run it in Node.js against a made-up
+page and skip themselves where `node` is not installed, so install it to
+run them all (CI does). The last line runs the consistency checks on small
+graphs written for them, one thing wrong at a time, and needs rdflib:
 
 ```sh
 cd scripts
 python3 -m unittest discover -s mtgcards/tests -t .
 python3 -m unittest discover -s mtgarena/tests -t .
+python3 -m unittest discover -s mtgbrowser/tests -t .
+python3 -m unittest discover -s mtgpaper/tests -t .
+python3 -m unittest discover -s mtgvalidate/tests -t .
 ```
 
 Python strictness: ruff runs with `select = ["ALL"]` and only permanent,

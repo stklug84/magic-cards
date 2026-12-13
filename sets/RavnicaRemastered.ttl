@@ -106,3 +106,43 @@ legality definitions."""@en .
       [ rdf:type :Ruling ;
         :rulingDate "2019-01-25"^^xsd:date ;
         :rulingText """Tokens that aren't a copy of something else don't have a mana cost. Anything without a mana cost normally has a mana value of 0."""@en ] .
+
+:SimicSignetRavnicaRemastered269 rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Simic Signet" ;
+    :manaCost "{2}" ;
+    :manaValue "2"^^xsd:nonNegativeInteger ;
+    :hasCardType :Artifact ;
+    :hasRarity :Uncommon ;
+    :hasColorIdentity :Blue ,
+                      :Green ;
+    :isInSet :RavnicaRemastered ;
+    :cardNumber "269"^^xsd:integer ;
+    :artist "Greg Hildebrandt" ;
+    :hasLanguage :English ;
+    :producesMana :Blue ,
+                  :Green ;
+    :printedText """{1}, {T}: Add {G}{U}."""@en ;
+    :oracleText """{1}, {T}: Add {G}{U}."""@en ;
+    :flavorText """For the Simic Combine, its sigil serves not as an emblem of honor but as a trademark. Its familiar image on any biological commodity attests to superb craftsmanship, ingenious innovation, and higher cost."""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=643276"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/rvr/269/simic-signet"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "100088"^^xsd:positiveInteger ;
+    :arenaName "Simic Signet" ;
+    :arenaSetCode "RVR" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .

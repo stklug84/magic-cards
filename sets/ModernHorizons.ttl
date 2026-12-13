@@ -104,3 +104,47 @@ legality definitions."""@en .
       [ rdf:type :Ruling ;
         :rulingDate "2019-06-14"^^xsd:date ;
         :rulingText """If you somehow control Mirrodin Besieged and no choice was made for it, it has neither of the two triggered abilities."""@en ] .
+
+:TalismanOfCuriosityModernHorizons232 rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Talisman of Curiosity" ;
+    :manaCost "{2}" ;
+    :manaValue "2"^^xsd:nonNegativeInteger ;
+    :hasCardType :Artifact ;
+    :hasRarity :Uncommon ;
+    :hasColorIdentity :Blue ,
+                      :Green ;
+    :isInSet :ModernHorizons ;
+    :cardNumber "232"^^xsd:integer ;
+    :artist "Lindsey Look" ;
+    :hasLanguage :English ;
+    :producesMana :Blue ,
+                  :Green ,
+                  :Colorless ;
+    :printedText """{T}: Add {C}.
+{T}: Add {G} or {U}. This artifact deals 1 damage to you."""@en ;
+    :oracleText """{T}: Add {C}.
+{T}: Add {G} or {U}. This artifact deals 1 damage to you."""@en ;
+    :flavorText """"The pain of exploring is less than the pain of not knowing."
+—Tamiyo"""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=464181"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/mh1/232/talisman-of-curiosity"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "71573"^^xsd:positiveInteger ;
+    :arenaName "Talisman of Curiosity" ;
+    :arenaSetCode "MH1" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .

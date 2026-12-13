@@ -1358,6 +1358,46 @@ Equip {2}"""@en ;
         :rulingDate "2025-06-06"^^xsd:date ;
         :rulingText """Use the number of Towns you control when PuPu UFO's last ability resolves to determine PuPu UFO's new base power."""@en ] .
 
+:RingOfTheLucii rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Ring of the Lucii" ;
+    :manaCost "{4}" ;
+    :manaValue "4"^^xsd:nonNegativeInteger ;
+    :hasSuperType :Legendary ;
+    :hasCardType :Artifact ;
+    :hasRarity :Uncommon ;
+    :isInSet :MagicTheGatheringFinalFantasy ;
+    :cardNumber "269"^^xsd:integer ;
+    :artist "Lorenzo Mastroianni" ;
+    :hasLanguage :English ;
+    :producesMana :Colorless ;
+    :printedText """{T}: Add {C}{C}.
+{2}, {T}, Pay 1 life: Tap target nonland permanent."""@en ;
+    :oracleText """{T}: Add {C}{C}.
+{2}, {T}, Pay 1 life: Tap target nonland permanent."""@en ;
+    :flavorText """"Kings of Lucis... come to me!"
+—Noctis Lucis Caelum"""@en ;
+    :scryfallUrl "https://scryfall.com/card/fin/269/ring-of-the-lucii"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "96147"^^xsd:positiveInteger ;
+    :arenaName "Ring of the Lucii" ;
+    :arenaSetCode "FIN" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :Legal ] .
+
 :AdventurersInn rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Adventurer's Inn" ;

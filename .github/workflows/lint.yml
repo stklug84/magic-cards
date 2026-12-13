@@ -54,7 +54,7 @@ jobs:
   # frontmatter followed by instruction prose - they are not documents
   # and do not carry a top-level heading (MD041).
   repo-lint:
-    uses: stklug84/github-workflows/.github/workflows/repo-lint.yml@b5573d6dbca2f556219f3e4f04f664b82ad1a007  # v4.2.0
+    uses: stklug84/github-workflows/.github/workflows/repo-lint.yml@1cfb19d35b241fd8c980749bc7ec2eecbd0eafe1  # v4.3.0
     with:
       markdownlint-globs: |
         **/*.md
@@ -68,14 +68,15 @@ jobs:
   # tooling. All three tools read their configuration from
   # pyproject.toml (ruff select = ALL with permanent, individually
   # justified ignores only; [tool.mypy] strict = true). mypy gets rdflib
-  # (mtgvalidate) and Playwright (the type hints of mtgarena, the MTG Arena
-  # collection tool, which imports it only in its live commands).
+  # (mtgvalidate) and Playwright (the type hints of the two collection
+  # tools, mtgarena and mtgpaper, and of mtgbrowser, the browser they
+  # share; all three import it only in a live session).
   python:
     # A reusable-workflow path plus a 40-character SHA cannot fit in 120
     # columns; the trailing version comment stays because that is the form
     # Dependabot reads and rewrites.
     # yamllint disable-line rule:line-length
-    uses: stklug84/github-workflows/.github/workflows/python-validate.yml@b5573d6dbca2f556219f3e4f04f664b82ad1a007  # v4.2.0
+    uses: stklug84/github-workflows/.github/workflows/python-validate.yml@1cfb19d35b241fd8c980749bc7ec2eecbd0eafe1  # v4.3.0
     with:
       paths: "scripts"
       config: "pyproject.toml"

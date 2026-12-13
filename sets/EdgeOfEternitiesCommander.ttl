@@ -747,7 +747,7 @@ Once during each of your turns, you may cast a permanent spell from your graveya
         :rulingDate "2025-07-25"^^xsd:date ;
         :rulingText """When you proliferate, you can choose any permanent that has a counter, including ones controlled by opponents. You can choose any player who has a counter, including opponents. You can’t choose cards in any zone other than the battlefield, even if they have counters on them."""@en ] .
 
-:GlitteringMassif rdf:type owl:NamedIndividual ,
+:GlitteringMassifEdgeOfEternitiesCommander22 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Glittering Massif" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;
@@ -1051,19 +1051,19 @@ Draw two cards, then proliferate. (Choose any number of permanents and/or player
     :hasRuling
       [ rdf:type :Ruling ;
         :rulingDate "2011-09-22"^^xsd:date ;
-        :rulingText """If the revealed card is not a permanent card, it remains on top of that library."""@en ] ,
+        :rulingText """If the permanent is an illegal target by the time Chaos Warp tries to resolve, it won't resolve and none of its effects will occur. No library will be shuffled and no card will be revealed."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2011-09-22"^^xsd:date ;
-        :rulingText """The owner of a token is the player under whose control the token was put onto the battlefield. If a token is shuffled into a player's library this way, that player shuffles before revealing the top card of that library."""@en ] ,
+        :rulingText """If the revealed card is not a permanent card, it remains on top of that library."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2011-09-22"^^xsd:date ;
         :rulingText """If the revealed card is a permanent card but can't enter (perhaps because it's an Aura with nothing to enchant), it remains on top of that library."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2011-09-22"^^xsd:date ;
-        :rulingText """If the permanent is an illegal target by the time Chaos Warp tries to resolve, it won't resolve and none of its effects will occur. No library will be shuffled and no card will be revealed."""@en ] ,
+        :rulingText """A permanent card is a card with one or more of the following card types: artifact, creature, enchantment, land, or planeswalker."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2011-09-22"^^xsd:date ;
-        :rulingText """A permanent card is a card with one or more of the following card types: artifact, creature, enchantment, land, or planeswalker."""@en ] .
+        :rulingText """The owner of a token is the player under whose control the token was put onto the battlefield. If a token is shuffled into a player's library this way, that player shuffles before revealing the top card of that library."""@en ] .
 
 :ArcaneSignetEdgeOfEternitiesCommander53 rdf:type owl:NamedIndividual ,
                   :Card ;
@@ -1104,13 +1104,13 @@ Draw two cards, then proliferate. (Choose any number of permanents and/or player
     :hasRuling
       [ rdf:type :Ruling ;
         :rulingDate "2020-11-10"^^xsd:date ;
-        :rulingText """If you have two commanders, the ability adds one mana of any color in their combined color identities."""@en ] ,
-      [ rdf:type :Ruling ;
-        :rulingDate "2020-11-10"^^xsd:date ;
         :rulingText """If your commander is a card that has no colors in its color identity, Arcane Signet's ability produces no mana. It doesn't produce {C}."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2020-11-10"^^xsd:date ;
-        :rulingText """If you don't have a commander, Arcane Signet's ability produces no mana."""@en ] .
+        :rulingText """If you don't have a commander, Arcane Signet's ability produces no mana."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2020-11-10"^^xsd:date ;
+        :rulingText """If you have two commanders, the ability adds one mana of any color in their combined color identities."""@en ] .
 
 :CloudKey rdf:type owl:NamedIndividual ,
                   :Card ;
@@ -2045,43 +2045,43 @@ You may have this creature enter as a copy of any artifact or creature on the ba
     :hasRuling
       [ rdf:type :Ruling ;
         :rulingDate "2023-11-10"^^xsd:date ;
-        :rulingText """Any continuous effects with a "for as long as" duration ignore phased-out objects. If ignoring those objects causes the effect's conditions to no longer be met, the duration will expire."""@en ] ,
+        :rulingText """An ability that triggers "Whenever you proliferate" triggers even if you chose no permanents or players while doing so."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2023-11-10"^^xsd:date ;
-        :rulingText """Choices made for permanents as they entered the battlefield are remembered even after they phase in."""@en ] ,
-      [ rdf:type :Ruling ;
-        :rulingDate "2023-11-10"^^xsd:date ;
-        :rulingText """Permanents phase back in during their controller's untap step, immediately before that player untaps their permanents. Creatures that phase in this way are able to attack and pay a cost of {T} during that turn. If a permanent had counters on it when it phased out, it will have those counters when it phases back in."""@en ] ,
+        :rulingText """You don't have to choose every permanent or player that has a counter, only the ones you want to add another counter to. Since "any number" includes zero, you don't have to choose any permanents at all, and you don't have to choose any players at all."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2023-11-10"^^xsd:date ;
         :rulingText """As a creature is phased out, Auras and Equipment attached to it also phase out at the same time. Those Auras and Equipment will phase in at the same time that creature does, and they'll phase in still attached to that creature."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2023-11-10"^^xsd:date ;
-        :rulingText """To proliferate, you can choose any permanent that has a counter, including ones controlled by opponents. You can choose any player who has a counter, including opponents. You can't choose cards in any zone other than the battlefield, even if they have counters on them."""@en ] ,
-      [ rdf:type :Ruling ;
-        :rulingDate "2023-11-10"^^xsd:date ;
-        :rulingText """If a player or permanent has more than one kind of counter on it, and you choose for it to get additional counters, it must get one of each kind of counter it already has. You can't have it get just one kind of counter it already has and not the others."""@en ] ,
-      [ rdf:type :Ruling ;
-        :rulingDate "2023-11-10"^^xsd:date ;
-        :rulingText """Players can respond to a spell or ability whose effect includes proliferating. Once that spell or ability starts to resolve, however, and its controller chooses which permanents and players will get new counters, it's too late for anyone to respond."""@en ] ,
+        :rulingText """A phased-out token will phase in at the beginning of its controller's untap step just like a nontoken permanent would."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2023-11-10"^^xsd:date ;
         :rulingText """Phased-out permanents are treated as though they don't exist. They can't be the target of spells or abilities, their static abilities have no effect on the game, their triggered abilities can't trigger, they can't attack or block, and so on."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2023-11-10"^^xsd:date ;
-        :rulingText """An attacking or blocking creature that phases out is removed from combat."""@en ] ,
+        :rulingText """To proliferate, you can choose any permanent that has a counter, including ones controlled by opponents. You can choose any player who has a counter, including opponents. You can't choose cards in any zone other than the battlefield, even if they have counters on them."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2023-11-10"^^xsd:date ;
-        :rulingText """An ability that triggers "Whenever you proliferate" triggers even if you chose no permanents or players while doing so."""@en ] ,
+        :rulingText """Any continuous effects with a "for as long as" duration ignore phased-out objects. If ignoring those objects causes the effect's conditions to no longer be met, the duration will expire."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2023-11-10"^^xsd:date ;
-        :rulingText """A phased-out token will phase in at the beginning of its controller's untap step just like a nontoken permanent would."""@en ] ,
+        :rulingText """Permanents phase back in during their controller's untap step, immediately before that player untaps their permanents. Creatures that phase in this way are able to attack and pay a cost of {T} during that turn. If a permanent had counters on it when it phased out, it will have those counters when it phases back in."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2023-11-10"^^xsd:date ;
         :rulingText """Phasing out doesn't cause any "leaves the battlefield" abilities to trigger. Similarly, phasing in won't cause any "enters the battlefield" abilities to trigger."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2023-11-10"^^xsd:date ;
-        :rulingText """You don't have to choose every permanent or player that has a counter, only the ones you want to add another counter to. Since "any number" includes zero, you don't have to choose any permanents at all, and you don't have to choose any players at all."""@en ] .
+        :rulingText """Choices made for permanents as they entered the battlefield are remembered even after they phase in."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2023-11-10"^^xsd:date ;
+        :rulingText """Players can respond to a spell or ability whose effect includes proliferating. Once that spell or ability starts to resolve, however, and its controller chooses which permanents and players will get new counters, it's too late for anyone to respond."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2023-11-10"^^xsd:date ;
+        :rulingText """If a player or permanent has more than one kind of counter on it, and you choose for it to get additional counters, it must get one of each kind of counter it already has. You can't have it get just one kind of counter it already has and not the others."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2023-11-10"^^xsd:date ;
+        :rulingText """An attacking or blocking creature that phases out is removed from combat."""@en ] .
 
 :TekuthalInquiryDominus rdf:type owl:NamedIndividual ,
                   :Card ;
@@ -2512,7 +2512,7 @@ Artifact spells you cast cost {1} less to cast."""@en ;
       [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :NotLegal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .
 
-:AstralCornucopia rdf:type owl:NamedIndividual ,
+:AstralCornucopiaEdgeOfEternitiesCommander131 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Astral Cornucopia" ;
     :manaCost "{X}{X}{X}" ;
@@ -2811,22 +2811,22 @@ This artifact enters with a charge counter on it for each time it was kicked.
         :rulingText """You can cast Everflowing Chalice without kicking it at all if you wish. However, if Everflowing Chalice has no charge counters on it, activating its last ability won't produce any mana."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2024-11-08"^^xsd:date ;
-        :rulingText """If a spell's kicker cost was paid, the spell is "kicked.\""""@en ] ,
-      [ rdf:type :Ruling ;
-        :rulingDate "2024-11-08"^^xsd:date ;
         :rulingText """The kicker ability doesn't let you pay a kicker cost more than once."""@en ] ,
-      [ rdf:type :Ruling ;
-        :rulingDate "2024-11-08"^^xsd:date ;
-        :rulingText """If you put a permanent with a kicker ability onto the battlefield without casting it, you can't kick it."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2024-11-08"^^xsd:date ;
         :rulingText """If a card or token enters as a copy of a permanent, the new permanent isn't kicked, even if the original was."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2024-11-08"^^xsd:date ;
-        :rulingText """If you copy a kicked spell on the stack, the copy is also kicked. If the copied spell is a permanent spell, the token the copy of that spell becomes when it enters is also kicked."""@en ] ,
+        :rulingText """To determine a spell's total cost, start with the mana cost (or an alternative cost if another card's effect allows you to pay one instead), add any cost increases (such as kicker), then apply any cost reductions. The spell's mana value remains unchanged, no matter what the total cost to cast it was."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2024-11-08"^^xsd:date ;
-        :rulingText """To determine a spell's total cost, start with the mana cost (or an alternative cost if another card's effect allows you to pay one instead), add any cost increases (such as kicker), then apply any cost reductions. The spell's mana value remains unchanged, no matter what the total cost to cast it was."""@en ] .
+        :rulingText """If a spell's kicker cost was paid, the spell is "kicked.\""""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-11-08"^^xsd:date ;
+        :rulingText """If you put a permanent with a kicker ability onto the battlefield without casting it, you can't kick it."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2024-11-08"^^xsd:date ;
+        :rulingText """If you copy a kicked spell on the stack, the copy is also kicked. If the copied spell is a permanent spell, the token the copy of that spell becomes when it enters is also kicked."""@en ] .
 
 :GolemFoundry rdf:type owl:NamedIndividual ,
                   :Card ;
@@ -3424,19 +3424,19 @@ Whenever this creature enters or attacks, create a number of 1/1 colorless Gnome
     :hasRuling
       [ rdf:type :Ruling ;
         :rulingDate "2009-02-01"^^xsd:date ;
+        :rulingText """Exotic Orchard doesn't care about any restrictions or riders your opponents' lands (such as Ancient Ziggurat or Hall of the Bandit Lord) put on the mana they produce. It just cares about colors of mana."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2009-02-01"^^xsd:date ;
+        :rulingText """Exotic Orchard checks the effects of all mana-producing abilities of lands your opponents control, but it doesn't check their costs. For example, Vivid Crag has the ability "{T}, Remove a charge counter from Vivid Crag: Add one mana of any color." If an opponent controls Vivid Crag and you control Exotic Orchard, you can tap Exotic Orchard for any color of mana. It doesn't matter whether Vivid Crag has a charge counter on it, and it doesn't matter whether it's untapped."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2009-02-01"^^xsd:date ;
         :rulingText """The colors of mana are white, blue, black, red, and green. Exotic Orchard can't be tapped for colorless mana, even if a land an opponent controls could produce colorless mana."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2009-02-01"^^xsd:date ;
         :rulingText """Lands that produce mana based only on what other lands "could produce" won't help each other unless some other land allows one of them to actually produce some type of mana. For example, if you control an Exotic Orchard and your opponent controls an Exotic Orchard and a Reflecting Pool, none of those lands would produce mana if their mana abilities were activated. On the other hand, if you control a Forest and an Exotic Orchard, and your opponent controls an Exotic Orchard and a Reflecting Pool, then each of those lands can be tapped to produce {G}. Your opponent's Exotic Orchard can produce {G} because you control a Forest. Your Exotic Orchard and your opponent's Reflecting Pool can each produce {G} because your opponent's Exotic Orchard can produce {G}."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2009-02-01"^^xsd:date ;
-        :rulingText """Exotic Orchard doesn't care about any restrictions or riders your opponents' lands (such as Ancient Ziggurat or Hall of the Bandit Lord) put on the mana they produce. It just cares about colors of mana."""@en ] ,
-      [ rdf:type :Ruling ;
-        :rulingDate "2009-02-01"^^xsd:date ;
-        :rulingText """When determining what colors of mana your opponents' lands could produce, Exotic Orchard takes into account any applicable replacement effects that would apply to those lands' mana abilities (such as Contamination's effect, for example). If there are more than one, consider them in any possible order."""@en ] ,
-      [ rdf:type :Ruling ;
-        :rulingDate "2009-02-01"^^xsd:date ;
-        :rulingText """Exotic Orchard checks the effects of all mana-producing abilities of lands your opponents control, but it doesn't check their costs. For example, Vivid Crag has the ability "{T}, Remove a charge counter from Vivid Crag: Add one mana of any color." If an opponent controls Vivid Crag and you control Exotic Orchard, you can tap Exotic Orchard for any color of mana. It doesn't matter whether Vivid Crag has a charge counter on it, and it doesn't matter whether it's untapped."""@en ] .
+        :rulingText """When determining what colors of mana your opponents' lands could produce, Exotic Orchard takes into account any applicable replacement effects that would apply to those lands' mana abilities (such as Contamination's effect, for example). If there are more than one, consider them in any possible order."""@en ] .
 
 :GlacialFortressEdgeOfEternitiesCommander160 rdf:type owl:NamedIndividual ,
                   :Card ;
@@ -3592,22 +3592,22 @@ Cycling {2} ({2}, Discard this card: Draw a card.)"""@en ;
     :hasRuling
       [ rdf:type :Ruling ;
         :rulingDate "2023-02-04"^^xsd:date ;
-        :rulingText """To proliferate, you can choose any permanent that has a counter, including ones controlled by opponents. You can choose any player who has a counter, including opponents. You can't choose cards in any zone other than the battlefield, even if they have counters on them."""@en ] ,
-      [ rdf:type :Ruling ;
-        :rulingDate "2023-02-04"^^xsd:date ;
         :rulingText """If a permanent ever has both +1/+1 counters and -1/-1 counters on it at the same time, they're removed in pairs as a state-based action so that the permanent has only one of those kinds of counters on it."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2023-02-04"^^xsd:date ;
-        :rulingText """Players can respond to a spell or ability whose effect includes proliferating. Once that spell or ability starts to resolve, however, and its controller chooses which permanents and players will get new counters, it's too late for anyone to respond."""@en ] ,
-      [ rdf:type :Ruling ;
-        :rulingDate "2023-02-04"^^xsd:date ;
-        :rulingText """An ability that triggers "Whenever you proliferate" triggers even if you chose no permanents or players while doing so."""@en ] ,
+        :rulingText """You don't have to choose every permanent or player that has a counter, only the ones you want to add another counter to. Since "any number" includes zero, you don't have to choose any permanents at all, and you don't have to choose any players at all."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2023-02-04"^^xsd:date ;
         :rulingText """If a player or permanent has more than one kind of counter on it, and you choose for it to get additional counters, it must get one of each kind of counter it already has. You can't have it get just one kind of counter it already has and not the others."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2023-02-04"^^xsd:date ;
-        :rulingText """You don't have to choose every permanent or player that has a counter, only the ones you want to add another counter to. Since "any number" includes zero, you don't have to choose any permanents at all, and you don't have to choose any players at all."""@en ] .
+        :rulingText """To proliferate, you can choose any permanent that has a counter, including ones controlled by opponents. You can choose any player who has a counter, including opponents. You can't choose cards in any zone other than the battlefield, even if they have counters on them."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2023-02-04"^^xsd:date ;
+        :rulingText """An ability that triggers "Whenever you proliferate" triggers even if you chose no permanents or players while doing so."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2023-02-04"^^xsd:date ;
+        :rulingText """Players can respond to a spell or ability whose effect includes proliferating. Once that spell or ability starts to resolve, however, and its controller chooses which permanents and players will get new counters, it's too late for anyone to respond."""@en ] .
 
 :LonelySandbar rdf:type owl:NamedIndividual ,
                   :Card ;

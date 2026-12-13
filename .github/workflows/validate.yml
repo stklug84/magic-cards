@@ -14,9 +14,12 @@
 #                           github-workflows rdf-validate workflow
 #     - ttl-lint          : repo conventions and imports (validate_ttl.py)
 #     - sparql-lint       : prefixes and term usage (validate_sparql.py)
-#     - graph-consistency : cross-file graph checks (check_consistency.py)
+#     - graph-consistency : cross-file graph checks (check_consistency.py),
+#                           after the tests of those checks on small graphs
+#                           written for them
 #     - tooling-tests     : the Python graph tooling (the generator's
-#                           helpers, the graph-bundle builder)
+#                           helpers, the graph-bundle builder, the two
+#                           collection tools and the browser they share)
 #     - rust-tests        : the simulator, i.e. the Rust workspace (rust/)
 #                           test suites on Linux and macOS, against this
 #                           repository's own knowledge graph and the
@@ -143,7 +146,7 @@ jobs:
     # columns; the trailing version comment stays because that is the form
     # Dependabot reads and rewrites.
     # yamllint disable-line rule:line-length
-    uses: stklug84/github-workflows/.github/workflows/rdf-validate.yml@b5573d6dbca2f556219f3e4f04f664b82ad1a007  # v4.2.0
+    uses: stklug84/github-workflows/.github/workflows/rdf-validate.yml@1cfb19d35b241fd8c980749bc7ec2eecbd0eafe1  # v4.3.0
     with:
       turtle-glob: "**/*.ttl"
       sparql-glob: "queries/**/*.rq"
@@ -213,15 +216,26 @@ jobs:
           set -euo pipefail
           pip install "rdflib>=7,<8"
 
+      # The checks on graphs with one thing wrong at a time: a check that
+      # never fires passes the real graph just as well.
+      - name: Consistency check tests
+        working-directory: scripts
+        run: |
+          set -euo pipefail
+          python3 -m unittest discover -s mtgvalidate/tests -t .
+
       - name: Run consistency checks
         run: |
           set -euo pipefail
           python3 scripts/check_consistency.py
 
   # The Python graph tooling: the generator's pure helpers, the
-  # graph-bundle builder and the MTG Arena collection tool (stdlib
-  # unittest, no rdflib and no Playwright needed: the arena tests are
-  # offline, on synthetic card data).
+  # graph-bundle builder, the MTG Arena and the paper collection tool and
+  # the browser module they share (stdlib unittest, no rdflib and no
+  # Playwright needed: the collection tools' tests are offline, on
+  # synthetic data). The paper tool's page script is JavaScript and runs
+  # in the runner image's Node.js against a made-up page; its tests skip
+  # themselves where Node.js is missing, so the step asks for it first.
   tooling-tests:
     name: Graph tooling tests
     runs-on: ubuntu-latest
@@ -245,6 +259,19 @@ jobs:
         run: |
           set -euo pipefail
           python3 -m unittest discover -s mtgarena/tests -t .
+
+      - name: Shared browser module tests (offline)
+        working-directory: scripts
+        run: |
+          set -euo pipefail
+          python3 -m unittest discover -s mtgbrowser/tests -t .
+
+      - name: Paper collection tool tests (offline)
+        working-directory: scripts
+        run: |
+          set -euo pipefail
+          node --version
+          python3 -m unittest discover -s mtgpaper/tests -t .
 
   # The simulator (the Rust workspace): unit, integration, property and
   # snapshot tests on the hosts of the release targets. The Comprehensive

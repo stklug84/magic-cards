@@ -69,9 +69,9 @@ legality definitions."""@en .
     :artist "Camille Alquier" ;
     :hasLanguage :English ;
     # Note: keyword "Incorporate" not defined in MagicCardsOntology
-    :printedText """When Scrutiny of the Guildpact enters, you may choose a creature card in your hand. If you do, that card perpetually incorporates {W} and gains "When you cast this spell, create a 2/2 white and blue Detective creature token."
+    :printedText """When this enchantment enters, you may choose a creature card in your hand. If you do, that card perpetually incorporates {W} and gains "When you cast this spell, create a 2/2 white and blue Detective creature token."
 Multicolored creatures you control get +1/+1."""@en ;
-    :oracleText """When Scrutiny of the Guildpact enters, you may choose a creature card in your hand. If you do, that card perpetually incorporates {W} and gains "When you cast this spell, create a 2/2 white and blue Detective creature token."
+    :oracleText """When this enchantment enters, you may choose a creature card in your hand. If you do, that card perpetually incorporates {W} and gains "When you cast this spell, create a 2/2 white and blue Detective creature token."
 Multicolored creatures you control get +1/+1."""@en ;
     :flavorText """The Chamber of the Guildpact could be rebuilt, but faith in the guilds would not be restored so easily."""@en ;
     :scryfallUrl "https://scryfall.com/card/ymkm/1/scrutiny-of-the-guildpact"^^xsd:anyURI ;
@@ -112,9 +112,9 @@ Multicolored creatures you control get +1/+1."""@en ;
     :toughness "4" ;
     :toughnessValue "4"^^xsd:integer ;
     # Note: keyword "Incorporate" not defined in MagicCardsOntology
-    :printedText """When Lurking Spinecrawler enters, you may choose a nonland card in your hand. If you do, that card perpetually incorporates {1}{B} and gains "When you cast this spell, each opponent sacrifices a creature. Each opponent who can't discards a card."
+    :printedText """When this creature enters, you may choose a nonland card in your hand. If you do, that card perpetually incorporates {1}{B} and gains "When you cast this spell, each opponent sacrifices a creature of their choice. Each opponent who can't discards a card."
 Whenever you cast a multicolored spell, for each of that spell's colors, each opponent loses 1 life and you gain 1 life."""@en ;
-    :oracleText """When Lurking Spinecrawler enters, you may choose a nonland card in your hand. If you do, that card perpetually incorporates {1}{B} and gains "When you cast this spell, each opponent sacrifices a creature. Each opponent who can't discards a card."
+    :oracleText """When this creature enters, you may choose a nonland card in your hand. If you do, that card perpetually incorporates {1}{B} and gains "When you cast this spell, each opponent sacrifices a creature of their choice. Each opponent who can't discards a card."
 Whenever you cast a multicolored spell, for each of that spell's colors, each opponent loses 1 life and you gain 1 life."""@en ;
     :scryfallUrl "https://scryfall.com/card/ymkm/10/lurking-spinecrawler"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
@@ -199,10 +199,10 @@ Solved — Whenever you attack with one or more creatures, this Case deals that 
     :hasKeywordAbility :Trample ,
                        :Disguise ;
     :printedText """Trample
-When Concert Kaboomist enters or is turned face up, it deals X damage to target opponent, where X is the number of noncreature spells you've cast since the beginning of your last turn.
+When this creature enters or is turned face up, it deals X damage to target opponent, where X is the number of noncreature spells you've cast since the beginning of your last turn.
 Disguise {R}"""@en ;
     :oracleText """Trample
-When Concert Kaboomist enters or is turned face up, it deals X damage to target opponent, where X is the number of noncreature spells you've cast since the beginning of your last turn.
+When this creature enters or is turned face up, it deals X damage to target opponent, where X is the number of noncreature spells you've cast since the beginning of your last turn.
 Disguise {R}"""@en ;
     :flavorText """On special occasions, the Hellbender orchestra will cap off their performance with a virtuoso bomb solo."""@en ;
     :scryfallUrl "https://scryfall.com/card/ymkm/14/concert-kaboomist"^^xsd:anyURI ;
@@ -242,8 +242,8 @@ Disguise {R}"""@en ;
     :powerValue "3"^^xsd:integer ;
     :toughness "3" ;
     :toughnessValue "3"^^xsd:integer ;
-    :printedText """At the beginning of each combat, Sproutwatch Dryad gains flying until end of turn if a creature you control or a card in your hand has flying. The same is true for first strike, double strike, deathtouch, haste, hexproof, indestructible, lifelink, menace, reach, trample, and vigilance."""@en ;
-    :oracleText """At the beginning of each combat, Sproutwatch Dryad gains flying until end of turn if a creature you control or a card in your hand has flying. The same is true for first strike, double strike, deathtouch, haste, hexproof, indestructible, lifelink, menace, reach, trample, and vigilance."""@en ;
+    :printedText """At the beginning of each combat, this creature gains flying until end of turn if a creature you control or a card in your hand has flying. The same is true for first strike, double strike, deathtouch, haste, hexproof, indestructible, lifelink, menace, reach, trample, and vigilance."""@en ;
+    :oracleText """At the beginning of each combat, this creature gains flying until end of turn if a creature you control or a card in your hand has flying. The same is true for first strike, double strike, deathtouch, haste, hexproof, indestructible, lifelink, menace, reach, trample, and vigilance."""@en ;
     :flavorText """"The Conclave is much like a root system—branching, yet unified. See the connections, and you can tap into their power.\""""@en ;
     :scryfallUrl "https://scryfall.com/card/ymkm/20/sproutwatch-dryad"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
@@ -289,9 +289,9 @@ Disguise {R}"""@en ;
     :hasKeywordAbility :Convoke ;
     # Note: keyword "Draft from a spellbook" not defined in MagicCardsOntology
     :printedText """Convoke
-When Emmara, Voice of the Conclave enters, draft a card from Emmara, Voice of the Conclave's spellbook."""@en ;
+When Emmara enters, draft a card from Emmara, Voice of the Conclave's spellbook."""@en ;
     :oracleText """Convoke
-When Emmara, Voice of the Conclave enters, draft a card from Emmara, Voice of the Conclave's spellbook."""@en ;
+When Emmara enters, draft a card from Emmara, Voice of the Conclave's spellbook."""@en ;
     :flavorText """"While Trostani heals, someone must guide the way.\""""@en ;
     :scryfallUrl "https://scryfall.com/card/ymkm/22/emmara-voice-of-the-conclave"^^xsd:anyURI ;
     :isAvailableOn :MTGArena ;
@@ -334,8 +334,8 @@ When Emmara, Voice of the Conclave enters, draft a card from Emmara, Voice of th
     :toughness "1" ;
     :toughnessValue "1"^^xsd:integer ;
     # Note: keyword "Conjure" not defined in MagicCardsOntology
-    :printedText """When Izzet Polarizer dies, conjure a card named Ionize or a card named Electrolyze into your hand. (Your choice is not revealed to other players.)"""@en ;
-    :oracleText """When Izzet Polarizer dies, conjure a card named Ionize or a card named Electrolyze into your hand. (Your choice is not revealed to other players.)"""@en ;
+    :printedText """When this creature dies, conjure a card named Ionize or a card named Electrolyze into your hand. (Your choice is not revealed to other players.)"""@en ;
+    :oracleText """When this creature dies, conjure a card named Ionize or a card named Electrolyze into your hand. (Your choice is not revealed to other players.)"""@en ;
     :flavorText """"The experiment went off without a hitch—only one casualty!"
 —Zibens, Izzet record-keeper"""@en ;
     :scryfallUrl "https://scryfall.com/card/ymkm/24/izzet-polarizer"^^xsd:anyURI ;
@@ -372,9 +372,9 @@ When Emmara, Voice of the Conclave enters, draft a card from Emmara, Voice of th
     :cardNumber "27"^^xsd:integer ;
     :artist "Francisco Miyara" ;
     :hasLanguage :English ;
-    :printedText """When Scour the Scene enters, create a 2/2 white and blue Detective creature token.
+    :printedText """When this enchantment enters, create a 2/2 white and blue Detective creature token.
 Whenever you sacrifice an artifact, choose a creature card in your hand or a creature you control. It perpetually gets +1/+0."""@en ;
-    :oracleText """When Scour the Scene enters, create a 2/2 white and blue Detective creature token.
+    :oracleText """When this enchantment enters, create a 2/2 white and blue Detective creature token.
 Whenever you sacrifice an artifact, choose a creature card in your hand or a creature you control. It perpetually gets +1/+0."""@en ;
     :flavorText """"Leave no molecule unscanned.\""""@en ;
     :scryfallUrl "https://scryfall.com/card/ymkm/27/scour-the-scene"^^xsd:anyURI ;

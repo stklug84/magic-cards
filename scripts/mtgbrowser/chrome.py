@@ -1,16 +1,19 @@
 """Chrome on a dedicated profile, attached over CDP.
 
-Chrome >= 136 refuses remote debugging on the default profile, so the tool
-keeps its own profile under ``~/.cache/mtga-collection/`` (outside the
-repository; it holds nothing but the Untapped.gg login, which is never
-printed).  ``login`` starts that profile as a plain Chrome so Google /
-Discord / Twitch sign-in works; every other live command starts the same
-binary on the same profile with ``--remote-debugging-port=0`` and attaches
-Playwright over CDP.  A session always closes the Chrome it started.
+Chrome >= 136 refuses remote debugging on the default profile, so each
+collection tool keeps a profile of its own under its state directory
+(``~/.cache/mtga-collection/`` for the MTG Arena tool,
+``~/.cache/moxfield-collection/`` for the paper one; outside the repository,
+and holding nothing but the login to the site the tool reads, which is never
+printed).  ``login`` starts that profile as a plain Chrome so the site's
+sign-in works, Google / Discord / Twitch included; every other live command
+starts the same binary on the same profile with ``--remote-debugging-port=0``
+and attaches Playwright over CDP.  A session always closes the Chrome it
+started.
 
 Because Chrome allows remote debugging on this profile, any program running
 as the user could start it with a DevTools port and read its cookies.  The
-Untapped.gg session has to stay; the sign-in providers' sessions do not, so a
+site's session has to stay; the sign-in providers' sessions do not, so a
 session deletes every Google, YouTube, Discord and Twitch cookie when it
 starts and again before Chrome quits (``forget_providers``): the profile
 keeps no provider login at rest.
@@ -38,7 +41,6 @@ if TYPE_CHECKING:
     Log = Callable[[str], None]
 
 DEFAULT_BINARY = Path("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
-DEFAULT_STATE_DIR = Path("~/.cache/mtga-collection").expanduser()
 #: seconds to wait for Chrome to quit, open its DevTools port, show a page
 QUIT_GRACE = 20.0
 QUIT_TIMEOUT = 30.0
@@ -49,9 +51,10 @@ CONNECT_TIMEOUT_MS = 30_000
 PAGE_TIMEOUT_MS = 60_000
 #: the exit status of a process ended by SIGTERM
 SIGTERM_STATUS = 143
-#: the sign-in providers Untapped.gg offers, by the domains of their cookies:
-#: Google (google.<country>, and youtube.com, where a Google login also sets
-#: its session), Discord and Twitch.  A domain matches with its subdomains.
+#: the sign-in providers a site may offer (Untapped.gg offers all three), by
+#: the domains of their cookies: Google (google.<country>, and youtube.com,
+#: where a Google login also sets its session), Discord and Twitch.  A domain
+#: matches with its subdomains.
 PROVIDER_DOMAINS = re.compile(
     r"(?:^|\.)(?:google\.[a-z]{2,3}(?:\.[a-z]{2})?|youtube\.com"
     r"|discord(?:app)?\.com|twitch\.tv)$",
@@ -76,8 +79,9 @@ class Forgotten:
 
 
 def _stdout(line: str) -> None:
-    """Write one line to standard output (the default log)."""
+    """Write one line to standard output, at once (the default log)."""
     sys.stdout.write(line + "\n")
+    sys.stdout.flush()
 
 
 def _cookies(count: int) -> str:
@@ -86,15 +90,20 @@ def _cookies(count: int) -> str:
 
 
 class ChromeConfig:
-    """Where the Chrome binary is and where the tool keeps its state."""
+    """Where the Chrome binary is and where a tool keeps its state."""
 
     def __init__(
         self,
+        *,
+        state_dir: Path | str,
         binary: Path | str = DEFAULT_BINARY,
-        state_dir: Path | str = DEFAULT_STATE_DIR,
         profile_dir: Path | str | None = None,
     ) -> None:
-        """Expand the paths; the profile defaults to ``<state_dir>/chrome-profile``."""
+        """Expand the paths; the profile defaults to ``<state_dir>/chrome-profile``.
+
+        Every tool names a state directory of its own: two tools on one
+        profile would share their logins.
+        """
         self.binary = Path(binary).expanduser()
         self.state_dir = Path(state_dir).expanduser()
         self.profile_dir = (

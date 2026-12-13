@@ -13,8 +13,10 @@ sweep:
 2. `python3 scripts/validate_ttl.py`
 3. `python3 scripts/validate_sparql.py`
 4. `python3 scripts/check_consistency.py`
-5. the `mtgcards` unit suite from `scripts/` (plus `cargo test` from
-   `rust/` when the change touched the simulator)
+5. the `mtgcards` and `mtgvalidate` unit suites from `scripts/` (plus
+   `mtgarena`, `mtgpaper` and `mtgbrowser` when the change touched a
+   collection tool, and `cargo test` from `rust/` when it touched the
+   simulator)
 
 OWL reasoning (`robot reason --reasoner hermit`) is **not** part of the
 standard sweep — on CI's runners it takes 2–3 min for the ontology and

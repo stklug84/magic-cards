@@ -8,8 +8,9 @@ input ``scripts/generate_individuals.py`` turns into card individuals and
 ``MagicArenaCollection.ttl``) with a Moxfield CSV and an Arena-format list.
 
 Modules: ``catalog`` (card data and resolution), ``untapped`` (the site),
-``chrome`` (the browser), ``render`` (the files) and ``cli`` (the commands).
-Repository tooling only: the package is not part of the magic-cards-tools
-wheel, and only the live commands need Playwright (``uv run`` installs it
-from the script's inline metadata).
+``render`` (the files) and ``cli`` (the commands); the browser is
+``mtgbrowser.chrome``, shared with the paper collection's tool. Repository
+tooling only: the package is not part of the magic-cards-tools wheel, and
+only the live commands need Playwright (``uv run`` installs it from the
+script's inline metadata).
 """

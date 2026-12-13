@@ -111,7 +111,7 @@ legality definitions."""@en .
         :rulingDate "2018-10-05"^^xsd:date ;
         :rulingText """Tokens that aren't a copy of something else don't have a mana cost. Anything without a mana cost normally has a mana value of 0."""@en ] .
 
-:TempleGarden rdf:type owl:NamedIndividual ,
+:TempleGardenGuildsOfRavnica258 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Temple Garden" ;
     :manaValue "0"^^xsd:nonNegativeInteger ;

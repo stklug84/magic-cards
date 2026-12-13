@@ -29,7 +29,7 @@ reads it (its reader globs ``sets/`` directly): the two collection graphs
 and the synergy graphs import it, so leaving it out makes the bundle fail
 its own owl:imports resolution check.
 
-Deliberately excluded: the inventories ``collection.csv`` and
+Deliberately excluded: the inventories ``paper-collection.json`` and
 ``arena-collection.json`` (private, untracked) and ``MagicCompRules-*.txt``
 (not redistributable; consumers fetch it from Wizards using the manifest's
 ``cr_version``).

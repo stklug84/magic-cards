@@ -1,0 +1,64 @@
+# The binders of a collection: one row per binder with the number of
+# collection entries it holds copies of and the number of copies it holds,
+# followed by one row "(no binder)" for the copies kept in no binder. A
+# binder without copies is listed with zeros.
+#
+# The ?copies column adds up to the size of the collection (10_collection/01).
+# The ?entries column does not: the copies of one entry can be spread over
+# several binders, and some of them can be in none.
+#
+# Copies in no binder are an entry's mc:quantity minus the
+# mc:placementQuantity of its placements that name a binder (mc:inBinder).
+# They include the copies of placements that carry a note only.
+#
+# PARAMETERS:
+#   ?collection - the collection to query
+
+PREFIX mc:   <urn:stklug84:MagicCardsOntology:2026-02-27#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?binder ?entries ?copies WHERE {
+  VALUES ?collection { mc:MagicCardCollection }
+
+  {
+    # one row per binder; the OPTIONAL keeps a binder without copies
+    SELECT ?collection ?binder (0 AS ?rank)
+           (COUNT(DISTINCT ?e)      AS ?entries)
+           (SUM(COALESCE(?n, 0))    AS ?copies)
+    WHERE {
+      ?collection mc:hasBinder ?b .
+      ?b rdfs:label ?binder .
+      OPTIONAL {
+        ?p mc:inBinder          ?b ;
+           mc:placementQuantity ?n .
+        ?e mc:hasPlacement ?p .
+        ?collection mc:hasCollectionEntry ?e .
+      }
+    }
+    GROUP BY ?collection ?b ?binder
+  }
+  UNION
+  {
+    # the copies in no binder, over every entry of the collection
+    SELECT ?collection ("(no binder)" AS ?binder) (1 AS ?rank)
+           (SUM(IF(?loose > 0, 1, 0)) AS ?entries)
+           (SUM(?loose)               AS ?copies)
+    WHERE {
+      ?collection mc:hasCollectionEntry ?e .
+      ?e mc:quantity ?qty .
+      OPTIONAL {
+        # copies of the entry that are in a binder; an entry without such
+        # a placement has no row here
+        SELECT ?e (SUM(?n) AS ?inBinders) WHERE {
+          ?e mc:hasPlacement ?p .
+          ?p mc:inBinder          ?b ;
+             mc:placementQuantity ?n .
+        }
+        GROUP BY ?e
+      }
+      BIND(?qty - COALESCE(?inBinders, 0) AS ?loose)
+    }
+    GROUP BY ?collection
+  }
+}
+ORDER BY ?rank ?binder

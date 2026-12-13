@@ -447,10 +447,10 @@ Flying
     :hasRuling
       [ rdf:type :Ruling ;
         :rulingDate "2012-05-01"^^xsd:date ;
-        :rulingText """If you and an opponent both lose life simultaneously, and this causes your life total to become 0 or less, you'll lose the game before Exquisite Blood's triggered ability can resolve."""@en ] ,
+        :rulingText """Damage dealt to an opponent usually causes that opponent to lose life. An opponent paying life also causes loss of life."""@en ] ,
       [ rdf:type :Ruling ;
         :rulingDate "2012-05-01"^^xsd:date ;
-        :rulingText """Damage dealt to an opponent usually causes that opponent to lose life. An opponent paying life also causes loss of life."""@en ] .
+        :rulingText """If you and an opponent both lose life simultaneously, and this causes your life total to become 0 or less, you'll lose the game before Exquisite Blood's triggered ability can resolve."""@en ] .
 
 :LawmagesBinding rdf:type owl:NamedIndividual ,
                   :Card ;
@@ -527,6 +527,131 @@ Enchanted creature can't attack or block, and its activated abilities can't be a
                    :MTGArena ;
     :arenaId "72526"^^xsd:positiveInteger ;
     :arenaName "Dreamstone Hedron" ;
+    :arenaSetCode "JMP" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .
+
+:GuardianIdol rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Guardian Idol" ;
+    :manaCost "{2}" ;
+    :manaValue "2"^^xsd:nonNegativeInteger ;
+    :hasCardType :Artifact ;
+    :hasRarity :Uncommon ;
+    :isInSet :Jumpstart ;
+    :cardNumber "467"^^xsd:integer ;
+    :artist "Igor Kieryluk" ;
+    :hasLanguage :English ;
+    :producesMana :Colorless ;
+    :printedText """This artifact enters tapped.
+{T}: Add {C}.
+{2}: This artifact becomes a 2/2 Golem artifact creature until end of turn."""@en ;
+    :oracleText """This artifact enters tapped.
+{T}: Add {C}.
+{2}: This artifact becomes a 2/2 Golem artifact creature until end of turn."""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=489450"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/jmp/467/guardian-idol"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ;
+    :arenaId "72529"^^xsd:positiveInteger ;
+    :arenaName "Guardian Idol" ;
+    :arenaSetCode "JMP" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] ;
+    :hasRuling
+      [ rdf:type :Ruling ;
+        :rulingDate "2008-08-01"^^xsd:date ;
+        :rulingText """A noncreature permanent that turns into a creature can attack, and its {T} abilities can be activated, only if its controller has continuously controlled that permanent since the beginning of their most recent turn. It doesn't matter how long the permanent has been a creature."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2017-11-17"^^xsd:date ;
+        :rulingText """If Guardian Idol has any +1/+1 counters on it, those counters will remain on it after it stops being a creature. Those counters will have no effect as long as Guardian Idol isn't a creature, but they will apply again if it later becomes a creature."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2017-11-17"^^xsd:date ;
+        :rulingText """Activating the last ability of Guardian Idol while it's already a creature will override any effects that set its power or toughness to a specific value. Effects that modify power or toughness without setting them to a specific value will continue to apply."""@en ] .
+
+:HedronArchiveJumpstart468 rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Hedron Archive" ;
+    :manaCost "{4}" ;
+    :manaValue "4"^^xsd:nonNegativeInteger ;
+    :hasCardType :Artifact ;
+    :hasRarity :Uncommon ;
+    :isInSet :Jumpstart ;
+    :cardNumber "468"^^xsd:integer ;
+    :artist "Craig J Spearing" ;
+    :hasLanguage :English ;
+    :producesMana :Colorless ;
+    :printedText """{T}: Add {C}{C}.
+{2}, {T}, Sacrifice this artifact: Draw two cards."""@en ;
+    :oracleText """{T}: Add {C}{C}.
+{2}, {T}, Sacrifice this artifact: Draw two cards."""@en ;
+    :flavorText """"You've begun to understand the hedrons' true purpose," said Ugin. "The Eldrazi can be imprisoned."
+"And how did that work out last time?" asked Jace."""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=489451"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/jmp/468/hedron-archive"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ;
+    :arenaId "72530"^^xsd:positiveInteger ;
+    :arenaName "Hedron Archive" ;
+    :arenaSetCode "JMP" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :Legal ] .
+
+:BuriedRuinJumpstart491 rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Buried Ruin" ;
+    :manaValue "0"^^xsd:nonNegativeInteger ;
+    :hasCardType :Land ;
+    :hasRarity :Uncommon ;
+    :isInSet :Jumpstart ;
+    :cardNumber "491"^^xsd:integer ;
+    :artist "Franz Vohwinkel" ;
+    :hasLanguage :English ;
+    :producesMana :Colorless ;
+    :printedText """{T}: Add {C}.
+{2}, {T}, Sacrifice this land: Return target artifact card from your graveyard to your hand."""@en ;
+    :oracleText """{T}: Add {C}.
+{2}, {T}, Sacrifice this land: Return target artifact card from your graveyard to your hand."""@en ;
+    :flavorText """History has buried its treasures deep."""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=489474"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/jmp/491/buried-ruin"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ;
+    :arenaId "72553"^^xsd:positiveInteger ;
+    :arenaName "Buried Ruin" ;
     :arenaSetCode "JMP" ;
     :hasLegality
       [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,

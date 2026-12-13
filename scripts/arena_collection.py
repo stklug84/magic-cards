@@ -5,7 +5,7 @@
 # ///
 """Pull the MTG Arena collection from Untapped.gg into arena-collection.json.
 
-The generator's second inventory, next to collection.csv: run this before
+The generator's second inventory, next to paper-collection.json: run this before
 the pipeline whenever the Arena collection changed. ``uv run`` installs
 Playwright from the metadata above; it attaches to the installed Google
 Chrome and downloads no browser. See ``mtgarena.cli`` for the commands:
@@ -21,7 +21,8 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-from mtgarena.cli import isolate_from_ambient_pythonpath, main
+from mtgarena.cli import main
+from mtgbrowser.script import isolate_from_ambient_pythonpath
 
 if __name__ == "__main__":
     isolate_from_ambient_pythonpath(Path(__file__).resolve())

@@ -55,7 +55,7 @@ legality definitions."""@en .
 #
 ################################################################################
 
-:TemperedSteel rdf:type owl:NamedIndividual ,
+:TemperedSteelDoubleMasters34 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Tempered Steel" ;
     :manaCost "{1}{W}{W}" ;
@@ -134,7 +134,7 @@ Sacrifice this creature: Put two charge counters on target artifact."""@en ;
       [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :NotLegal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .
 
-:JhoirasFamiliar rdf:type owl:NamedIndividual ,
+:JhoirasFamiliarDoubleMasters265 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Jhoira's Familiar" ;
     :manaCost "{4}" ;

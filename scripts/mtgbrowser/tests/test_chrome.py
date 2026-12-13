@@ -1,4 +1,4 @@
-"""Chrome: the sign-in providers' cookies a session deletes from the profile.
+"""Chrome: a tool's profile, and the sign-in providers' cookies a session deletes.
 
 The profile is a fake cookie store behind the two DevTools protocol commands
 the clean-up sends, so nothing starts Chrome.
@@ -6,10 +6,13 @@ the clean-up sends, so nothing starts Chrome.
 
 from __future__ import annotations
 
+import sys
 import unittest
+from pathlib import Path
 from typing import TYPE_CHECKING, Any, cast
+from unittest import mock
 
-from mtgarena import chrome
+from mtgbrowser import chrome
 
 if TYPE_CHECKING:
     from playwright.sync_api import Browser, BrowserContext, Page
@@ -108,6 +111,46 @@ class FakeContext:
     def new_cdp_session(self, _page: object) -> FakeProfile:
         """Return the page-level session."""
         return self.profile
+
+
+class ConfigTests(unittest.TestCase):
+    """Where a tool keeps its Chrome profile."""
+
+    def test_the_profile_lives_under_the_tools_state_directory(self) -> None:
+        """Each tool names its state directory; the profile and PID file follow."""
+        cfg = chrome.ChromeConfig(state_dir="/state/of-a-tool")
+        self.assertEqual(cfg.profile_dir, Path("/state/of-a-tool/chrome-profile"))
+        self.assertEqual(cfg.pid_file, Path("/state/of-a-tool/chrome.pid"))
+        self.assertEqual(cfg.binary, chrome.DEFAULT_BINARY)
+
+    def test_the_profile_can_live_elsewhere(self) -> None:
+        """--profile-dir overrides the profile, not the state directory."""
+        cfg = chrome.ChromeConfig(state_dir="/state", profile_dir="/elsewhere")
+        self.assertEqual(cfg.profile_dir, Path("/elsewhere"))
+        self.assertEqual(cfg.pid_file, Path("/state/chrome.pid"))
+
+    def test_there_is_no_shared_default_state_directory(self) -> None:
+        """Two tools on one profile would share their logins."""
+        nothing: dict[str, Any] = {}
+        with self.assertRaises(TypeError):
+            chrome.ChromeConfig(**nothing)
+
+
+class LogTests(unittest.TestCase):
+    """The default log of a session."""
+
+    def test_a_line_is_written_at_once(self) -> None:
+        """What a session reports shows while the session runs, piped or not."""
+        stream = mock.MagicMock()
+        with mock.patch.object(sys, "stdout", stream):
+            chrome._stdout("deleted 2 sign-in provider cookies")  # noqa: SLF001 - the unit under test
+        self.assertEqual(
+            stream.mock_calls,
+            [
+                mock.call.write("deleted 2 sign-in provider cookies\n"),
+                mock.call.flush(),
+            ],
+        )
 
 
 class ProviderDomainTests(unittest.TestCase):

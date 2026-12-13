@@ -139,7 +139,7 @@ the card individuals it relates."""@en .
                               :TheSeventhDoctor ,  # Investigate makes Clue+Food+Treasure
                               :TheThirdDoctor ,  # His ETB token becomes Clue+Food+Treasure
                               :TirelessProvisioner ,  # landfall Food/Treasure becomes all three
-                              :TirelessTracker ,  # Each investigate Clue becomes Clue+Food+Treasure
+                              :TirelessTrackerMarchOfTheMachineCommander314 ,  # Each investigate Clue becomes Clue+Food+Treasure
                               :TreasureVaultAetherdriftCommander180 ,  # Each Treasure made becomes Clue+Food+Treasure
                               :WeirdingWood .  # Investigate Clue becomes Clue+Food+Treasure
 :AcademyManufactor :enables :AceFearlessRebel ,  # extra artifact tokens to sacrifice
@@ -170,13 +170,13 @@ the card individuals it relates."""@en .
                             :WeftstalkerArdent .  # Bonus artifact tokens entering add pings
 
 # --- Academy Ruins ---
-:AcademyRuins :amplifies :CovetedJewel ,  # Rebuys the Jewel to draw three again
-                         :DreamstoneHedronCommanderLegends307 ,  # Sac for three cards, then rebuy it
-                         :MeteorGolemCoreSet2020232 ,  # Rebuys the Golem on top for another removal
-                         :MyrBattlesphereModernHorizons3Commander301 .  # Rebuys Battlesphere for four more Myr
-:AcademyRuins :enables :MysticForgeMagicTheGatheringFallout236 ,  # Recurred artifact on top is cast at once from the library
-                       :PrimaryResearch ,  # Topdecking an artifact from the yard turns on the end-step draw
-                       :TheFourthDoctorDoctorWhoCommander2 .  # Recurred artifact on top is the turn's historic cast
+:AcademyRuinsAetherdriftCommander58 :amplifies :CovetedJewel ,  # Rebuys the Jewel to draw three again
+                                               :DreamstoneHedronCommanderLegends307 ,  # Sac for three cards, then rebuy it
+                                               :MeteorGolemCoreSet2020232 ,  # Rebuys the Golem on top for another removal
+                                               :MyrBattlesphereModernHorizons3Commander301 .  # Rebuys Battlesphere for four more Myr
+:AcademyRuinsAetherdriftCommander58 :enables :MysticForgeMagicTheGatheringFallout236 ,  # Recurred artifact on top is cast at once from the library
+                                             :PrimaryResearch ,  # Topdecking an artifact from the yard turns on the end-step draw
+                                             :TheFourthDoctorDoctorWhoCommander2 .  # Recurred artifact on top is the turn's historic cast
 
 # --- Ace's Baseball Bat ---
 :AcesBaseballBat :amplifies :AprilReporterOfTheWeird ,  # {1} legendary equip; +3 power draws three more per hit
@@ -262,7 +262,7 @@ the card individuals it relates."""@en .
                                    :GhiredConclaveExile ,  # Two Rhinos on entry and two populated attackers
                                    :GingerQueenOfSweets ,  # Each upkeep Gingerbrute arrives in pairs
                                    :GoldspanDragon ,  # Attack Treasures doubled, each tapping for two
-                                   :GrandCrescendo ,  # X Citizens become 2X
+                                   :GrandCrescendoRealityFractureCommander26 ,  # X Citizens become 2X
                                    :GrowingRanks ,  # Upkeep populate makes two copies
                                    :GuardedHeir ,  # ETB makes four 3/3 Knights instead of two
                                    :HexhavenBattalion ,  # Three Cadets become six
@@ -295,7 +295,7 @@ the card individuals it relates."""@en .
                                    :StoneIdolGenerator ,  # Doubles the 6/12 Construct token
                                    :TheMasterMultiplied ,  # Doubles myriad token copies
                                    :ThreefoldThunderhulk ,  # ETB and attack Gnome waves are doubled
-                                   :TirelessTracker ,  # Each landfall makes two Clues
+                                   :TirelessTrackerMarchOfTheMachineCommander314 ,  # Each landfall makes two Clues
                                    :TitanForge ,  # Each activation makes two 9/9 Golems
                                    :TriceratonCommander ,  # X Dinosaur tokens become 2X
                                    :TrostaniSelesnyasVoice ,  # Each populate activation makes two copies
@@ -428,7 +428,7 @@ the card individuals it relates."""@en .
 :AethericAmplifier :amplifies :AdagiaWindsweptBastionEdgeOfEternities277 ,  # Doubles its charge counters each turn toward 12+
                               :AnimPakalThousandthMoon ,  # Doubled counters double its Gnome output each attack
                               :ArcadeGannon ,  # Doubled quest counters unlock bigger graveyard casts
-                              :AstralCornucopia ,  # Doubled charge counters double its mana each tap
+                              :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # Doubled charge counters double its mana each tap
                               :DarksteelReactor ,  # Repeated doubling races the Reactor to twenty counters
                               :DawnsireSunstarDreadnought ,  # Sorcery-speed doubling turns 10 counters into the 20/20 flier
                               :ElspethSunsChampion ,  # Doubling loyalty each turn reaches the -7 emblem quickly
@@ -889,11 +889,11 @@ the card individuals it relates."""@en .
                                                       :ThreefoldThunderhulk .  # Casualty copy brings three more Gnomes
 
 # --- Astral Cornucopia ---
-:AstralCornucopia :enables :Delete ,  # Table-clearing X paid from its X-per-counter taps
-                           :Exsanguinate ,  # Lethal X drain paid from its X-per-counter taps
-                           :FinaleOfRevelation ,  # X of 10 full refill paid from its X-per-counter taps
-                           :LuxArtilleryEdgeOfEternitiesCommander140 ,  # X charge counters count toward 30-counter check
-                           :StrokeOfGenius .  # Huge instant-speed X draw paid from its X-per-counter taps
+:AstralCornucopiaEdgeOfEternitiesCommander131 :enables :Delete ,  # Table-clearing X paid from its X-per-counter taps
+                                                       :Exsanguinate ,  # Lethal X drain paid from its X-per-counter taps
+                                                       :FinaleOfRevelation ,  # X of 10 full refill paid from its X-per-counter taps
+                                                       :LuxArtilleryEdgeOfEternitiesCommander140 ,  # X charge counters count toward 30-counter check
+                                                       :StrokeOfGenius .  # Huge instant-speed X draw paid from its X-per-counter taps
 
 # --- Atmospheric Greenhouse ---
 :AtmosphericGreenhouse :enables :DuskLegionDuelist ,  # ETB counter on each creature triggers draw
@@ -904,7 +904,7 @@ the card individuals it relates."""@en .
 
 # --- Atraxa, Praetors' Voice ---
 :AtraxaPraetorsVoice :amplifies :ArcadeGannon ,  # Proliferate grows quest counters: bigger graveyard casts
-                                :AstralCornucopia ,  # Proliferate grows charge counters: more mana per tap
+                                :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # Proliferate grows charge counters: more mana per tap
                                 :DarksteelReactor ,  # Extra charge counters speed the twenty-counter win
                                 :DreadhordeInvasion ,  # End-step proliferate grows the Army again
                                 :ElspethSunsChampion ,  # End-step proliferate fuels her -7 emblem
@@ -1378,15 +1378,15 @@ the card individuals it relates."""@en .
                          :SharkTyphoon .  # Improvised for little mana, still a 5/5 Shark
 
 # --- Brainstorm ---
-:Brainstorm :enables :AberrantResearcher ,  # Put back an instant: the upkeep mill transforms it
-                     :AidFromTheCowl ,  # Instant put-back sets your best permanent on top for Revolt
-                     :JaceMultiverseArchitect ,  # Stack your best creature on top before his -3 reveal
-                     :MassPolymorph ,  # Stack your best creatures on top before the reveal
-                     :MysticForgeMagicTheGatheringFallout236 ,  # Put-back artifacts are cast from the top: no card lost
-                     :NissaLeylineTamer ,  # Respond to landfall: stack a creature under the card it draws
-                     :SyntheticDestiny ,  # Stack your best creatures on top before the end-step reveal
-                     :TheFourthDoctorDoctorWhoCommander2 ,  # Put-back historic card becomes the turn's cast from the top
-                     :VizierOfTheMenagerie .  # Put-back creatures are cast from the top: no card lost
+:BrainstormRealityFractureCommander39 :enables :AberrantResearcher ,  # Put back an instant: the upkeep mill transforms it
+                                               :AidFromTheCowl ,  # Instant put-back sets your best permanent on top for Revolt
+                                               :JaceMultiverseArchitect ,  # Stack your best creature on top before his -3 reveal
+                                               :MassPolymorph ,  # Stack your best creatures on top before the reveal
+                                               :MysticForgeMagicTheGatheringFallout236 ,  # Put-back artifacts are cast from the top: no card lost
+                                               :NissaLeylineTamer ,  # Respond to landfall: stack a creature under the card it draws
+                                               :SyntheticDestiny ,  # Stack your best creatures on top before the end-step reveal
+                                               :TheFourthDoctorDoctorWhoCommander2 ,  # Put-back historic card becomes the turn's cast from the top
+                                               :VizierOfTheMenagerie .  # Put-back creatures are cast from the top: no card lost
 
 # --- Brainsurge ---
 :Brainsurge :enables :AberrantResearcher ,  # Put back an instant: the upkeep mill transforms it
@@ -1505,7 +1505,7 @@ the card individuals it relates."""@en .
                                                        :TatyovaBenthicDruid ,  # Two basics enter at once: two cards and 2 life
                                                        :TheMasterGallifreysEnd ,  # Self-sac fetches two lands, then 4 life or a Hart to reuse
                                                        :TirelessProvisioner ,  # Two basics enter at once: two Treasures or Foods
-                                                       :TirelessTracker .  # Two basics enter at once: two Clues
+                                                       :TirelessTrackerMarchOfTheMachineCommander314 .  # Two basics enter at once: two Clues
 
 # --- Burst Lightning ---
 :BurstLightning :enables :ElementalMascot ,  # Kicked for five mana, it exiles a card to play
@@ -1636,7 +1636,7 @@ the card individuals it relates."""@en .
 # --- Cayth, Famed Mechanist ---
 :CaythFamedMechanist :amplifies :AnimPakalThousandthMoon ,  # Proliferate grows it: more Gnomes each attack
                                 :ArcadeGannon ,  # Proliferate grows quest counters: bigger graveyard casts
-                                :AstralCornucopia ,  # Proliferate grows charge counters: more mana per tap
+                                :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # Proliferate grows charge counters: more mana per tap
                                 :CoalitionRelic ,  # Proliferate adds charge counters
                                 :DarksteelReactor ,  # Extra charge counters speed the twenty-counter win
                                 :EmpoweredAutogenerator ,  # Proliferate grows charge counters: more mana per tap
@@ -1767,13 +1767,13 @@ the card individuals it relates."""@en .
                           :TannukMemorialEnsign ,  # Two basics enter at once: the second trigger draws
                           :TatyovaBenthicDruid ,  # Two basics enter at once: two cards and 2 life
                           :TirelessProvisioner ,  # Two basics enter at once: two Treasures or Foods
-                          :TirelessTracker .  # Two basics enter at once: two Clues
+                          :TirelessTrackerMarchOfTheMachineCommander314 .  # Two basics enter at once: two Clues
 
 # --- Clear Shot ---
 :ClearShot :enables :GnarlbackRhino .  # Removal through the Rhino draws a card
 
 # --- Clock of Omens ---
-:ClockOfOmens :amplifies :AstralCornucopia ,  # Second tap repeats its X mana of one color
+:ClockOfOmens :amplifies :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # Second tap repeats its X mana of one color
                          :BespokeBattlewagonModernHorizons352 ,  # Untapping it allows another energy tap ability each turn
                          :CovetedJewel ,  # Untapped again for three more mana each turn
                          :DreamstoneHedronCommanderLegends307 ,  # Untapped again for {C}{C}{C} more each turn
@@ -1980,7 +1980,7 @@ the card individuals it relates."""@en .
 :ConsumingAberration :enables :AbyssalHarvester .  # Each spell mills opponents, giving fresh creature cards to copy
 
 # --- Contagion Clasp ---
-:ContagionClasp :amplifies :AstralCornucopia ,  # Proliferate grows charge counters: more mana per tap
+:ContagionClasp :amplifies :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # Proliferate grows charge counters: more mana per tap
                            :BrinebornCutthroatMagicTheGatheringFoundations152 ,  # Proliferate grows its +1/+1 counters
                            :BristlingHydra ,  # Proliferate adds energy and +1/+1 counters
                            :BrokersAscendancy ,  # Proliferate stacks its counters further
@@ -2024,28 +2024,28 @@ the card individuals it relates."""@en .
                          :VenserCorpsePuppet .  # Each activation rebuilds The Hollow Sentinel or grants evasion
 
 # --- Contaminated Landscape ---
-:ContaminatedLandscape :enables :ArchitectOfTheUntamed ,  # Fetch and its basic each trigger: two {E} toward the 6/6 Beast
-                                :ElfswornGiant ,  # Fetch and its basic each trigger: two Elf Warrior tokens
-                                :EvolutionSageLorwynEclipsedCommander105 ,  # Fetch and its basic each trigger: two proliferates
-                                :FelidarRetreat ,  # Fetch and its basic each trigger: two Cats or two team pumps
-                                :GenemorphImago ,  # Fetch and its basic: two creatures become 3/3 or 6/6
-                                :GrapplingKraken ,  # Fetch and its basic each trigger: two creatures tapped and stunned
-                                :HearthhullTheWorldseed ,  # Its self-sacrifice drains each opponent 2 at station 8+
-                                :JoGrant ,  # Cycling it puts a +1/+1 counter on Jo Grant
-                                :KothOfTheHomestead ,  # Fetches a basic Plains: a second landfall and a counter
-                                :NissaLeylineTamer ,  # Fetch and its basic each trigger: two cards and a free creature
-                                :NissaWorldsoulSpeaker ,  # Fetch and its basic each trigger: four {E} toward free permanents
-                                :OmnathLocusOfCreation ,  # Fetch and its basic each trigger: gain 4 life, then add {R}{G}{W}{U}
-                                :OmnathLocusOfTheVoid ,  # Fetch and its basic each trigger: four banked mana, +4/+4
-                                :RampagingBaloths ,  # Fetch and its basic each trigger: two 4/4 Beasts
-                                :RoilCartographer ,  # Fetch and its basic each trigger: two {E} toward the draw-three
-                                :SpitfireLagac ,  # Fetch and its basic each trigger: 2 damage to each opponent
-                                :TamObservantSequencer ,  # Fetch and its basic each re-prepare Deep Sight
-                                :TannukMemorialEnsign ,  # Fetch and its basic each trigger: two pings, and the second one draws
-                                :TatyovaBenthicDruid ,  # Fetch and its basic each trigger: two cards and 2 life
-                                :TirelessProvisioner ,  # Fetch and its basic each trigger: two Treasures or Foods
-                                :TirelessTracker ,  # Fetch and its basic each trigger: two Clues
-                                :WeatherMaker .  # Fetch and its basic each trigger: two charge counters for mana or damage
+:ContaminatedLandscapeRealityFractureCommander68 :enables :ArchitectOfTheUntamed ,  # Fetch and its basic each trigger: two {E} toward the 6/6 Beast
+                                                          :ElfswornGiant ,  # Fetch and its basic each trigger: two Elf Warrior tokens
+                                                          :EvolutionSageLorwynEclipsedCommander105 ,  # Fetch and its basic each trigger: two proliferates
+                                                          :FelidarRetreat ,  # Fetch and its basic each trigger: two Cats or two team pumps
+                                                          :GenemorphImago ,  # Fetch and its basic: two creatures become 3/3 or 6/6
+                                                          :GrapplingKraken ,  # Fetch and its basic each trigger: two creatures tapped and stunned
+                                                          :HearthhullTheWorldseed ,  # Its self-sacrifice drains each opponent 2 at station 8+
+                                                          :JoGrant ,  # Cycling it puts a +1/+1 counter on Jo Grant
+                                                          :KothOfTheHomestead ,  # Fetches a basic Plains: a second landfall and a counter
+                                                          :NissaLeylineTamer ,  # Fetch and its basic each trigger: two cards and a free creature
+                                                          :NissaWorldsoulSpeaker ,  # Fetch and its basic each trigger: four {E} toward free permanents
+                                                          :OmnathLocusOfCreation ,  # Fetch and its basic each trigger: gain 4 life, then add {R}{G}{W}{U}
+                                                          :OmnathLocusOfTheVoid ,  # Fetch and its basic each trigger: four banked mana, +4/+4
+                                                          :RampagingBaloths ,  # Fetch and its basic each trigger: two 4/4 Beasts
+                                                          :RoilCartographer ,  # Fetch and its basic each trigger: two {E} toward the draw-three
+                                                          :SpitfireLagac ,  # Fetch and its basic each trigger: 2 damage to each opponent
+                                                          :TamObservantSequencer ,  # Fetch and its basic each re-prepare Deep Sight
+                                                          :TannukMemorialEnsign ,  # Fetch and its basic each trigger: two pings, and the second one draws
+                                                          :TatyovaBenthicDruid ,  # Fetch and its basic each trigger: two cards and 2 life
+                                                          :TirelessProvisioner ,  # Fetch and its basic each trigger: two Treasures or Foods
+                                                          :TirelessTrackerMarchOfTheMachineCommander314 ,  # Fetch and its basic each trigger: two Clues
+                                                          :WeatherMaker .  # Fetch and its basic each trigger: two charge counters for mana or damage
 
 # --- Conversion Apparatus ---
 :ConversionApparatus :enables :AetherRevoltModernHorizons3113 ,  # {3},{T} for {E}{E}{E} turns spare mana into 3 damage each turn
@@ -2055,7 +2055,7 @@ the card individuals it relates."""@en .
 
 # --- Coretapper ---
 :CoretapperEdgeOfEternitiesCommander132 :amplifies :GavelOfTheRighteous .  # Extra charge counter each turn speeds double strike
-:CoretapperEdgeOfEternitiesCommander132 :enables :AstralCornucopia ,  # Charge counters grow mana output
+:CoretapperEdgeOfEternitiesCommander132 :enables :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # Charge counters grow mana output
                                                  :CoalitionRelic ,  # Adds charge counters for burst mana
                                                  :DarksteelReactor ,  # Adds charge counters toward 20-counter win
                                                  :DawnsireSunstarDreadnought ,  # Extra charge counter each turn, two when sacrificed, toward 10+ and 20+
@@ -2234,7 +2234,7 @@ the card individuals it relates."""@en .
                             :TannukMemorialEnsign ,  # Lander fetch triggers landfall: second trigger this turn draws a card
                             :TatyovaBenthicDruid ,  # Lander fetch triggers landfall: an extra card and 1 life
                             :TirelessProvisioner ,  # Lander fetch triggers landfall: an extra Treasure or Food
-                            :TirelessTracker .  # Lander fetch triggers landfall: an extra Clue
+                            :TirelessTrackerMarchOfTheMachineCommander314 .  # Lander fetch triggers landfall: an extra Clue
 
 # --- Davros, Dalek Creator ---
 :DavrosDalekCreatorDoctorWhoCommander1 :enables :EntropicBattlecruiser ,  # Opponents picking discard lose 3 more life to Battlecruiser
@@ -2308,7 +2308,7 @@ the card individuals it relates."""@en .
                           :ArcboundOverseer ,  # doubles its counter pile
                           :ArcboundPrototype ,  # doubles modular counters
                           :ArcboundWandererFifthDawn103 ,  # doubles modular counters
-                          :AstralCornucopia ,  # doubles charge counters
+                          :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # doubles charge counters
                           :DarksteelReactor ,  # Doubles charge counters toward win
                           :DawnsireSunstarDreadnought ,  # ETB doubles its charge counters: 10 becomes the 20+ flier
                           :ElspethSunsChampion ,  # ETB doubles her loyalty, putting the -7 emblem in reach
@@ -2362,7 +2362,7 @@ the card individuals it relates."""@en .
                                                          :TannukMemorialEnsign ,  # Field and its fetched basic trigger: two pings, and the second one draws
                                                          :TatyovaBenthicDruid ,  # Field and its fetched basic trigger: two cards and 2 life
                                                          :TirelessProvisioner ,  # Field and its fetched basic trigger: two Treasures or Foods
-                                                         :TirelessTracker .  # Field and its fetched basic trigger: two Clues
+                                                         :TirelessTrackerMarchOfTheMachineCommander314 .  # Field and its fetched basic trigger: two Clues
 
 # --- Demonic Pact ---
 :DemonicPact :enables :EntropicBattlecruiser .  # Two-card discard mode costs the opponent 6 life
@@ -2422,7 +2422,7 @@ the card individuals it relates."""@en .
                                                          :VitoFanaticOfAclazotz .  # Each sacrifice advances the life, drain and Demon ladder
 
 # --- Disallow ---
-:Disallow :enables :BrinebornCutthroatMagicTheGatheringFoundations152 .  # Counterspell cast on an opponent's turn adds a +1/+1 counter
+:DisallowAetherdriftCommander74 :enables :BrinebornCutthroatMagicTheGatheringFoundations152 .  # Counterspell cast on an opponent's turn adds a +1/+1 counter
 
 # --- Displaced Dinosaurs ---
 :DisplacedDinosaurs :amplifies :DauntlessScrapbot .  # Lander artifact token enters as 7/7 Dinosaur
@@ -2539,7 +2539,7 @@ the card individuals it relates."""@en .
                                               :ArchangelOfThune ,  # Each lifegain puts two counters on every creature
                                               :ArchitectOfTheUntamed ,  # Eight energy buys two 6/6 Beasts
                                               :AshadTheLoneCybermanDoctorWhoCommander113 ,  # doubles sac-trigger counters
-                                              :AstralCornucopia ,  # doubles X charge counters on entry
+                                              :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # doubles X charge counters on entry
                                               :AtmosphericGreenhouse ,  # doubles team +1/+1 counters
                                               :AtraxaPraetorsVoice ,  # Each end-step proliferate puts two counters on your permanents
                                               :BarrensteppeSiege ,  # doubles Abzan end-step counters
@@ -2597,7 +2597,7 @@ the card individuals it relates."""@en .
                                               :GoldspanDragon ,  # Attack Treasures doubled, each tapping for two
                                               :GolemFoundry ,  # Doubled charge counters and doubled Golem tokens
                                               :GoodFortuneUnicorn ,  # Each entering creature gets two counters
-                                              :GrandCrescendo ,  # X Citizens become 2X
+                                              :GrandCrescendoRealityFractureCommander26 ,  # X Citizens become 2X
                                               :GrowingRanks ,  # Upkeep populate makes two copies
                                               :GuardedHeir ,  # ETB makes four 3/3 Knights instead of two
                                               :HangarbackWalker ,  # Counters doubled, then Thopters doubled again on death
@@ -2718,7 +2718,7 @@ the card individuals it relates."""@en .
                                               :ThopterAssembly ,  # Ten Thopters instead of five
                                               :ThreefoldThunderhulk ,  # Doubles Gnome tokens and +1/+1 counters
                                               :TirelessProvisioner ,  # Two tokens per land drop
-                                              :TirelessTracker ,  # Doubles Clue tokens and +1/+1 counters from sacs
+                                              :TirelessTrackerMarchOfTheMachineCommander314 ,  # Doubles Clue tokens and +1/+1 counters from sacs
                                               :TitanForge ,  # Doubles charge counters and the Golem token
                                               :TopiaryLecturer ,  # Increment adds two counters, so its mana climbs twice as fast
                                               :TriceratonCommander ,  # X Dinosaur tokens become 2X
@@ -2888,7 +2888,7 @@ the card individuals it relates."""@en .
                                  :JennyFlint ,  # Clues to sacrifice for counters
                                  :JunkWinder ,  # Investigate Clues tap down permanents
                                  :TheThirdDoctor ,  # Investigate Clue tokens pump him
-                                 :TirelessTracker .  # More Clues to crack for +1/+1 counters
+                                 :TirelessTrackerMarchOfTheMachineCommander314 .  # More Clues to crack for +1/+1 counters
 
 # --- Duskwatch Recruiter // Krallenhorde Howler ---
 :DuskwatchRecruiter :enables :SilverbackElder .  # Discounts creature spells and digs for more cast triggers
@@ -3245,7 +3245,7 @@ the card individuals it relates."""@en .
 :EndlessSands :enables :KayaSpiritsJusticeMurdersAtKarlovManor211 .  # Sands exiles your creature: a token becomes its copy
 
 # --- Energy Chamber ---
-:EnergyChamber :amplifies :AstralCornucopia ,  # A free charge counter every upkeep: more mana per tap
+:EnergyChamber :amplifies :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # A free charge counter every upkeep: more mana per tap
                           :CrystallineCrawler ,  # A free counter every upkeep: an extra mana
                           :EmpoweredAutogenerator ,  # A free charge counter every upkeep: more mana per tap
                           :EtchedOracle ,  # A free counter every upkeep refills its draw-three
@@ -3366,7 +3366,7 @@ the card individuals it relates."""@en .
 
 # --- Evolution Sage ---
 :EvolutionSageLorwynEclipsedCommander105 :amplifies :ArchitectOfTheUntamed ,  # landfall proliferate grows energy
-                                                    :AstralCornucopia ,  # proliferate adds charge counters
+                                                    :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # proliferate adds charge counters
                                                     :CrawlingBarrens ,  # Landfall proliferate grows its +1/+1 counters
                                                     :DarksteelReactor ,  # Landfall proliferate grows charge counters
                                                     :EmpoweredAutogenerator ,  # Proliferate grows charge counters
@@ -3428,7 +3428,7 @@ the card individuals it relates."""@en .
                                                :TannukMemorialEnsign ,  # Fetch and its basic each trigger: two pings, and the second one draws
                                                :TatyovaBenthicDruid ,  # Fetch and its basic each trigger: two cards and 2 life
                                                :TirelessProvisioner ,  # Fetch and its basic each trigger: two Treasures or Foods
-                                               :TirelessTracker ,  # Fetch and its basic each trigger: two Clues
+                                               :TirelessTrackerMarchOfTheMachineCommander314 ,  # Fetch and its basic each trigger: two Clues
                                                :WeatherMaker .  # Fetch and its basic each trigger: two charge counters for mana or damage
 
 # --- Experimental Augury ---
@@ -3463,7 +3463,7 @@ the card individuals it relates."""@en .
                                :TannukMemorialEnsign ,  # Extra land drop per turn fuels second landfall resolution
                                :TatyovaBenthicDruid ,  # Extra land drop each turn: an extra card and 1 life
                                :TirelessProvisioner ,  # Extra land drop each turn: an extra Treasure or Food
-                               :TirelessTracker ,  # Extra land drop yields extra investigate Clue
+                               :TirelessTrackerMarchOfTheMachineCommander314 ,  # Extra land drop yields extra investigate Clue
                                :UnstableAmulet ,  # Permanent casts from the graveyard are not from hand: each pings every opponent
                                :WeatherMaker .  # Extra land drop each turn: another charge counter
 
@@ -3486,7 +3486,7 @@ the card individuals it relates."""@en .
                               :TannukMemorialEnsign ,  # Two basics enter at once: the second trigger draws
                               :TatyovaBenthicDruid ,  # Two basics enter at once: two cards and 2 life
                               :TirelessProvisioner ,  # Two basics enter at once: two Treasures or Foods
-                              :TirelessTracker .  # Two basics enter at once: two Clues
+                              :TirelessTrackerMarchOfTheMachineCommander314 .  # Two basics enter at once: two Clues
 
 # --- Exquisite Blood ---
 :ExquisiteBloodAvacynRestored102 :enables :AjanisPridemateMagicTheGatheringFoundations135 ,  # Lifegain from opponent life loss grows it a counter at a time
@@ -3566,27 +3566,27 @@ the card individuals it relates."""@en .
                               :WildwoodScourge .  # Combat counters on another creature trigger it
 
 # --- Fabled Passage ---
-:FabledPassage :enables :ArchitectOfTheUntamed ,  # Fetch and its basic each trigger: two {E} toward the 6/6 Beast
-                        :ElfswornGiant ,  # Fetch and its basic each trigger: two Elf Warrior tokens
-                        :EvolutionSageLorwynEclipsedCommander105 ,  # Fetch and its basic each trigger: two proliferates
-                        :FelidarRetreat ,  # Fetch and its basic each trigger: two Cats or two team pumps
-                        :GenemorphImago ,  # Fetch and its basic: two creatures become 3/3 or 6/6
-                        :GrapplingKraken ,  # Fetch and its basic each trigger: two creatures tapped and stunned
-                        :HearthhullTheWorldseed ,  # Its self-sacrifice drains each opponent 2 at station 8+
-                        :KothOfTheHomestead ,  # Fetches a basic Plains: a second landfall and a counter
-                        :NissaLeylineTamer ,  # Fetch and its basic each trigger: two cards and a free creature
-                        :NissaWorldsoulSpeaker ,  # Fetch and its basic each trigger: four {E} toward free permanents
-                        :OmnathLocusOfCreation ,  # Fetch and its basic each trigger: gain 4 life, then add {R}{G}{W}{U}
-                        :OmnathLocusOfTheVoid ,  # Fetch and its basic each trigger: four banked mana, +4/+4
-                        :RampagingBaloths ,  # Fetch and its basic each trigger: two 4/4 Beasts
-                        :RoilCartographer ,  # Fetch and its basic each trigger: two {E} toward the draw-three
-                        :SpitfireLagac ,  # Fetch and its basic each trigger: 2 damage to each opponent
-                        :TamObservantSequencer ,  # Passage and its basic each prepare Tam: cast Deep Sight between
-                        :TannukMemorialEnsign ,  # Fetch and its basic each trigger: two pings, and the second one draws
-                        :TatyovaBenthicDruid ,  # Fetch and its basic each trigger: two cards and 2 life
-                        :TirelessProvisioner ,  # Fetch and its basic each trigger: two Treasures or Foods
-                        :TirelessTracker ,  # Fetch and its basic each trigger: two Clues
-                        :WeatherMaker .  # Fetch and its basic each trigger: two charge counters for mana or damage
+:FabledPassageRealityFractureCommander71 :enables :ArchitectOfTheUntamed ,  # Fetch and its basic each trigger: two {E} toward the 6/6 Beast
+                                                  :ElfswornGiant ,  # Fetch and its basic each trigger: two Elf Warrior tokens
+                                                  :EvolutionSageLorwynEclipsedCommander105 ,  # Fetch and its basic each trigger: two proliferates
+                                                  :FelidarRetreat ,  # Fetch and its basic each trigger: two Cats or two team pumps
+                                                  :GenemorphImago ,  # Fetch and its basic: two creatures become 3/3 or 6/6
+                                                  :GrapplingKraken ,  # Fetch and its basic each trigger: two creatures tapped and stunned
+                                                  :HearthhullTheWorldseed ,  # Its self-sacrifice drains each opponent 2 at station 8+
+                                                  :KothOfTheHomestead ,  # Fetches a basic Plains: a second landfall and a counter
+                                                  :NissaLeylineTamer ,  # Fetch and its basic each trigger: two cards and a free creature
+                                                  :NissaWorldsoulSpeaker ,  # Fetch and its basic each trigger: four {E} toward free permanents
+                                                  :OmnathLocusOfCreation ,  # Fetch and its basic each trigger: gain 4 life, then add {R}{G}{W}{U}
+                                                  :OmnathLocusOfTheVoid ,  # Fetch and its basic each trigger: four banked mana, +4/+4
+                                                  :RampagingBaloths ,  # Fetch and its basic each trigger: two 4/4 Beasts
+                                                  :RoilCartographer ,  # Fetch and its basic each trigger: two {E} toward the draw-three
+                                                  :SpitfireLagac ,  # Fetch and its basic each trigger: 2 damage to each opponent
+                                                  :TamObservantSequencer ,  # Passage and its basic each prepare Tam: cast Deep Sight between
+                                                  :TannukMemorialEnsign ,  # Fetch and its basic each trigger: two pings, and the second one draws
+                                                  :TatyovaBenthicDruid ,  # Fetch and its basic each trigger: two cards and 2 life
+                                                  :TirelessProvisioner ,  # Fetch and its basic each trigger: two Treasures or Foods
+                                                  :TirelessTrackerMarchOfTheMachineCommander314 ,  # Fetch and its basic each trigger: two Clues
+                                                  :WeatherMaker .  # Fetch and its basic each trigger: two charge counters for mana or damage
 
 # --- Fabrication Module ---
 :FabricationModule :enables :DuskLegionDuelist ,  # Energy-fed counters trigger draw
@@ -3839,7 +3839,7 @@ the card individuals it relates."""@en .
                           :AetherfluxConduit ,  # noncreature casts proliferate energy
                           :AjaniUnrelenting ,  # Noncreature casts proliferate loyalty for more -2 and -3
                           :ArcadeGannon ,  # Proliferate grows quest counters: bigger graveyard casts
-                          :AstralCornucopia ,  # Proliferate grows charge counters: more mana per tap
+                          :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # Proliferate grows charge counters: more mana per tap
                           :ChandrasEmberling ,  # Each noncreature spell adds a counter, then proliferates it
                           :ChandraFlameshaper ,  # Noncreature casts proliferate loyalty toward her -4 eight-damage split
                           :DarksteelReactor ,  # Extra charge counters speed the twenty-counter win
@@ -3905,14 +3905,14 @@ the card individuals it relates."""@en .
                            :TolarianTerrorMagicTheGatheringFoundations167 .  # Alchemy plus binned spells cut its cost
 
 # --- Forsaken Monument ---
-:ForsakenMonument :amplifies :DreamstoneHedronCommanderLegends307 ,  # Each tap for {C} adds an additional {C}
-                             :HedronArchive ,  # Each tap for {C} adds an additional {C}
-                             :PalladiumMyr ,  # Taps for an extra {C} and gets +2/+2 as a colorless creature
-                             :SolRingAetherdriftCommander57 ,  # Each tap for {C} adds an additional {C}
-                             :TempleOfTheFalseGod ,  # Each tap for {C} adds an additional {C}
-                             :TheEternityElevator ,  # Each tap for {C} adds an additional {C}
-                             :ThranDynamo ,  # Each tap for {C} adds an additional {C}
-                             :WornPowerstone .  # Each tap for {C} adds an additional {C}
+:ForsakenMonumentModernHorizons3Commander293 :amplifies :DreamstoneHedronCommanderLegends307 ,  # Each tap for {C} adds an additional {C}
+                                                        :HedronArchiveMagicTheGatheringFoundations726 ,  # Each tap for {C} adds an additional {C}
+                                                        :PalladiumMyrMagicTheGatheringFoundationsCommander278 ,  # Taps for an extra {C} and gets +2/+2 as a colorless creature
+                                                        :SolRingAetherdriftCommander57 ,  # Each tap for {C} adds an additional {C}
+                                                        :TempleOfTheFalseGodDoctorWhoCommander320 ,  # Each tap for {C} adds an additional {C}
+                                                        :TheEternityElevator ,  # Each tap for {C} adds an additional {C}
+                                                        :ThranDynamo ,  # Each tap for {C} adds an additional {C}
+                                                        :WornPowerstoneModernHorizons3298 .  # Each tap for {C} adds an additional {C}
 
 # --- Forum Necroscribe ---
 :ForumNecroscribe :amplifies :AngelOfTheRuins ,  # Cycled Angel returns on a targeted spell to exile two permanents
@@ -3978,7 +3978,7 @@ the card individuals it relates."""@en .
                            :TannukMemorialEnsign ,  # Lander fetch triggers landfall: second trigger this turn draws a card
                            :TatyovaBenthicDruid ,  # Lander fetch triggers landfall: an extra card and 1 life
                            :TirelessProvisioner ,  # Lander fetch triggers landfall: an extra Treasure or Food
-                           :TirelessTracker .  # Lander fetch triggers landfall: an extra Clue
+                           :TirelessTrackerMarchOfTheMachineCommander314 .  # Lander fetch triggers landfall: an extra Clue
 
 # --- Garna, Bloodfist of Keld ---
 :GarnaBloodfistOfKeld :enables :MasterOfBarbs .  # Each non-attacking death pings: the team gets +1/+0
@@ -4178,7 +4178,7 @@ the card individuals it relates."""@en .
 :GlassblowersPuzzleknot :enables :AetherRevoltModernHorizons3113 .  # Its sacrifice turns on revolt, so its {E}{E} deals 4 to a foe
 
 # --- Glittering Massif ---
-:GlitteringMassif :enables :JoGrant .  # Cycling it puts a +1/+1 counter on Jo Grant
+:GlitteringMassifEdgeOfEternitiesCommander22 :enables :JoGrant .  # Cycling it puts a +1/+1 counter on Jo Grant
 
 # --- Gluttonous Guest ---
 :GluttonousGuest :enables :GimbalGremlinProdigyMarchOfTheMachineCommander3 ,  # Blood adds a differently named artifact token
@@ -4270,19 +4270,19 @@ the card individuals it relates."""@en .
                        :YunaGrandSummoner .  # Surgeon dies with counters: they are redeployed twice
 
 # --- Grand Crescendo ---
-:GrandCrescendo :enables :AjaniUnrelenting ,  # Indestructible board survives -3; -2 draws per creature
-                         :AncientImperiosaur ,  # X Citizens convoke it for 2X +1/+1 counters
-                         :CrusaderOfOdricInnistradRemastered18 ,  # X Citizens add +X/+X
-                         :EsixFractalBloom ,  # On your turn, X Citizens become X copies of your best creature
-                         :EzuriClawOfProgress ,  # X Citizens add X experience counters
-                         :GoodFortuneUnicorn ,  # X Citizens enter as 2/2s
-                         :ImpactTremors ,  # X Citizens deal X damage to each opponent
-                         :JunkWinder ,  # X Citizen tokens tap down X permanents
-                         :MassPolymorph ,  # X Citizen tokens become X creature cards from the library
-                         :MentorOfTheMeekInnistradRemastered34 ,  # X Citizens offer X paid draws
-                         :NestingDovehawk ,  # X Citizen tokens add X counters
-                         :SyntheticDestiny ,  # X Citizen tokens are swapped for X creature cards at end step
-                         :WeftstalkerArdent .  # X Citizens ping each opponent X times
+:GrandCrescendoRealityFractureCommander26 :enables :AjaniUnrelenting ,  # Indestructible board survives -3; -2 draws per creature
+                                                   :AncientImperiosaur ,  # X Citizens convoke it for 2X +1/+1 counters
+                                                   :CrusaderOfOdricInnistradRemastered18 ,  # X Citizens add +X/+X
+                                                   :EsixFractalBloom ,  # On your turn, X Citizens become X copies of your best creature
+                                                   :EzuriClawOfProgress ,  # X Citizens add X experience counters
+                                                   :GoodFortuneUnicorn ,  # X Citizens enter as 2/2s
+                                                   :ImpactTremors ,  # X Citizens deal X damage to each opponent
+                                                   :JunkWinder ,  # X Citizen tokens tap down X permanents
+                                                   :MassPolymorph ,  # X Citizen tokens become X creature cards from the library
+                                                   :MentorOfTheMeekInnistradRemastered34 ,  # X Citizens offer X paid draws
+                                                   :NestingDovehawk ,  # X Citizen tokens add X counters
+                                                   :SyntheticDestiny ,  # X Citizen tokens are swapped for X creature cards at end step
+                                                   :WeftstalkerArdent .  # X Citizens ping each opponent X times
 
 # --- Grapple with the Past ---
 :GrappleWithThePast :enables :EmrakulThePromisedEnd ,  # Mill three adds card types, each cutting its cost by {1}
@@ -4345,7 +4345,7 @@ the card individuals it relates."""@en .
                            :TannukMemorialEnsign ,  # Kicked, two basics enter at once: the second trigger draws
                            :TatyovaBenthicDruid ,  # Kicked, two basics enter at once: two cards and 2 life
                            :TirelessProvisioner ,  # Kicked, two basics enter at once: two Treasures or Foods
-                           :TirelessTracker .  # Kicked, two basics enter at once: two Clues
+                           :TirelessTrackerMarchOfTheMachineCommander314 .  # Kicked, two basics enter at once: two Clues
 
 # --- Growing Ranks ---
 :GrowingRanks :enables :EsixFractalBloom ,  # Upkeep populate can copy any creature you choose
@@ -4361,7 +4361,7 @@ the card individuals it relates."""@en .
                                                         :TannukMemorialEnsign ,  # Extra land enters: second trigger this turn draws a card
                                                         :TatyovaBenthicDruid ,  # Extra land enters: an extra card and 1 life
                                                         :TirelessProvisioner ,  # Extra land enters: an extra Treasure or Food
-                                                        :TirelessTracker .  # Extra land enters: an extra Clue
+                                                        :TirelessTrackerMarchOfTheMachineCommander314 .  # Extra land enters: an extra Clue
 
 # --- Gruul Guildgate ---
 :GruulGuildgate :enables :GateColossusMagicTheGatheringFoundations675 ,  # Each Gate cuts {1}; a Gate entering rebuys it from the yard
@@ -4476,7 +4476,7 @@ the card individuals it relates."""@en .
                                  :TannukMemorialEnsign ,  # Sac a land, draw two, play another: second trigger this turn draws a card
                                  :TatyovaBenthicDruid ,  # Sac a land, draw two, play another: an extra card and 1 life
                                  :TirelessProvisioner ,  # Sac a land, draw two, play another: an extra Treasure or Food
-                                 :TirelessTracker .  # Sac a land, draw two, play another: an extra Clue
+                                 :TirelessTrackerMarchOfTheMachineCommander314 .  # Sac a land, draw two, play another: an extra Clue
 
 # --- Hedron Detonator ---
 :HedronDetonator :enables :LaeliaTheBladeReforged ,  # Each impulse exile puts a +1/+1 counter on Laelia
@@ -4505,7 +4505,7 @@ the card individuals it relates."""@en .
 :HeroesPodium :enables :JhoiraWeatherlightCaptain .  # Tutors legendary creatures; casting them triggers historic draw
 
 # --- Heroic Intervention ---
-:HeroicIntervention :enables :EldraziConscriptionModernHorizons3Commander155 .  # Hexproof and indestructible stop the Aura 2-for-1
+:HeroicInterventionDoctorWhoCommander233 :enables :EldraziConscriptionModernHorizons3Commander155 .  # Hexproof and indestructible stop the Aura 2-for-1
 
 # --- Heroic Reinforcements ---
 :HeroicReinforcements :enables :EPFPointSquad ,  # Two Soldiers add counters before a hasty swing
@@ -4740,7 +4740,7 @@ the card individuals it relates."""@en .
                            :AethersquallAncientAetherdriftCommander68 ,  # proliferate speeds 8E bounce
                            :AjaniUnrelenting ,  # Each spell proliferates loyalty for more -2 and -3
                            :ArcadeGannon ,  # Proliferate grows quest counters: bigger graveyard casts
-                           :AstralCornucopia ,  # Proliferate grows charge counters: more mana per tap
+                           :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # Proliferate grows charge counters: more mana per tap
                            :ChandrasEmberling ,  # Every spell proliferates the counters it gains per noncreature spell
                            :DarksteelReactor ,  # Extra charge counters speed the twenty-counter win
                            :DiaryOfDreams ,  # Each instant or sorcery adds two page counters
@@ -4819,7 +4819,7 @@ the card individuals it relates."""@en .
 :InspiringStatuary :enables :KiloApogeeMind .  # Improvise taps artifact Kilo while casting: a proliferate
 
 # --- Inspirit, Flagship Vessel ---
-:InspiritFlagshipVessel :amplifies :AstralCornucopia ,  # Two charge counters every combat: more mana per tap
+:InspiritFlagshipVessel :amplifies :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # Two charge counters every combat: more mana per tap
                                    :EmpoweredAutogenerator ,  # Two charge counters every combat: more mana per tap
                                    :GavelOfTheRighteous ,  # Two charge counters per combat rush it to double strike
                                    :GolemFoundry ,  # Two charge counters every combat toward Golems
@@ -4856,7 +4856,7 @@ the card individuals it relates."""@en .
                              :GenesisOfTheDaleks ,  # Dalek tokens become 4/4 menace with vigilance
                              :GisaTheHellraiser ,  # Zombie Rogue tokens become 4/4 menace with her anthem
                              :GoblinSurprise ,  # Token mode's Goblins become 2/2s with vigilance
-                             :GrandCrescendo ,  # X Citizens become 2/2s with vigilance
+                             :GrandCrescendoRealityFractureCommander26 ,  # X Citizens become 2/2s with vigilance
                              :GuardedHeir ,  # Knight tokens become 4/4s with vigilance
                              :HeroicReinforcements ,  # Soldier tokens hit as hasty 3/3s
                              :HexhavenBattalion ,  # Cadets become 3/3s with vigilance
@@ -4968,7 +4968,7 @@ the card individuals it relates."""@en .
                             :ProteusStaff ,  # Ability-only {C}{C} pays the generic part of each activation
                             :SteelHellkite ,  # Ability-only {C}{C} buys +1/+0 firebreathing or X
                             :TheThirdDoctor ,  # X Clue tokens pump him +X/+X
-                            :TirelessTracker ,  # X Clues to crack for X +1/+1 counters
+                            :TirelessTrackerMarchOfTheMachineCommander314 ,  # X Clues to crack for X +1/+1 counters
                             :TreasureVaultAetherdriftCommander180 .  # Ability-only mana pays {X}{X} and becomes Treasures
 
 # --- Jennika's Technique ---
@@ -4978,18 +4978,18 @@ the card individuals it relates."""@en .
 :JennikaBadAppleBigSister :enables :JoGrant .  # Plainscycling it puts a +1/+1 counter on Jo Grant
 
 # --- Jhoira's Familiar ---
-:JhoirasFamiliar :amplifies :AlistairTheBrigadier ,  # Historic spells cost 1 less: more Soldier triggers per turn
-                            :DrMadisonLiMagicTheGatheringFallout3 ,  # Historic discount on artifacts means more cast energy
-                            :GolemFoundry ,  # Historic discount on artifacts speeds charge counters
-                            :JamieMcCrimmon ,  # Historic spells cost 1 less: more pumps, each at full mana value
-                            :JhoiraWeatherlightCaptain ,  # Historic spells cost 1 less: more draw triggers per turn
-                            :MirrodinBesiegedModernHorizons57 ,  # Historic discount covers artifact spells: more Myr
-                            :MoiraAndTeshar ,  # Historic spells cost 1 less: more reanimation triggers
-                            :PinnacleEmissaryEdgeOfEternities223 ,  # Historic discount covers artifact spells: more Drones
-                            :SaiMasterThopterist ,  # Historic discount covers artifact spells: more Thopters
-                            :TraxosScourgeEternal ,  # Historic spells cost {1} less: more untap triggers
-                            :TraxosScourgeOfKroog ,  # Historic spells cost 1 less: more untap triggers
-                            :UthrosResearchCraft .  # Historic discount on artifacts means more draws
+:JhoirasFamiliarDoubleMasters265 :amplifies :AlistairTheBrigadier ,  # Historic spells cost 1 less: more Soldier triggers per turn
+                                            :DrMadisonLiMagicTheGatheringFallout3 ,  # Historic discount on artifacts means more cast energy
+                                            :GolemFoundry ,  # Historic discount on artifacts speeds charge counters
+                                            :JamieMcCrimmon ,  # Historic spells cost 1 less: more pumps, each at full mana value
+                                            :JhoiraWeatherlightCaptain ,  # Historic spells cost 1 less: more draw triggers per turn
+                                            :MirrodinBesiegedModernHorizons57 ,  # Historic discount covers artifact spells: more Myr
+                                            :MoiraAndTeshar ,  # Historic spells cost 1 less: more reanimation triggers
+                                            :PinnacleEmissaryEdgeOfEternities223 ,  # Historic discount covers artifact spells: more Drones
+                                            :SaiMasterThopterist ,  # Historic discount covers artifact spells: more Thopters
+                                            :TraxosScourgeEternal ,  # Historic spells cost {1} less: more untap triggers
+                                            :TraxosScourgeOfKroog ,  # Historic spells cost 1 less: more untap triggers
+                                            :UthrosResearchCraft .  # Historic discount on artifacts means more draws
 
 # --- Jhoira, Weatherlight Captain ---
 :JhoiraWeatherlightCaptain :enables :ClinquantSkymage ,  # Each historic-cast draw adds a counter
@@ -5033,7 +5033,7 @@ the card individuals it relates."""@en .
                                :QuintessentialKatana .  # Sneaked Ninja enters attacking and takes the Katana free
 
 # --- Karn's Bastion ---
-:KarnsBastion :amplifies :AstralCornucopia ,  # Proliferate grows charge counters: more mana per tap
+:KarnsBastion :amplifies :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # Proliferate grows charge counters: more mana per tap
                          :DarksteelReactor ,  # Extra charge counters speed the twenty-counter win
                          :ElspethSunsChampion ,  # Repeatable land proliferate fuels her -7 emblem
                          :EmpoweredAutogenerator ,  # Proliferate grows charge counters: more mana per tap
@@ -5083,7 +5083,7 @@ the card individuals it relates."""@en .
                         :TannukMemorialEnsign ,  # Lander fetch triggers landfall: second trigger this turn draws a card
                         :TatyovaBenthicDruid ,  # Lander fetch triggers landfall: an extra card and 1 life
                         :TirelessProvisioner ,  # Lander fetch triggers landfall: an extra Treasure or Food
-                        :TirelessTracker .  # Lander fetch triggers landfall: an extra Clue
+                        :TirelessTrackerMarchOfTheMachineCommander314 .  # Lander fetch triggers landfall: an extra Clue
 
 # --- Kavaron Turbodrone ---
 :KavaronTurbodrone :enables :BygoneColossus .  # Haste lets the 9/9 warped for {3} attack before exile
@@ -5115,7 +5115,7 @@ the card individuals it relates."""@en .
                                                   :DreadSummons ,  # After Kaya -2, Zombie tokens are doubled
                                                   :ElspethSunsChampion ,  # Kaya -2 first, then Elspeth +1 makes six Soldiers
                                                   :Endbringer ,  # Team deathtouch turns each ping into a kill
-                                                  :GrandCrescendo ,  # After Kaya -2, X Citizens become 2X
+                                                  :GrandCrescendoRealityFractureCommander26 ,  # After Kaya -2, X Citizens become 2X
                                                   :HexhavenBattalion ,  # After Kaya -2, six Cadets
                                                   :KayaIntangibleSlayer ,  # -2 token doubling makes two Spirit copies from her -3
                                                   :KayaSpiritsJusticeMurdersAtKarlovManor211 ,  # -2 doubles her +1 Spirit; -6 graveyard exile triggers her copy
@@ -5233,7 +5233,7 @@ the card individuals it relates."""@en .
 # --- Kilo, Apogee Mind ---
 :KiloApogeeMind :amplifies :AnimPakalThousandthMoon ,  # Proliferate grows it: more Gnomes each attack
                            :ArcadeGannon ,  # Proliferate grows quest counters: bigger graveyard casts
-                           :AstralCornucopia ,  # Proliferate grows charge counters: more mana per tap
+                           :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # Proliferate grows charge counters: more mana per tap
                            :DarksteelReactor ,  # Extra charge counters speed the twenty-counter win
                            :EmpoweredAutogenerator ,  # Proliferate grows charge counters: more mana per tap
                            :GavelOfTheRighteous ,  # Proliferate stacks counters toward double strike
@@ -5443,7 +5443,7 @@ the card individuals it relates."""@en .
                             :TannukMemorialEnsign ,  # Two basics enter at once: the second trigger draws
                             :TatyovaBenthicDruid ,  # Two basics enter at once: two cards and 2 life
                             :TirelessProvisioner ,  # Two basics enter at once: two Treasures or Foods
-                            :TirelessTracker .  # Two basics enter at once: two Clues
+                            :TirelessTrackerMarchOfTheMachineCommander314 .  # Two basics enter at once: two Clues
 
 # --- Laser Screwdriver ---
 :LaserScrewdriver :enables :TheFourthDoctorDoctorWhoCommander2 ,  # Surveil 1 bins nonhistoric tops to expose a cast
@@ -5698,7 +5698,7 @@ the card individuals it relates."""@en .
                                 :TannukMemorialEnsign ,  # Extra land drop: the second trigger each turn draws
                                 :TatyovaBenthicDruid ,  # Extra land drop each turn: an extra card and 1 life
                                 :TirelessProvisioner ,  # Extra land drop each turn: an extra Treasure or Food
-                                :TirelessTracker ,  # Extra land drop each turn: an extra Clue
+                                :TirelessTrackerMarchOfTheMachineCommander314 ,  # Extra land drop each turn: an extra Clue
                                 :WeatherMaker .  # Extra land drop each turn: another charge counter
 
 # --- Loot, the Pathfinder ---
@@ -5824,7 +5824,7 @@ the card individuals it relates."""@en .
                           :StrokeOfGenius .  # Huge instant-speed X draw paid from released storage counters
 
 # --- Manifold Key ---
-:ManifoldKeyCommanderLegendsBattleForBaldursGate319 :amplifies :AstralCornucopia ,  # Second tap repeats its X mana of one color
+:ManifoldKeyCommanderLegendsBattleForBaldursGate319 :amplifies :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # Second tap repeats its X mana of one color
                                                                :BespokeBattlewagonModernHorizons352 ,  # Untapping it allows another energy tap ability each turn
                                                                :CovetedJewel ,  # Untapped again for three more mana each turn
                                                                :DreamstoneHedronCommanderLegends307 ,  # Untapped again for {C}{C}{C} more each turn
@@ -5898,7 +5898,7 @@ the card individuals it relates."""@en .
                    :TannukMemorialEnsign ,  # Gate fetch plus Maze replay: second trigger draws a card
                    :TatyovaBenthicDruid ,  # Gate fetch plus Maze replay: two cards and 2 life
                    :TirelessProvisioner ,  # Gate fetch plus Maze replay: two Treasures or Foods
-                   :TirelessTracker .  # Gate fetch plus Maze replay: two Clues
+                   :TirelessTrackerMarchOfTheMachineCommander314 .  # Gate fetch plus Maze replay: two Clues
 
 # --- Mechan Navigator ---
 :MechanNavigator :enables :AlchemistsGreeting ,  # Loot on each tap casts it via madness: 4 damage for {1}{R}
@@ -6174,7 +6174,7 @@ the card individuals it relates."""@en .
                         :TheEternityElevator .  # One-mana 4-power defender stations 4 counters a turn at no cost
 
 # --- Moxite Refinery ---
-:MoxiteRefinery :enables :AstralCornucopia ,  # Loads X charge counters for more mana
+:MoxiteRefinery :enables :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # Loads X charge counters for more mana
                          :DarksteelReactor ,  # Moves X counters onto Reactor toward twenty
                          :DawnsireSunstarDreadnought ,  # Dumps X counters onto it as charge counters toward 10+ and 20+
                          :EtchedOracle ,  # Loads X +1/+1 counters for draw-three
@@ -6192,15 +6192,15 @@ the card individuals it relates."""@en .
                                   :BlastZone ,  # Replayed from the graveyard each turn: a repeatable mana-value sweeper
                                   :BuriedRuinEdgeOfEternitiesCommander150 ,  # Replayed from the graveyard each turn: an artifact back every turn
                                   :CanyonSlough ,  # Cycled for a card, then played from the graveyard
-                                  :ContaminatedLandscape ,  # Cracked or cycled, then replayed from the graveyard each turn
+                                  :ContaminatedLandscapeRealityFractureCommander68 ,  # Cracked or cycled, then replayed from the graveyard each turn
                                   :CrypticCaves ,  # Replayed from the graveyard each turn: a card drawn every turn
                                   :DalekDrone ,  # Recast from the yard to destroy a creature and drain 3 again
                                   :DemolitionFieldMagicTheGatheringFoundations687 ,  # Replayed from the graveyard each turn: repeatable land destruction and a basic
                                   :EvolvingWildsAetherdriftCommander154 ,  # Replayed from the graveyard each turn: another basic every turn
-                                  :FabledPassage ,  # Replayed from the graveyard each turn: another basic every turn
-                                  :FetidPools ,  # Cycled for a card, then played from the graveyard
+                                  :FabledPassageRealityFractureCommander71 ,  # Replayed from the graveyard each turn: another basic every turn
+                                  :FetidPoolsDoctorWhoCommander277 ,  # Cycled for a card, then played from the graveyard
                                   :FieryIslet ,  # Replayed from the graveyard each turn: a card drawn every turn
-                                  :GlitteringMassif ,  # Cycled for a card, then played from the graveyard
+                                  :GlitteringMassifEdgeOfEternitiesCommander22 ,  # Cycled for a card, then played from the graveyard
                                   :HELIOSOne ,  # Replayed from the graveyard each turn: repeatable energy removal
                                   :HorizonCanopy ,  # Replayed from the graveyard each turn: a card drawn every turn
                                   :HornetQueen ,  # Recast from the yard after it dies for four more Insects
@@ -6214,11 +6214,11 @@ the card individuals it relates."""@en .
                                   :NutrientBlock ,  # Recast self-sac Food for repeat value
                                   :ObNixilisTheAscended ,  # Recast from the yard to wipe tapped creatures again
                                   :PelakkaWurm ,  # Recast from the yard: 7 life each cast, a card each death
-                                  :PerilousLandscape ,  # Cracked or cycled, then replayed from the graveyard each turn
+                                  :PerilousLandscapeRealityFractureCommander78 ,  # Cracked or cycled, then replayed from the graveyard each turn
                                   :RankRat ,  # Recast from the yard each turn for another discard
                                   :ReclamationSageMagicTheGatheringFoundations231 ,  # Recast from the yard to destroy another artifact or enchantment
                                   :RoomOfRefuge ,  # Replayed from the graveyard: another two-counter sacrifice
-                                  :ScatteredGroves ,  # Cycled for a card, then played from the graveyard
+                                  :ScatteredGrovesDoctorWhoCommander301 ,  # Cycled for a card, then played from the graveyard
                                   :SecludedSteppe ,  # Cycled for a card, then played from the graveyard
                                   :ShelteredThicket ,  # Cycled for a card, then played from the graveyard
                                   :SolemnSimulacrumAetherdriftCommander138 ,  # Recast from the yard after each death: a land on ETB, a card on death
@@ -6306,7 +6306,7 @@ the card individuals it relates."""@en .
                                                      :SentinelSarahLyons ,  # Five artifacts: +2/+2 now and bigger battalion damage
                                                      :ShimmerDragon ,  # Five artifacts: hexproof and two extra draws
                                                      :SteelOverseerMagicTheGatheringFallout241 ,  # Five artifact creatures grow with every activation
-                                                     :Thoughtcast ,  # Five artifacts make it cost {U}
+                                                     :ThoughtcastMarchOfTheMachineCommander242 ,  # Five artifacts make it cost {U}
                                                      :UniversalSurveillance ,  # Five artifacts pay five of X by improvise
                                                      :UthrosTitanicGodcoreEdgeOfEternities285 ,  # Five artifacts add five blue at 12+
                                                      :VedalkenHumiliator ,  # Five artifacts turn on metalcraft attacks
@@ -6333,7 +6333,7 @@ the card individuals it relates."""@en .
                                                      :TannukMemorialEnsign ,  # Cracked Myriad drops two basics: the second trigger draws
                                                      :TatyovaBenthicDruid ,  # Myriad and its two basics trigger: three cards and 3 life
                                                      :TirelessProvisioner ,  # Myriad and its two basics trigger: three Treasures or Foods
-                                                     :TirelessTracker ,  # Myriad and its two basics trigger: three Clues
+                                                     :TirelessTrackerMarchOfTheMachineCommander314 ,  # Myriad and its two basics trigger: three Clues
                                                      :WeatherMaker .  # Myriad and its two basics trigger: three counters: a 3-damage shot
 
 # --- Mystic Forge ---
@@ -6456,7 +6456,7 @@ the card individuals it relates."""@en .
 :NickValentinePrivateEye :enables :FiveHundredYearDiary ,  # Death investigate Clues add blue mana
                                   :JennyFlint ,  # Death Clues to sacrifice for counters
                                   :NyssaOfTraken ,  # Clue tokens are attack-sac fodder
-                                  :TirelessTracker .  # Death Clues to crack for +1/+1 counters
+                                  :TirelessTrackerMarchOfTheMachineCommander314 .  # Death Clues to crack for +1/+1 counters
 
 # --- Nine-Lives Familiar ---
 :NineLivesFamiliar :enables :AbundantMaw ,  # MV 3 emerge discount, and the Familiar returns at end step
@@ -6618,7 +6618,7 @@ the card individuals it relates."""@en .
                                      :GenesisOfTheDaleks ,  # Chapters make eighteen Daleks
                                      :GhiredConclaveExile ,  # Three Rhinos and three populated attackers
                                      :GingerQueenOfSweets ,  # Gingerbrutes are creature tokens: three per upkeep
-                                     :GrandCrescendo ,  # X Citizens become 3X
+                                     :GrandCrescendoRealityFractureCommander26 ,  # X Citizens become 3X
                                      :GrowingRanks ,  # Upkeep populate makes three copies
                                      :GuardedHeir ,  # ETB makes six 3/3 Knights
                                      :HexhavenBattalion ,  # Three Cadets become nine
@@ -6942,7 +6942,7 @@ the card individuals it relates."""@en .
                            :TannukMemorialEnsign ,  # Two basics enter at once: the second trigger draws
                            :TatyovaBenthicDruid ,  # Two basics enter at once: two cards and 2 life
                            :TirelessProvisioner ,  # Two basics enter at once: two Treasures or Foods
-                           :TirelessTracker .  # Two basics enter at once: two Clues
+                           :TirelessTrackerMarchOfTheMachineCommander314 .  # Two basics enter at once: two Clues
 
 # --- Patrolling Peacemaker ---
 :PatrollingPeacemaker :amplifies :ArcadeGannon ,  # Proliferate grows quest counters: bigger graveyard casts
@@ -7015,28 +7015,28 @@ the card individuals it relates."""@en .
                           :VoidforgedTitan .  # Warping it for {1}{B} turns on the end-step Void draw
 
 # --- Perilous Landscape ---
-:PerilousLandscape :enables :ArchitectOfTheUntamed ,  # Fetch and its basic each trigger: two {E} toward the 6/6 Beast
-                            :ElfswornGiant ,  # Fetch and its basic each trigger: two Elf Warrior tokens
-                            :EvolutionSageLorwynEclipsedCommander105 ,  # Fetch and its basic each trigger: two proliferates
-                            :FelidarRetreat ,  # Fetch and its basic each trigger: two Cats or two team pumps
-                            :GenemorphImago ,  # Fetch and its basic: two creatures become 3/3 or 6/6
-                            :GrapplingKraken ,  # Fetch and its basic each trigger: two creatures tapped and stunned
-                            :HearthhullTheWorldseed ,  # Its self-sacrifice drains each opponent 2 at station 8+
-                            :JoGrant ,  # Cycling it puts a +1/+1 counter on Jo Grant
-                            :KothOfTheHomestead ,  # Fetches a basic Plains: a second landfall and a counter
-                            :NissaLeylineTamer ,  # Fetch and its basic each trigger: two cards and a free creature
-                            :NissaWorldsoulSpeaker ,  # Fetch and its basic each trigger: four {E} toward free permanents
-                            :OmnathLocusOfCreation ,  # Fetch and its basic each trigger: gain 4 life, then add {R}{G}{W}{U}
-                            :OmnathLocusOfTheVoid ,  # Fetch and its basic each trigger: four banked mana, +4/+4
-                            :RampagingBaloths ,  # Fetch and its basic each trigger: two 4/4 Beasts
-                            :RoilCartographer ,  # Fetch and its basic each trigger: two {E} toward the draw-three
-                            :SpitfireLagac ,  # Fetch and its basic each trigger: 2 damage to each opponent
-                            :TamObservantSequencer ,  # Fetch and its basic each re-prepare Deep Sight
-                            :TannukMemorialEnsign ,  # Fetch and its basic each trigger: two pings, and the second one draws
-                            :TatyovaBenthicDruid ,  # Fetch and its basic each trigger: two cards and 2 life
-                            :TirelessProvisioner ,  # Fetch and its basic each trigger: two Treasures or Foods
-                            :TirelessTracker ,  # Fetch and its basic each trigger: two Clues
-                            :WeatherMaker .  # Fetch and its basic each trigger: two charge counters for mana or damage
+:PerilousLandscapeRealityFractureCommander78 :enables :ArchitectOfTheUntamed ,  # Fetch and its basic each trigger: two {E} toward the 6/6 Beast
+                                                      :ElfswornGiant ,  # Fetch and its basic each trigger: two Elf Warrior tokens
+                                                      :EvolutionSageLorwynEclipsedCommander105 ,  # Fetch and its basic each trigger: two proliferates
+                                                      :FelidarRetreat ,  # Fetch and its basic each trigger: two Cats or two team pumps
+                                                      :GenemorphImago ,  # Fetch and its basic: two creatures become 3/3 or 6/6
+                                                      :GrapplingKraken ,  # Fetch and its basic each trigger: two creatures tapped and stunned
+                                                      :HearthhullTheWorldseed ,  # Its self-sacrifice drains each opponent 2 at station 8+
+                                                      :JoGrant ,  # Cycling it puts a +1/+1 counter on Jo Grant
+                                                      :KothOfTheHomestead ,  # Fetches a basic Plains: a second landfall and a counter
+                                                      :NissaLeylineTamer ,  # Fetch and its basic each trigger: two cards and a free creature
+                                                      :NissaWorldsoulSpeaker ,  # Fetch and its basic each trigger: four {E} toward free permanents
+                                                      :OmnathLocusOfCreation ,  # Fetch and its basic each trigger: gain 4 life, then add {R}{G}{W}{U}
+                                                      :OmnathLocusOfTheVoid ,  # Fetch and its basic each trigger: four banked mana, +4/+4
+                                                      :RampagingBaloths ,  # Fetch and its basic each trigger: two 4/4 Beasts
+                                                      :RoilCartographer ,  # Fetch and its basic each trigger: two {E} toward the draw-three
+                                                      :SpitfireLagac ,  # Fetch and its basic each trigger: 2 damage to each opponent
+                                                      :TamObservantSequencer ,  # Fetch and its basic each re-prepare Deep Sight
+                                                      :TannukMemorialEnsign ,  # Fetch and its basic each trigger: two pings, and the second one draws
+                                                      :TatyovaBenthicDruid ,  # Fetch and its basic each trigger: two cards and 2 life
+                                                      :TirelessProvisioner ,  # Fetch and its basic each trigger: two Treasures or Foods
+                                                      :TirelessTrackerMarchOfTheMachineCommander314 ,  # Fetch and its basic each trigger: two Clues
+                                                      :WeatherMaker .  # Fetch and its basic each trigger: two charge counters for mana or damage
 
 # --- Phyrexian Ironworks ---
 :PhyrexianIronworks :enables :BrotherhoodScribe ,  # Attack-trigger {E} pumps the team +1/+1 each combat
@@ -7193,7 +7193,7 @@ the card individuals it relates."""@en .
                              :TatyovaBenthicDruid ,  # ETB returns a land from the yard: an extra card and 1 life
                              :TheEighthDoctor ,  # Self-mill fills the graveyard with historic plays
                              :TirelessProvisioner ,  # ETB returns a land from the yard: an extra Treasure or Food
-                             :TirelessTracker ,  # ETB returns a land from the yard: an extra Clue
+                             :TirelessTrackerMarchOfTheMachineCommander314 ,  # ETB returns a land from the yard: an extra Clue
                              :TraverseTheUlvenwald ,  # Mill four adds card types toward delirium tutoring
                              :VilespawnSpider .  # Mill four bins creature cards: more Insects on sacrifice
 
@@ -7221,7 +7221,7 @@ the card individuals it relates."""@en .
                                    :Exsanguinate ,  # Every storm copy drains each opponent for the same X
                                    :FieryConfluence ,  # Storm copies repeat all three chosen modes
                                    :FinaleOfRevelation ,  # Storm copies keep X, drawing X cards apiece
-                                   :GrandCrescendo ,  # Storm copies keep X: X Citizens apiece
+                                   :GrandCrescendoRealityFractureCommander26 ,  # Storm copies keep X: X Citizens apiece
                                    :HexhavenBattalion ,  # Each storm copy makes three more Cadets
                                    :OccultEpiphany ,  # Storm copies keep X: each draws, discards and makes Spirits
                                    :ProtegesAwakening ,  # Each storm copy empowers 6 more and draws
@@ -7677,7 +7677,7 @@ the card individuals it relates."""@en .
                              :SentinelSarahLyons ,  # Precombat Servo turns on +2/+2 each turn
                              :ShimmerDragon ,  # Servo stream taps two at a time for cards
                              :SteelOverseerMagicTheGatheringFallout241 ,  # Servos and Thopters grow every turn
-                             :Thoughtcast ,  # Token stream cuts its affinity cost
+                             :ThoughtcastMarchOfTheMachineCommander242 ,  # Token stream cuts its affinity cost
                              :ThreefoldThunderhulk ,  # Tokens feed {2} sacrifices for bigger Gnome attacks
                              :VedalkenHumiliator ,  # Token stream keeps metalcraft on
                              :WeftstalkerArdent .  # Repeatable artifact creature tokens ping each opponent
@@ -7989,7 +7989,7 @@ the card individuals it relates."""@en .
                               :ShardingSphinx ,  # Cheap artifact fliers to connect for more Thopters
                               :ShimmerDragon ,  # Thopters reach 4 artifacts for hexproof and draw fuel
                               :SteelOverseerMagicTheGatheringFallout241 ,  # Thopter swarm to grow with counters
-                              :Thoughtcast ,  # Thopter stream makes it cost {U}
+                              :ThoughtcastMarchOfTheMachineCommander242 ,  # Thopter stream makes it cost {U}
                               :UthrosTitanicGodcoreEdgeOfEternities285 ,  # Thopter stream adds blue mana at 12+
                               :VedalkenHumiliator ,  # Thopter stream keeps metalcraft on
                               :WakeThePastEdgeOfEternitiesCommander128 ,  # Sac-two draws stock artifacts for the mass return
@@ -8023,7 +8023,7 @@ the card individuals it relates."""@en .
                          :RecklessFireweaver ,  # Clue tokens enter as artifacts, ping trigger
                          :SandsteppeWarRiders ,  # Clue adds a differently named artifact token
                          :TheThirdDoctor ,  # Clue tokens grow his noncreature-token buff
-                         :TirelessTracker .  # Historic-cast Clues to crack for +1/+1 counters
+                         :TirelessTrackerMarchOfTheMachineCommander314 .  # Historic-cast Clues to crack for +1/+1 counters
 
 # --- Satya, Aetherflux Genius ---
 :SatyaAetherfluxGenius :amplifies :AethertideWhaleAetherdriftCommander69 ,  # Each attack's copy enters for six {E}; just let it die at end step
@@ -8077,7 +8077,7 @@ the card individuals it relates."""@en .
                           :GnarlbackRhino .  # Protection aimed at the Rhino draws a card
 
 # --- Scattered Groves ---
-:ScatteredGroves :enables :JoGrant .  # Cycling it puts a +1/+1 counter on Jo Grant
+:ScatteredGrovesDoctorWhoCommander301 :enables :JoGrant .  # Cycling it puts a +1/+1 counter on Jo Grant
 
 # --- Scheming Aspirant ---
 :SchemingAspirant :enables :RestlessBloodseeker ,  # Proliferate drain gains life for Blood trigger
@@ -8136,7 +8136,7 @@ the card individuals it relates."""@en .
                            :TannukMemorialEnsign ,  # Each tap makes a Lander to fetch: second trigger this turn draws a card
                            :TatyovaBenthicDruid ,  # Each tap makes a Lander to fetch: an extra card and 1 life
                            :TirelessProvisioner ,  # Each tap makes a Lander to fetch: an extra Treasure or Food
-                           :TirelessTracker ,  # Each tap makes a Lander to fetch: an extra Clue
+                           :TirelessTrackerMarchOfTheMachineCommander314 ,  # Each tap makes a Lander to fetch: an extra Clue
                            :VoidforgedTitan .  # Lander made on tap gets sacrificed: turns on the Void draw
 
 # --- Seedship Broodtender ---
@@ -8315,7 +8315,7 @@ the card individuals it relates."""@en .
                           :TannukMemorialEnsign ,  # Land put in on a creature cast is a second, drawing trigger
                           :TatyovaBenthicDruid ,  # Creature casts put lands in: an extra card and 1 life each time
                           :TirelessProvisioner ,  # Creature casts put lands in: an extra Treasure or Food each time
-                          :TirelessTracker ,  # Creature casts put lands in: an extra Clue each time
+                          :TirelessTrackerMarchOfTheMachineCommander314 ,  # Creature casts put lands in: an extra Clue each time
                           :WeatherMaker .  # Creature casts put lands in: another charge counter each time
 
 # --- Silverbluff Bridge ---
@@ -8398,7 +8398,7 @@ the card individuals it relates."""@en .
 
 # --- Solar Array ---
 :SolarArray :amplifies :ArcboundWandererFifthDawn103 ,  # Granted second sunburst (702.44d) doubles its counters
-                       :AstralCornucopia ,  # Granted sunburst adds charge counters: bigger mana taps
+                       :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # Granted sunburst adds charge counters: bigger mana taps
                        :ClearwaterGoblet ,  # Granted second sunburst (702.44d) doubles its counters
                        :CrystallineCrawler ,  # Granted sunburst adds counters on top of converge
                        :EmpoweredAutogenerator ,  # Granted sunburst gives it starting charge counters
@@ -8432,7 +8432,7 @@ the card individuals it relates."""@en .
                                                   :TatyovaBenthicDruid ,  # Extra land enters: an extra card and 1 life
                                                   :TheMasterGallifreysEnd ,  # Dies to draw, then exiled for 4 life or a fresh Simulacrum
                                                   :TirelessProvisioner ,  # Extra land enters: an extra Treasure or Food
-                                                  :TirelessTracker .  # Extra land enters: an extra Clue
+                                                  :TirelessTrackerMarchOfTheMachineCommander314 .  # Extra land enters: an extra Clue
 
 # --- Somberwald Sage ---
 :SomberwaldSage :enables :HangarbackWalker ,  # Creature-only triple mana goes straight into X
@@ -8560,7 +8560,7 @@ the card individuals it relates."""@en .
                                 :CollectedCompanyMysteryBooster2ConventionEdition203 ,  # Attack grants flashback to dig six for two more creatures
                                 :Exsanguinate ,  # Attack grants flashback to drain each opponent for X again
                                 :FieryConfluence ,  # Attack grants flashback for three more Confluence modes
-                                :GrandCrescendo ,  # Attack grants flashback for X more Citizens
+                                :GrandCrescendoRealityFractureCommander26 ,  # Attack grants flashback for X more Citizens
                                 :MartialCoup ,  # Attack grants flashback for a second X-Soldier wrath
                                 :SecureTheWastes ,  # Attack grants flashback to make X Warriors again
                                 :StrokeOfGenius ,  # Attack grants flashback for another X-card draw
@@ -8599,7 +8599,7 @@ the card individuals it relates."""@en .
                            :TannukMemorialEnsign ,  # Two basics enter at once: the second trigger draws
                            :TatyovaBenthicDruid ,  # Two basics enter at once: two cards and 2 life
                            :TirelessProvisioner ,  # Two basics enter at once: two Treasures or Foods
-                           :TirelessTracker .  # Two basics enter at once: two Clues
+                           :TirelessTrackerMarchOfTheMachineCommander314 .  # Two basics enter at once: two Clues
 
 # --- Squire's Lightblade ---
 :SquiresLightblade :enables :DanithaSwordOfHope ,  # Flash Equipment draws a card on any player's turn
@@ -8683,7 +8683,7 @@ the card individuals it relates."""@en .
                               :TatyovaBenthicDruid ,  # Lands entering double landfall: two cards per land
                               :ThePrydwenSteelFlagship ,  # Permanent-ETB Knight trigger doubled
                               :ThoughtMonitor ,  # Doubled ETB draws four cards
-                              :TirelessTracker ,  # Lands entering double landfall: two Clues per land
+                              :TirelessTrackerMarchOfTheMachineCommander314 ,  # Lands entering double landfall: two Clues per land
                               :TowerGeist ,  # Doubles ETB look-at-top-two trigger
                               :TyrantOfKherRidges ,  # Doubles ETB burn trigger
                               :UthrosScanship ,  # Doubles ETB draw-two-discard-one trigger
@@ -8813,7 +8813,7 @@ the card individuals it relates."""@en .
                                   :ThopterSpyNetworkAetherdriftCommander83 ,  # Upkeep makes two Thopters, both pumped
                                   :ThreefoldThunderhulk ,  # Every Gnome batch arrives with a bonus Thopter
                                   :TirelessProvisioner ,  # Each landfall Food or Treasure comes with a Thopter
-                                  :TirelessTracker ,  # Each landfall Clue comes with a Thopter
+                                  :TirelessTrackerMarchOfTheMachineCommander314 ,  # Each landfall Clue comes with a Thopter
                                   :TitanForge ,  # Every 9/9 Golem arrives with a bonus Thopter
                                   :WhirlerRogueAetherdriftCommander85 ,  # ETB makes three Thopters, all pumped
                                   :WhirlerVirtuosoAetherdriftCommander122 .  # Each energy payment makes two pumped Thopters
@@ -8846,7 +8846,7 @@ the card individuals it relates."""@en .
                                               :SpineOfIshSah ,  # Copied ETB destroys a second permanent
                                               :TatyovaBenthicDruid ,  # Copied landfall trigger draws a second card
                                               :TheUrSphinx ,  # Copied attack trigger mills and free-casts again
-                                              :TirelessTracker ,  # Copied landfall trigger investigates again
+                                              :TirelessTrackerMarchOfTheMachineCommander314 ,  # Copied landfall trigger investigates again
                                               :TyrantOfKherRidges ,  # Copied ETB deals another 4 damage
                                               :VenserFerventForger .  # Copied ETB makes two more hasty copies
 
@@ -8882,7 +8882,7 @@ the card individuals it relates."""@en .
                             :TannukMemorialEnsign ,  # Extra land enters: second trigger this turn draws a card
                             :TatyovaBenthicDruid ,  # Extra land enters: an extra card and 1 life
                             :TirelessProvisioner ,  # Extra land enters: an extra Treasure or Food
-                            :TirelessTracker .  # Extra land enters: an extra Clue
+                            :TirelessTrackerMarchOfTheMachineCommander314 .  # Extra land enters: an extra Clue
 
 # --- Sundial of the Infinite ---
 :SundialOfTheInfinite :amplifies :DeterminedIteration ,  # Ends turn to keep the populated hasty token permanently
@@ -8903,7 +8903,7 @@ the card individuals it relates."""@en .
 :SureStrike :enables :GoldspanDragon .  # Targeting it makes a Treasure worth two mana, refunding the pump
 
 # --- Surge Conductor ---
-:SurgeConductor :amplifies :AstralCornucopia ,  # Proliferate grows charge counters: more mana per tap
+:SurgeConductor :amplifies :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # Proliferate grows charge counters: more mana per tap
                            :DarksteelReactor ,  # Extra charge counters speed the twenty-counter win
                            :EmpoweredAutogenerator ,  # Proliferate grows charge counters: more mana per tap
                            :EtchedOracle ,  # Proliferate refills counters for draw-three
@@ -8930,7 +8930,7 @@ the card individuals it relates."""@en .
                          :VenserCorpsePuppet .  # Each artifact ETB triggers Venser's choice
 
 # --- Surge Node ---
-:SurgeNode :enables :AstralCornucopia ,  # Feeds charge counters: more mana per tap
+:SurgeNode :enables :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # Feeds charge counters: more mana per tap
                     :DarksteelReactor ,  # Moves charge counters toward the twenty-counter win
                     :EmpoweredAutogenerator ,  # Feeds charge counters: more mana per tap
                     :GavelOfTheRighteous ,  # Feeds counters toward double strike
@@ -9026,11 +9026,11 @@ the card individuals it relates."""@en .
 # --- Szarel, Genesis Shepherd ---
 :SzarelGenesisShepherd :amplifies :AshBarrensDoctorWhoCommander257 ,  # Landcycled for a basic, then played from the graveyard
                                   :CanyonSlough ,  # Cycled for a card, then played from the graveyard
-                                  :FetidPools ,  # Cycled for a card, then played from the graveyard
-                                  :GlitteringMassif ,  # Cycled for a card, then played from the graveyard
+                                  :FetidPoolsDoctorWhoCommander277 ,  # Cycled for a card, then played from the graveyard
+                                  :GlitteringMassifEdgeOfEternitiesCommander22 ,  # Cycled for a card, then played from the graveyard
                                   :IrrigatedFarmlandDoctorWhoCommander288 ,  # Cycled for a card, then played from the graveyard
                                   :LonelySandbar ,  # Cycled for a card, then played from the graveyard
-                                  :ScatteredGroves ,  # Cycled for a card, then played from the graveyard
+                                  :ScatteredGrovesDoctorWhoCommander301 ,  # Cycled for a card, then played from the graveyard
                                   :SecludedSteppe ,  # Cycled for a card, then played from the graveyard
                                   :ShelteredThicket .  # Cycled for a card, then played from the graveyard
 :SzarelGenesisShepherd :enables :PrimaryResearch .  # A land played from the yard turns on the end-step draw
@@ -9075,7 +9075,7 @@ the card individuals it relates."""@en .
                            :Exsanguinate ,  # Copy drains each opponent for the same X again
                            :FieryConfluence ,  # Copy repeats all three chosen modes
                            :FinaleOfRevelation ,  # Copy keeps X: draw X more cards
-                           :GrandCrescendo ,  # Copy keeps X: X more Citizens
+                           :GrandCrescendoRealityFractureCommander26 ,  # Copy keeps X: X more Citizens
                            :HexhavenBattalion ,  # Copy makes three more Cadets and empowers 2 again
                            :HuntedByTheFamily ,  # Copy hits up to four more creatures you do not control
                            :LightningAxe ,  # Copy deals 5 more damage without a second discard
@@ -9181,24 +9181,24 @@ the card individuals it relates."""@en .
                               :ThePrydwenSteelFlagship .  # Blinked nontoken artifact re-enters: a Knight token each turn
 
 # --- Tempered Steel ---
-:TemperedSteel :amplifies :AnimPakalThousandthMoon ,  # Attacking Gnome batches hit as 3/3s
-                          :BrudicladTelchorEngineer ,  # Hasty combat Myr arrives as a 4/3
-                          :GenesisOfTheDaleks ,  # Dalek tokens become 5/5 menace attackers
-                          :GingerQueenOfSweets ,  # Hasty Gingerbrutes attack as 3/3s
-                          :HangarbackWalker ,  # Pumps the Thopter tokens it leaves behind
-                          :MirrodinBesiegedModernHorizons57 ,  # Myr per artifact cast arrives as a 3/3
-                          :Missy ,  # Reanimated face-down Cybermen become 4/4s
-                          :MyrBattlesphereModernHorizons3Commander301 ,  # Four Myr and the Battlesphere get +2/+2 each
-                          :PinnacleEmissaryEdgeOfEternities223 ,  # Drone per artifact cast arrives as a 3/3 flier
-                          :RetrofitterFoundry ,  # Servos and Thopters become 3/3s, Constructs 6/6
-                          :SaiMasterThopterist ,  # Thopter per artifact cast arrives as a 3/3 flier
-                          :SkrelvsHiveRealityFractureCommander33 ,  # Upkeep Mites attack as 3/3 toxic creatures
-                          :TheCyberController ,  # Face-down Cybermen become 5/5s with its own +1/+1
-                          :TheDalekEmperor ,  # Pumps its 3/3 Dalek artifact creature tokens
-                          :ThopterAssembly ,  # +2/+2 turns five 1/1 Thopters into 3/3 fliers
-                          :ThopterSpyNetworkAetherdriftCommander83 ,  # Upkeep Thopter arrives as a 3/3 flier
-                          :ThreefoldThunderhulk ,  # Pumps its swarm of Gnome artifact tokens
-                          :WhiteSunsTwilight .  # X Mites become 3/3 toxic attackers
+:TemperedSteelDoubleMasters34 :amplifies :AnimPakalThousandthMoon ,  # Attacking Gnome batches hit as 3/3s
+                                         :BrudicladTelchorEngineer ,  # Hasty combat Myr arrives as a 4/3
+                                         :GenesisOfTheDaleks ,  # Dalek tokens become 5/5 menace attackers
+                                         :GingerQueenOfSweets ,  # Hasty Gingerbrutes attack as 3/3s
+                                         :HangarbackWalker ,  # Pumps the Thopter tokens it leaves behind
+                                         :MirrodinBesiegedModernHorizons57 ,  # Myr per artifact cast arrives as a 3/3
+                                         :Missy ,  # Reanimated face-down Cybermen become 4/4s
+                                         :MyrBattlesphereModernHorizons3Commander301 ,  # Four Myr and the Battlesphere get +2/+2 each
+                                         :PinnacleEmissaryEdgeOfEternities223 ,  # Drone per artifact cast arrives as a 3/3 flier
+                                         :RetrofitterFoundry ,  # Servos and Thopters become 3/3s, Constructs 6/6
+                                         :SaiMasterThopterist ,  # Thopter per artifact cast arrives as a 3/3 flier
+                                         :SkrelvsHiveRealityFractureCommander33 ,  # Upkeep Mites attack as 3/3 toxic creatures
+                                         :TheCyberController ,  # Face-down Cybermen become 5/5s with its own +1/+1
+                                         :TheDalekEmperor ,  # Pumps its 3/3 Dalek artifact creature tokens
+                                         :ThopterAssembly ,  # +2/+2 turns five 1/1 Thopters into 3/3 fliers
+                                         :ThopterSpyNetworkAetherdriftCommander83 ,  # Upkeep Thopter arrives as a 3/3 flier
+                                         :ThreefoldThunderhulk ,  # Pumps its swarm of Gnome artifact tokens
+                                         :WhiteSunsTwilight .  # X Mites become 3/3 toxic attackers
 
 # --- Tenderize ---
 :Tenderize :enables :GnarlbackRhino .  # Removal through the Rhino draws a card
@@ -9223,7 +9223,7 @@ the card individuals it relates."""@en .
                                                    :TannukMemorialEnsign ,  # Fetch and its basic each trigger: two pings, and the second one draws
                                                    :TatyovaBenthicDruid ,  # Fetch and its basic each trigger: two cards and 2 life
                                                    :TirelessProvisioner ,  # Fetch and its basic each trigger: two Treasures or Foods
-                                                   :TirelessTracker ,  # Fetch and its basic each trigger: two Clues
+                                                   :TirelessTrackerMarchOfTheMachineCommander314 ,  # Fetch and its basic each trigger: two Clues
                                                    :WeatherMaker .  # Fetch and its basic each trigger: two charge counters for mana or damage
 
 # --- Territorial Aetherkite ---
@@ -9520,7 +9520,7 @@ the card individuals it relates."""@en .
                            :NyssaOfTraken ,  # Attack-trigger Clue is same-combat sac fodder for draws
                            :TARDIS ,  # Time Lord on board turns on the TARDIS cascade attack trigger
                            :TheThirdDoctor ,  # Clue tokens grow his noncreature-token buff
-                           :TirelessTracker ,  # Attack Clues to crack for +1/+1 counters
+                           :TirelessTrackerMarchOfTheMachineCommander314 ,  # Attack Clues to crack for +1/+1 counters
                            :TwiceUponATime .  # Doctor on board counts toward its two-Doctor extra turn
 
 # --- The Sixth Doctor ---
@@ -9667,7 +9667,7 @@ the card individuals it relates."""@en .
                                                   :ShardingSphinx ,  # Flying Thopters connect for more Thopters
                                                   :ShimmerDragon ,  # Thopters supply untapped artifacts for draws
                                                   :SteelOverseerMagicTheGatheringFallout241 ,  # Thopter stream grows each turn
-                                                  :Thoughtcast ,  # Upkeep Thopters cut its affinity cost
+                                                  :ThoughtcastMarchOfTheMachineCommander242 ,  # Upkeep Thopters cut its affinity cost
                                                   :UniversalSurveillance ,  # Thopter stream taps to pay X
                                                   :VedalkenHumiliator ,  # Upkeep Thopters keep metalcraft on
                                                   :WeftstalkerArdent .  # Upkeep Thopter pings each opponent
@@ -9696,10 +9696,10 @@ the card individuals it relates."""@en .
                                                :RobobrainWarMind .  # No hand cap keeps power above seven between turns
 
 # --- Thoughtcast ---
-:Thoughtcast :enables :ChromeHostSeedshark ,  # Affinity casts it for U, still incubates 5
-                      :OvikaEnigmaGoliath ,  # Affinity casts it for U, still five Goblins
-                      :SharkTyphoon ,  # Affinity casts it for U, still a 5/5 Shark
-                      :StormkeldProwler .  # Affinity MV5 cast for U adds two counters
+:ThoughtcastMarchOfTheMachineCommander242 :enables :ChromeHostSeedshark ,  # Affinity casts it for U, still incubates 5
+                                                   :OvikaEnigmaGoliath ,  # Affinity casts it for U, still five Goblins
+                                                   :SharkTyphoon ,  # Affinity casts it for U, still a 5/5 Shark
+                                                   :StormkeldProwler .  # Affinity MV5 cast for U adds two counters
 
 # --- Three Tree Mascot ---
 :ThreeTreeMascotMagicTheGatheringFoundations682 :enables :GallifreyStands ,  # Changeling is a Doctor toward the thirteen-Doctor win
@@ -9718,7 +9718,7 @@ the card individuals it relates."""@en .
                       :TannukMemorialEnsign ,  # Extra land enters: second trigger this turn draws a card
                       :TatyovaBenthicDruid ,  # Extra land enters: an extra card and 1 life
                       :TirelessProvisioner ,  # Extra land enters: an extra Treasure or Food
-                      :TirelessTracker .  # Extra land enters: an extra Clue
+                      :TirelessTrackerMarchOfTheMachineCommander314 .  # Extra land enters: an extra Clue
 
 # --- Threefold Thunderhulk ---
 :ThreefoldThunderhulk :enables :AdaptiveOmnitool ,  # Gnome swarm pumps the bearer
@@ -9841,30 +9841,30 @@ the card individuals it relates."""@en .
                               :WeftstalkerArdent .  # Landfall Food or Treasure pings each opponent
 
 # --- Tireless Tracker ---
-:TirelessTracker :enables :AceFearlessRebel ,  # Clues are Nitro-9 fodder
-                          :AidFromTheCowl ,  # Landfall Clue gets sacrificed to draw: turns on the Revolt free permanent
-                          :AlpharaelStonechosen ,  # Landfall Clue gets sacrificed to draw: turns on the Void halving
-                          :CombineChrysalis ,  # Landfall Clues sac into 4/4 Beasts, growing Tracker
-                          :DonatelloWayWithMachinesMagicTheGatheringTeenageMutantNinjaTurtles197 ,  # Clue per land drop adds a counter
-                          :EsixFractalBloom ,  # Landfall Clue becomes a copy of your best creature
-                          :FiveHundredYearDiary ,  # Landfall Clues grow Diary's mana ability
-                          :GhirapurAetherGrid ,  # Clues tap for pings before you crack them
-                          :GimbalGremlinProdigyMarchOfTheMachineCommander3 ,  # Clue adds a differently named artifact token
-                          :HaliyaGuidedByLight ,  # Clue per land drop gains 1 life
-                          :HedronDetonator ,  # Clue per land drop pings and is sac-two fodder
-                          :Hylderblade ,  # Landfall Clue gets sacrificed to draw: turns on the Void re-attach
-                          :InspiringStatuary ,  # Clues tap for improvise and can still be cracked
-                          :JennyFlint ,  # Landfall Clues; each sac counters Tracker and another
-                          :JunkWinder ,  # Landfall Clues tap down permanents
-                          :KappaCannoneer ,  # Clue per land drop: counter and unblockable
-                          :MarionetteApprentice ,  # Cracked Clues drain 1 each
-                          :MechanizedProductionMurdersAtKarlovManorCommander109 ,  # Landfall Clues stack toward eight same-name artifacts
-                          :RecklessFireweaver ,  # Clue per land drop pings each opponent
-                          :RiseAndShine ,  # Clue tokens become 4/4 creatures
-                          :SandsteppeWarRiders ,  # Clue adds a differently named artifact token
-                          :TheThirdDoctor ,  # Landfall Clue tokens pump him
-                          :VoidforgedTitan ,  # Landfall Clue gets sacrificed to draw: turns on the Void draw
-                          :WeftstalkerArdent .  # Landfall Clues ping each opponent
+:TirelessTrackerMarchOfTheMachineCommander314 :enables :AceFearlessRebel ,  # Clues are Nitro-9 fodder
+                                                       :AidFromTheCowl ,  # Landfall Clue gets sacrificed to draw: turns on the Revolt free permanent
+                                                       :AlpharaelStonechosen ,  # Landfall Clue gets sacrificed to draw: turns on the Void halving
+                                                       :CombineChrysalis ,  # Landfall Clues sac into 4/4 Beasts, growing Tracker
+                                                       :DonatelloWayWithMachinesMagicTheGatheringTeenageMutantNinjaTurtles197 ,  # Clue per land drop adds a counter
+                                                       :EsixFractalBloom ,  # Landfall Clue becomes a copy of your best creature
+                                                       :FiveHundredYearDiary ,  # Landfall Clues grow Diary's mana ability
+                                                       :GhirapurAetherGrid ,  # Clues tap for pings before you crack them
+                                                       :GimbalGremlinProdigyMarchOfTheMachineCommander3 ,  # Clue adds a differently named artifact token
+                                                       :HaliyaGuidedByLight ,  # Clue per land drop gains 1 life
+                                                       :HedronDetonator ,  # Clue per land drop pings and is sac-two fodder
+                                                       :Hylderblade ,  # Landfall Clue gets sacrificed to draw: turns on the Void re-attach
+                                                       :InspiringStatuary ,  # Clues tap for improvise and can still be cracked
+                                                       :JennyFlint ,  # Landfall Clues; each sac counters Tracker and another
+                                                       :JunkWinder ,  # Landfall Clues tap down permanents
+                                                       :KappaCannoneer ,  # Clue per land drop: counter and unblockable
+                                                       :MarionetteApprentice ,  # Cracked Clues drain 1 each
+                                                       :MechanizedProductionMurdersAtKarlovManorCommander109 ,  # Landfall Clues stack toward eight same-name artifacts
+                                                       :RecklessFireweaver ,  # Clue per land drop pings each opponent
+                                                       :RiseAndShine ,  # Clue tokens become 4/4 creatures
+                                                       :SandsteppeWarRiders ,  # Clue adds a differently named artifact token
+                                                       :TheThirdDoctor ,  # Landfall Clue tokens pump him
+                                                       :VoidforgedTitan ,  # Landfall Clue gets sacrificed to draw: turns on the Void draw
+                                                       :WeftstalkerArdent .  # Landfall Clues ping each opponent
 
 # --- Titan Forge ---
 :TitanForge :enables :BrudicladTelchorEngineer ,  # 9/9 Golem token for every token to copy
@@ -10292,7 +10292,7 @@ the card individuals it relates."""@en .
                             :TannukMemorialEnsign ,  # Three basics from one spell: three pings, and the second one draws
                             :TatyovaBenthicDruid ,  # Three basics from one spell: three cards and 3 life
                             :TirelessProvisioner ,  # Three basics from one spell: three Treasures or Foods
-                            :TirelessTracker .  # Three basics from one spell: three Clues
+                            :TirelessTrackerMarchOfTheMachineCommander314 .  # Three basics from one spell: three Clues
 
 # --- Verdant Kraken ---
 :VerdantKraken :enables :ArchitectOfTheUntamed ,  # Tentacle at every upkeep is a landfall worth {E}
@@ -10321,7 +10321,7 @@ the card individuals it relates."""@en .
                         :TannukMemorialEnsign ,  # Upkeep Tentacle pings; your land drop then draws
                         :TatyovaBenthicDruid ,  # Tentacle at every upkeep draws a card
                         :TirelessProvisioner ,  # Tentacle at every upkeep makes a Food or Treasure
-                        :TirelessTracker ,  # Tentacle at every upkeep investigates
+                        :TirelessTrackerMarchOfTheMachineCommander314 ,  # Tentacle at every upkeep investigates
                         :WeatherMaker .  # Tentacle at every upkeep adds a charge counter
 
 # --- Vigorbloom Vanguard // Seed Suture ---
@@ -10388,7 +10388,7 @@ the card individuals it relates."""@en .
                            :SzarelGenesisShepherd .  # Omit Variables mills lands to play from the graveyard
 
 # --- Voltaic Key ---
-:VoltaicKey :amplifies :AstralCornucopia ,  # Second tap repeats its X mana of one color
+:VoltaicKey :amplifies :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # Second tap repeats its X mana of one color
                        :BespokeBattlewagonModernHorizons352 ,  # Untapping it allows another energy tap ability each turn
                        :CovetedJewel ,  # Untapped again for three more mana each turn
                        :DreamstoneHedronCommanderLegends307 ,  # Untapped again for {C}{C}{C} more each turn
@@ -10471,7 +10471,7 @@ the card individuals it relates."""@en .
                                :Exsanguinate ,  # Granted -3 copy keeps X: drains each opponent again
                                :FieryConfluence ,  # Granted -3 copy repeats all three chosen modes
                                :FinaleOfRevelation ,  # Granted -3 copy keeps X: draw X more cards
-                               :GrandCrescendo ,  # Granted -3 copy keeps X: X more Citizens
+                               :GrandCrescendoRealityFractureCommander26 ,  # Granted -3 copy keeps X: X more Citizens
                                :HexhavenBattalion ,  # Granted -3 copy makes three more Cadets
                                :HuntedByTheFamily ,  # Granted -3 copy hits up to four more creatures
                                :LightningAxe ,  # Granted -3 copy deals 5 more damage without a discard
@@ -10516,7 +10516,7 @@ the card individuals it relates."""@en .
                                                :TannukMemorialEnsign ,  # Fetches basic to battlefield, extra landfall trigger
                                                :TatyovaBenthicDruid ,  # Extra land enters: an extra card and 1 life
                                                :TirelessProvisioner ,  # Battlefield land search triggers Food/Treasure
-                                               :TirelessTracker .  # Puts land onto battlefield, triggering landfall investigate
+                                               :TirelessTrackerMarchOfTheMachineCommander314 .  # Puts land onto battlefield, triggering landfall investigate
 
 # --- Wedgelight Rammer ---
 :WedgelightRammer :enables :DawnstrikeVanguard ,  # Two station taps leave two tapped creatures for the end-step check
@@ -10769,7 +10769,7 @@ the card individuals it relates."""@en .
 # --- Zimone, Paradox Sculptor ---
 :ZimoneParadoxSculptor :amplifies :AnimPakalThousandthMoon ,  # Doubles its counters: far more Gnomes per attack
                                   :ArcadeGannon ,  # Doubles its quest counters: bigger graveyard casts
-                                  :AstralCornucopia ,  # Doubled charge counters double its mana each tap
+                                  :AstralCornucopiaEdgeOfEternitiesCommander131 ,  # Doubled charge counters double its mana each tap
                                   :CrystallineCrawler ,  # Doubled counters convert into more mana
                                   :DarksteelReactor ,  # Doubling each turn races the Reactor to twenty counters
                                   :DawnsireSunstarDreadnought ,  # Doubles its charge counters toward 10+ and the 20/20 flier
@@ -10897,7 +10897,7 @@ the card individuals it relates."""@en .
 :ArchghoulOfThraben :hasSynergyWith :GisaAndGeralf .  # Gisa recasts Archghoul; its Zombie-death digs stock Zombies for Gisa
 :ArchghoulOfThraben :hasSynergyWith :Necroduality .  # copy tokens add Zombie deaths
 :AssaultronDominator :hasSynergyWith :PrimalPrayers .  # Cast for {E}, its {E}{E} ETB nets one
-:AstralCornucopia :hasSynergyWith :HullbreakerHorror .  # X=0 cast is a free spell for the Sol Ring bounce loop
+:AstralCornucopiaEdgeOfEternitiesCommander131 :hasSynergyWith :HullbreakerHorror .  # X=0 cast is a free spell for the Sol Ring bounce loop
 :AtraxaPraetorsVoice :hasSynergyWith :FynnTheFangbearerMagicTheGatheringFoundations637 .  # Atraxa's deathtouch hits poison and her proliferate grows it
 :AureliaTheWarleader :hasSynergyWith :CombatCelebrant .  # Aurelia untaps the exerted Celebrant; both add extra combats
 :AutomatedAssemblyLine :hasSynergyWith :EraOfInnovationAetherdriftCommander75 .  # Each Robot token refunds {E}{E} of its cost for {1}
@@ -10952,7 +10952,7 @@ the card individuals it relates."""@en .
 :ClockOfOmens :hasSynergyWith :RetrofitterFoundry .  # Foundry tokens pay the tap-two cost; Clock untaps the Foundry
 :CombatCelebrant :hasSynergyWith :LightningRunnerAetherdriftCommander103 .  # Runner's untap re-readies exerted Celebrant; both chain extra combats
 :CombatCelebrant :hasSynergyWith :RaphLeoSiblingRivals .  # Raph and Leo untap the exerted Celebrant; both add extra combats
-:ContaminatedLandscape :hasSynergyWith :SzarelGenesisShepherd .  # Cracked or cycled, replayed from the yard; each sacrifice grows a creature
+:ContaminatedLandscapeRealityFractureCommander68 :hasSynergyWith :SzarelGenesisShepherd .  # Cracked or cycled, replayed from the yard; each sacrifice grows a creature
 :CrypticCaves :hasSynergyWith :SzarelGenesisShepherd .  # Replayed from graveyard for a card; each sacrifice grows a creature
 :CrystallineCrawler :hasSynergyWith :LuxArtilleryEdgeOfEternitiesCommander140 .  # Granted sunburst adds to converge: double counters toward 30
 :CyclopsSuperconductor :hasSynergyWith :PrimalPrayers .  # Cast for {E} at flash speed, its {E}{E}{E} nets two
@@ -10997,7 +10997,7 @@ the card individuals it relates."""@en .
 :ExquisiteBloodAvacynRestored102 :hasSynergyWith :VitoThornOfTheDuskRose .  # Gain and loss retrigger each other: infinite drain loop
 :ExtinguisherBattleship :hasSynergyWith :KiloApogeeMind .  # Station taps Kilo; its proliferate adds another charge counter
 :ExtinguisherBattleship :hasSynergyWith :TraxosScourgeOfKroog .  # Casting it untaps Traxos, which stations 7 counters at once
-:FabledPassage :hasSynergyWith :SzarelGenesisShepherd .  # Replayed from graveyard for a basic; each sacrifice grows a creature
+:FabledPassageRealityFractureCommander71 :hasSynergyWith :SzarelGenesisShepherd .  # Replayed from graveyard for a basic; each sacrifice grows a creature
 :FeldonOfTheThirdPath :hasSynergyWith :PrimalWitchstalker .  # Feldon copies it from the yard; each copy mills four more targets
 :FellGravship :hasSynergyWith :SeedshipBroodtender .  # Broodtender returns Gravship, whose ETB returns Broodtender to hand
 :FerocityOfTheHunt :hasSynergyWith :GarruksUprising .  # Deathtouch plus team trample: 1 damage per blocker, rest over
@@ -11062,7 +11062,7 @@ the card individuals it relates."""@en .
 :LyraDawnbringerMagicTheGatheringFoundations707 :hasSynergyWith :RighteousValkyrieMagicTheGatheringFoundationsCommander43 .  # Lyra's entry gains 5; lifelink Angels push the +7 life anthem
 :MadameNullPowerBroker :hasSynergyWith :TrostaniSelesnyasVoice .  # Counters bought with life raise toughness, so Trostani refunds more
 :MarchOfTheMachines :hasSynergyWith :MasterOfEtherium .  # Animated artifacts get +1/+1, so 0-MV tokens survive as 1/1s
-:MarchOfTheMachines :hasSynergyWith :TemperedSteel .  # Animated 0-MV artifacts survive as 2/2s; every animated artifact +2/+2
+:MarchOfTheMachines :hasSynergyWith :TemperedSteelDoubleMasters34 .  # Animated 0-MV artifacts survive as 2/2s; every animated artifact +2/+2
 :Mechanozoa :hasSynergyWith :TheMasterFormedAnew .  # Exile the doomed warped card; The Master enters as its copy
 :MeltstridersResolve :hasSynergyWith :PredatorOoze .  # Indestructible Ooze fights safely and grows from the kill
 :MeltstridersResolve :hasSynergyWith :VenusTornBetweenWorlds .  # Fight damage Venus survives becomes +1/+1 counters
@@ -11077,11 +11077,11 @@ the card individuals it relates."""@en .
 :MysticForgeMagicTheGatheringFallout236 :hasSynergyWith :VizierOfTheMenagerie .  # Artifacts and creatures both castable from top; exile clears
 :NovelNunchaku :hasSynergyWith :PredatorOoze .  # Indestructible Ooze fights safely and grows from the kill
 :NovelNunchaku :hasSynergyWith :VenusTornBetweenWorlds .  # Fight damage Venus survives becomes +1/+1 counters
-:NyssaOfTraken :hasSynergyWith :TirelessTracker .  # Attack sacs crack Clues free; each sacrificed Clue grows Tracker
+:NyssaOfTraken :hasSynergyWith :TirelessTrackerMarchOfTheMachineCommander314 .  # Attack sacs crack Clues free; each sacrificed Clue grows Tracker
 :PanharmoniconAetherdriftCommander135 :hasSynergyWith :RoamingThrone .  # Both add a trigger: chosen-type creature ETBs fire three times
 :PanharmoniconAetherdriftCommander135 :hasSynergyWith :StarfieldVocalist .  # Doublers add, not multiply: an artifact/creature ETB trigger fires 3 times
 :PeriBrown :hasSynergyWith :SarahJaneSmith .  # Convoke cheapens historic casts that make Clues
-:PerilousLandscape :hasSynergyWith :SzarelGenesisShepherd .  # Cracked or cycled, replayed from the yard; each sacrifice grows a creature
+:PerilousLandscapeRealityFractureCommander78 :hasSynergyWith :SzarelGenesisShepherd .  # Cracked or cycled, replayed from the yard; each sacrifice grows a creature
 :PiaAndKiranNalaarAetherdriftCommander105 :hasSynergyWith :RetrofitterFoundry .  # Thopters sac to Foundry; Foundry feeds her sac outlet
 :PinnacleKillShip :hasSynergyWith :TraxosScourgeOfKroog .  # Casting it untaps Traxos, which stations 7 counters at once
 :PredatorOoze :hasSynergyWith :YoshimaruScrappyStray .  # Indestructible Ooze fights safely and grows from the kill

@@ -22,23 +22,25 @@ both public and cached under ~/.cache/mtga-collection/catalog; a card the
 lookups cannot place is picked by hand in arena-picks.json.  The files are
 written to the repository root: arena-collection.json (the generator's
 input), arena-collection.moxfield.csv and arena-collection.txt, all three
-local and untracked like collection.csv.  They are sorted and carry no
+local and untracked like paper-collection.json.  They are sorted and carry no
 timestamps or account data, so an unchanged collection gives no diff.  A
 collection that shrank is refused unless --allow-shrink is given: Arena
 collections only grow, so a smaller one means a stale or partial sync.
 
 The Moxfield CSV is Moxfield's own collection format (Archidekt's importer
 has a preset for it); ManaBox and other Arena-aware importers read the TXT.
-Neither replaces collection.csv, the inventory of the paper collection: the
-generator reads the JSON and writes MagicArenaCollection.ttl from it.
+Neither is an inventory of the paper collection (that is
+paper-collection.json, which scripts/paper_collection.py pulls from Moxfield):
+the generator reads the JSON and writes MagicArenaCollection.ttl from it.
+Imported into Moxfield with the location MTG Arena, the CSV gives Moxfield a
+copy of the MTG Arena collection; ``scripts/paper_collection.py pull`` then
+says what that copy lacks.
 """
 
 from __future__ import annotations
 
 import argparse
 import json
-import os
-import sys
 from dataclasses import asdict
 from datetime import UTC, datetime
 from pathlib import Path
@@ -46,7 +48,8 @@ from typing import TYPE_CHECKING, Any
 
 from mtgarena import render, untapped
 from mtgarena.catalog import Catalog, Printing, load_catalog, load_picks
-from mtgarena.chrome import (
+from mtgbrowser.chrome import (
+    DEFAULT_BINARY,
     ChromeConfig,
     chrome_session,
     forget_provider_logins,
@@ -54,13 +57,16 @@ from mtgarena.chrome import (
     profile_owner,
     recorded_chrome,
 )
+from mtgbrowser.script import say
 
 if TYPE_CHECKING:
     from playwright.sync_api import Page
 
 REPO = Path(__file__).resolve().parents[2]
-#: where the three files go: the repository root, next to collection.csv
+#: where the three files go: the repository root, next to paper-collection.json
 OUT_DIR = REPO
+#: the tool's Chrome profile, the account ids and the card-data cache
+STATE_DIR = Path("~/.cache/mtga-collection").expanduser()
 #: printings picked by hand, tracked in the repository (no private data)
 PICKS_NAME = "arena-picks.json"
 #: notes list at most this many printings, then say how many more there are
@@ -68,27 +74,6 @@ NOTE_SAMPLE = 12
 REJECTED_SAMPLE = 4
 #: more copies than this of a non-basic printing is worth a note
 PLAYSET = 4
-#: set by the re-exec of isolate_from_ambient_pythonpath
-ISOLATED_ENV = "_MTGA_COLLECTION_ISOLATED"
-
-
-def say(*lines: str) -> None:
-    """Write *lines* to standard output, one per line."""
-    sys.stdout.write("".join(f"{line}\n" for line in lines))
-
-
-def isolate_from_ambient_pythonpath(script: Path) -> None:
-    """Re-exec *script* with the PYTHON* variables ignored if PYTHONPATH is set.
-
-    A global PYTHONPATH of Homebrew site-packages shadows the environment uv
-    builds for the script.
-    """
-    if os.environ.get(ISOLATED_ENV) or not os.environ.get("PYTHONPATH"):
-        return
-    environment = {k: v for k, v in os.environ.items() if k != "PYTHONPATH"}
-    environment[ISOLATED_ENV] = "1"
-    argv = [sys.executable, "-E", str(script), *sys.argv[1:]]
-    os.execve(sys.executable, argv, environment)  # noqa: S606 - re-runs this very script without PYTHONPATH  # nosec B606
 
 
 def _shown(path: Path) -> Path:
@@ -575,7 +560,6 @@ def _add_card_data_args(parser: argparse.ArgumentParser) -> None:
 
 def _parser() -> argparse.ArgumentParser:
     """Return the command-line parser."""
-    defaults = ChromeConfig()
     parser = argparse.ArgumentParser(
         description=__doc__,
         formatter_class=argparse.RawDescriptionHelpFormatter,
@@ -592,11 +576,11 @@ def _parser() -> argparse.ArgumentParser:
         default=None,
         help=f"the printings picked by hand (default: <out-dir>/{PICKS_NAME})",
     )
-    parser.add_argument("--chrome-binary", type=Path, default=defaults.binary)
+    parser.add_argument("--chrome-binary", type=Path, default=DEFAULT_BINARY)
     parser.add_argument(
         "--state-dir",
         type=Path,
-        default=defaults.state_dir,
+        default=STATE_DIR,
         help="Chrome profile, PID file, account and card-data cache (outside the repo)",
     )
     parser.add_argument(

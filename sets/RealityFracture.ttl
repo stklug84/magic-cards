@@ -88,6 +88,7 @@ Ward—Sacrifice three permanents.
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106225"^^xsd:positiveInteger ;
     :arenaName "Emrakul, the Exigent Doom" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -598,6 +599,7 @@ Basic landcycling {2} ({2}, Discard this card: Search your library for a basic l
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106239"^^xsd:positiveInteger ;
     :arenaName "Loyal Tutor" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -834,6 +836,7 @@ Flashback {3}{W} (You may cast this card from your graveyard for its flashback c
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106246"^^xsd:positiveInteger ;
     :arenaName "Shatterwing Pegasus" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -920,6 +923,7 @@ Whenever you gain life, put a +1/+1 counter on this creature."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106248"^^xsd:positiveInteger ;
     :arenaName "Unflinching Hortimancer" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -1009,6 +1013,7 @@ Counter target spell. Empower Jace 1. (Put a loyalty counter on a Jace token you
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106250"^^xsd:positiveInteger ;
     :arenaName "Countersculpt" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -1344,6 +1349,7 @@ Enchanted creature loses all abilities and doesn't untap during its controller's
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106260"^^xsd:positiveInteger ;
     :arenaName "Perfected Theory" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -2046,6 +2052,7 @@ Target player draws three cards and loses 3 life."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106279"^^xsd:positiveInteger ;
     :arenaName "Break Under Pressure" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -2757,6 +2764,7 @@ Draw a card."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106303"^^xsd:positiveInteger ;
     :arenaName "Artifist Acumen" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -3208,6 +3216,7 @@ Whenever one or more opponents are dealt noncombat damage, creatures you control
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106319"^^xsd:positiveInteger ;
     :arenaName "Master of Barbs" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -3550,6 +3559,7 @@ When this creature enters, you may discard a card. When you do, this creature de
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106328"^^xsd:positiveInteger ;
     :arenaName "Violent Echoes" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -3654,6 +3664,7 @@ When this creature enters, empower Jace 2. (Put two loyalty counters on a Jace t
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106330"^^xsd:positiveInteger ;
     :arenaName "Arcane Amphisbaena" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -4229,6 +4240,7 @@ Equip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106344"^^xsd:positiveInteger ;
     :arenaName "Inspired Tethermage" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -5245,6 +5257,7 @@ Put a +1/+1 counter on target creature. You gain 1 life."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106368"^^xsd:positiveInteger ;
     :arenaName "Fatehold Charm" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -5453,6 +5466,7 @@ At the beginning of the end step, sacrifice this creature."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106372"^^xsd:positiveInteger ;
     :arenaName "Frostbite Pyromental" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -5598,6 +5612,7 @@ Whenever a creature you control attacks, that creature deals 1 damage to each op
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106375"^^xsd:positiveInteger ;
     :arenaName "Konstrari Charm" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -6950,6 +6965,7 @@ Whenever this creature attacks, exile up to one target card from a graveyard."""
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106415"^^xsd:positiveInteger ;
     :arenaName "Eye of Jace" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -7834,6 +7850,7 @@ Whenever you cast an Equipment spell or a spell that targets a creature you cont
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106441"^^xsd:positiveInteger ;
     :arenaName "Danitha, Sword of Hope" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -7880,6 +7897,7 @@ Each creature you control with toughness greater than its power assigns combat d
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106442"^^xsd:positiveInteger ;
     :arenaName "Ghalta the Immovable" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -8834,6 +8852,7 @@ Whenever Ruric Thar becomes the target of a spell or ability an opponent control
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106464"^^xsd:positiveInteger ;
     :arenaName "Ruric Thar, Biomagus" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -9373,6 +9392,7 @@ Whenever an opponent activates a loyalty ability, Gideon deals 1 damage to that 
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106475"^^xsd:positiveInteger ;
     :arenaName "Gideon the Oathless" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -10408,6 +10428,7 @@ Planeswalkers you control have "[+1]: Add {R}.\""""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106499"^^xsd:positiveInteger ;
     :arenaName "Way of the Pyromancer" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -10530,6 +10551,7 @@ Whenever you cast a noncreature spell, creatures you control get +1/+0 until end
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106501"^^xsd:positiveInteger ;
     :arenaName "Winter, Team Player" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -10695,6 +10717,7 @@ Other creatures you control have trample."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106505"^^xsd:positiveInteger ;
     :arenaName "Ghalta the Unstoppable" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -10951,6 +10974,7 @@ Ruric Thar has hexproof as long as they haven't dealt combat damage yet. (They c
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106510"^^xsd:positiveInteger ;
     :arenaName "Ruric Thar, Magecrusher" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -11533,6 +11557,7 @@ Whenever you cast an artifact or creature spell, untap Traxos."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106526"^^xsd:positiveInteger ;
     :arenaName "Plains" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -11569,6 +11594,7 @@ Whenever you cast an artifact or creature spell, untap Traxos."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106527"^^xsd:positiveInteger ;
     :arenaName "Plains" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -11605,6 +11631,7 @@ Whenever you cast an artifact or creature spell, untap Traxos."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106528"^^xsd:positiveInteger ;
     :arenaName "Island" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -11641,6 +11668,7 @@ Whenever you cast an artifact or creature spell, untap Traxos."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106529"^^xsd:positiveInteger ;
     :arenaName "Island" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -11677,6 +11705,7 @@ Whenever you cast an artifact or creature spell, untap Traxos."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106530"^^xsd:positiveInteger ;
     :arenaName "Swamp" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -11713,6 +11742,7 @@ Whenever you cast an artifact or creature spell, untap Traxos."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106531"^^xsd:positiveInteger ;
     :arenaName "Swamp" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -11749,6 +11779,7 @@ Whenever you cast an artifact or creature spell, untap Traxos."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106532"^^xsd:positiveInteger ;
     :arenaName "Mountain" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -11785,6 +11816,7 @@ Whenever you cast an artifact or creature spell, untap Traxos."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106533"^^xsd:positiveInteger ;
     :arenaName "Mountain" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -11821,6 +11853,7 @@ Whenever you cast an artifact or creature spell, untap Traxos."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106534"^^xsd:positiveInteger ;
     :arenaName "Forest" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -11857,6 +11890,7 @@ Whenever you cast an artifact or creature spell, untap Traxos."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106535"^^xsd:positiveInteger ;
     :arenaName "Forest" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -11960,6 +11994,7 @@ Whenever you cast an artifact or creature spell, untap Traxos."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106538"^^xsd:positiveInteger ;
     :arenaName "Plains" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -11996,6 +12031,7 @@ Whenever you cast an artifact or creature spell, untap Traxos."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106541"^^xsd:positiveInteger ;
     :arenaName "Island" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -12032,6 +12068,7 @@ Whenever you cast an artifact or creature spell, untap Traxos."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106542"^^xsd:positiveInteger ;
     :arenaName "Swamp" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -12068,6 +12105,7 @@ Whenever you cast an artifact or creature spell, untap Traxos."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106544"^^xsd:positiveInteger ;
     :arenaName "Swamp" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -12104,6 +12142,7 @@ Whenever you cast an artifact or creature spell, untap Traxos."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106547"^^xsd:positiveInteger ;
     :arenaName "Mountain" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -12140,6 +12179,7 @@ Whenever you cast an artifact or creature spell, untap Traxos."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106548"^^xsd:positiveInteger ;
     :arenaName "Forest" ;
     :arenaSetCode "FRA" ;
     :hasLegality
@@ -12176,6 +12216,7 @@ Whenever you cast an artifact or creature spell, untap Traxos."""@en ;
     :isAvailableOn :PaperMagic ,
                    :MTGArena ,
                    :MagicOnline ;
+    :arenaId "106550"^^xsd:positiveInteger ;
     :arenaName "Forest" ;
     :arenaSetCode "FRA" ;
     :hasLegality

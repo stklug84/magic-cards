@@ -1401,6 +1401,50 @@ At the beginning of your upkeep, put target creature card from a graveyard onto 
         :rulingDate "2022-10-14"^^xsd:date ;
         :rulingText """You will add {C}{C}{C} instead of {C} if you control at least one creature named Mine Worker and at least one creature named Power Plant Worker."""@en ] .
 
+:DemolitionFieldTheBrothersWar260 rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Demolition Field" ;
+    :manaValue "0"^^xsd:nonNegativeInteger ;
+    :hasCardType :Land ;
+    :hasRarity :Uncommon ;
+    :isInSet :TheBrothersWar ;
+    :cardNumber "260"^^xsd:integer ;
+    :artist "Kamila Szutenberg" ;
+    :hasLanguage :English ;
+    :producesMana :Colorless ;
+    :printedText """{T}: Add {C}.
+{2}, {T}, Sacrifice this land: Destroy target nonbasic land an opponent controls. That land's controller may search their library for a basic land card, put it onto the battlefield, then shuffle. You may search your library for a basic land card, put it onto the battlefield, then shuffle."""@en ;
+    :oracleText """{T}: Add {C}.
+{2}, {T}, Sacrifice this land: Destroy target nonbasic land an opponent controls. That land's controller may search their library for a basic land card, put it onto the battlefield, then shuffle. You may search your library for a basic land card, put it onto the battlefield, then shuffle."""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=583839"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/bro/260/demolition-field"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "82747"^^xsd:positiveInteger ;
+    :arenaName "Demolition Field" ;
+    :arenaSetCode "BRO" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :Legal ] ;
+    :hasRuling
+      [ rdf:type :Ruling ;
+        :rulingDate "2022-10-14"^^xsd:date ;
+        :rulingText """The target land's controller gets to search for a basic land card even if that land wasn't destroyed by Demolition Field's ability. This may happen because the land has indestructible."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2022-10-14"^^xsd:date ;
+        :rulingText """If the targeted land is an illegal target by the time Demolition Field's ability resolves, it won't resolve and none of its effects will happen. Neither player will get to search for a basic land card."""@en ] .
+
 :EvolvingWildsTheBrothersWar261 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Evolving Wilds" ;
@@ -1437,3 +1481,42 @@ At the beginning of your upkeep, put target creature card from a graveyard onto 
       [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :Legal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
       [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :Legal ] .
+
+:TocasiasDigSite rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Tocasia's Dig Site" ;
+    :manaValue "0"^^xsd:nonNegativeInteger ;
+    :hasCardType :Land ;
+    :hasRarity :Common ;
+    :isInSet :TheBrothersWar ;
+    :cardNumber "266"^^xsd:integer ;
+    :artist "Nadia Hurianova" ;
+    :hasLanguage :English ;
+    :producesMana :Colorless ;
+    :hasKeywordAction :Surveil ;
+    :printedText """{T}: Add {C}.
+{3}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)"""@en ;
+    :oracleText """{T}: Add {C}.
+{3}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)"""@en ;
+    :flavorText """Sent by their noble parents to toughen up and learn something of the world's past, Urza and Mishra instead uncovered Terisiare's future."""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=583845"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/bro/266/tocasias-dig-site"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "82753"^^xsd:positiveInteger ;
+    :arenaName "Tocasia's Dig Site" ;
+    :arenaSetCode "BRO" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .

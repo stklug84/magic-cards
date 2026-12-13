@@ -297,3 +297,46 @@ At the beginning of your upkeep, put all creature cards exiled with Gisa onto th
       [ rdf:type :Ruling ;
         :rulingDate "2021-09-24"^^xsd:date ;
         :rulingText """Decayed does not grant haste. Creatures with decayed that enter the battlefield during your turn may not attack until your next turn."""@en ] .
+
+:MoonsilverKey rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Moonsilver Key" ;
+    :manaCost "{2}" ;
+    :manaValue "2"^^xsd:nonNegativeInteger ;
+    :hasCardType :Artifact ;
+    :hasRarity :Uncommon ;
+    :isInSet :InnistradMidnightHunt ;
+    :cardNumber "255"^^xsd:integer ;
+    :artist "Joseph Meehan" ;
+    :hasLanguage :English ;
+    :printedText """{1}, {T}, Sacrifice this artifact: Search your library for an artifact card with a mana ability or a basic land card, reveal it, put it into your hand, then shuffle."""@en ;
+    :oracleText """{1}, {T}, Sacrifice this artifact: Search your library for an artifact card with a mana ability or a basic land card, reveal it, put it into your hand, then shuffle."""@en ;
+    :flavorText """To restore the day-night balance, the Celestus mechanism's Sungold Lock must be reunited with its long-lost key."""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=535052"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/mid/255/moonsilver-key"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "78623"^^xsd:positiveInteger ;
+    :arenaName "Moonsilver Key" ;
+    :arenaSetCode "MID" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] ;
+    :hasRuling
+      [ rdf:type :Ruling ;
+        :rulingDate "2021-09-24"^^xsd:date ;
+        :rulingText """Most mana abilities found on artifacts are activated mana abilities. An activated mana ability is an activated ability that could produce mana as it resolves, does not require a target, and isn't a loyalty ability."""@en ] ,
+      [ rdf:type :Ruling ;
+        :rulingDate "2021-09-24"^^xsd:date ;
+        :rulingText """Some artifacts, such as Gauntlet of Power, have triggered mana abilities. A triggered mana ability is a triggered ability that could produce mana as it resolves, triggers on the resolution of an activated mana ability or on mana being added, and doesn't require a target."""@en ] .

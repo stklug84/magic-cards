@@ -1661,20 +1661,20 @@ individuals it relates."""@en .
                                       :SevenOfNine .  # Modal ETB faces a dilemma: Seven draws a card
 
 # --- Cultivate ---
-:Cultivate :enables :AdvancedFloralInvocations ,  # Its basic enters: another mill two
-                    :AvatarOfBurgeoningEchoes ,  # Its basic enters: another empower Jace 2
-                    :DancingFromDarkToDawn ,  # Its basic enters: another 2/2 Bear
-                    :ElfswornGiant ,  # Its basic enters: another 1/1 Elf Warrior
-                    :EvolutionSageWarOfTheSpark159 ,  # Its basic enters: another proliferate
-                    :KothOfTheHomestead ,  # Its basic enters: 1 life; fetch a Plains for a +1/+1 counter
-                    :KothTheGeomancer ,  # Its basic enters: another ping to each opponent
-                    :MossbornHydra ,  # Its basic enters: its +1/+1 counters double again
-                    :PrimevalBounty ,  # Its basic enters: another 3 life
-                    :QuestForTheNecropolis ,  # Its basic enters: another quest counter
-                    :RampagingBaloths ,  # Its basic enters: another 4/4 Beast
-                    :SyndicateLiquidators ,  # Its basic enters: two more +1/+1 counters
-                    :TamObservantSequencer ,  # Its basic enters: re-prepares Deep Sight
-                    :TatyovaBenthicDruid .  # Its basic enters: another card and 1 life
+:CultivateStrixhavenMysticalArchive51 :enables :AdvancedFloralInvocations ,  # Its basic enters: another mill two
+                                               :AvatarOfBurgeoningEchoes ,  # Its basic enters: another empower Jace 2
+                                               :DancingFromDarkToDawn ,  # Its basic enters: another 2/2 Bear
+                                               :ElfswornGiant ,  # Its basic enters: another 1/1 Elf Warrior
+                                               :EvolutionSageWarOfTheSpark159 ,  # Its basic enters: another proliferate
+                                               :KothOfTheHomestead ,  # Its basic enters: 1 life; fetch a Plains for a +1/+1 counter
+                                               :KothTheGeomancer ,  # Its basic enters: another ping to each opponent
+                                               :MossbornHydra ,  # Its basic enters: its +1/+1 counters double again
+                                               :PrimevalBounty ,  # Its basic enters: another 3 life
+                                               :QuestForTheNecropolis ,  # Its basic enters: another quest counter
+                                               :RampagingBaloths ,  # Its basic enters: another 4/4 Beast
+                                               :SyndicateLiquidators ,  # Its basic enters: two more +1/+1 counters
+                                               :TamObservantSequencer ,  # Its basic enters: re-prepares Deep Sight
+                                               :TatyovaBenthicDruid .  # Its basic enters: another card and 1 life
 
 # --- Curious Obsession ---
 :CuriousObsession :enables :SyrArmontTheRedeemer ,  # Enchanted creature gets +2/+2 with Armont's anthem
@@ -4327,7 +4327,7 @@ individuals it relates."""@en .
 
 # --- Hydroponics Architect ---
 :HydroponicsArchitect :amplifies :CircuitousRoute ,  # Fetch two perpetual Islands: each draws on entering
-                                 :Cultivate ,  # One fetched land enters now and draws; the other draws when played
+                                 :CultivateStrixhavenMysticalArchive51 ,  # One fetched land enters now and draws; the other draws when played
                                  :HexhavenInvigorator ,  # Fetch the perpetual Islands: a card per land
                                  :ThreatsAroundEveryCorner ,  # Each face-down fetch picks a draw-a-card Island
                                  :ThroughTheForestGate ,  # Perpetual Islands in the top twenty each draw a card
@@ -8720,10 +8720,10 @@ individuals it relates."""@en .
                           :TobyBeastieBefriender .  # A Hero per noncreature spell builds to four flying tokens
 
 # --- Temple Garden ---
-:TempleGarden :enables :FblthpKnowsTheWay ,  # Two basic land types at once for its domain power
-                       :FlourishingBloomKin ,  # A Forest for its +1/+1 count; its flip can fetch it
-                       :KothOfTheHomestead ,  # A Plains: its entry puts a +1/+1 counter on a creature
-                       :ThornspireVerge .  # A Forest turns on its {G} ability
+:TempleGardenGuildsOfRavnica258 :enables :FblthpKnowsTheWay ,  # Two basic land types at once for its domain power
+                                         :FlourishingBloomKin ,  # A Forest for its +1/+1 count; its flip can fetch it
+                                         :KothOfTheHomestead ,  # A Plains: its entry puts a +1/+1 counter on a creature
+                                         :ThornspireVerge .  # A Forest turns on its {G} ability
 
 # --- Temporal Conqueror ---
 :TemporalConqueror :enables :CruelCalculations ,  # ETB mills three: Calculations that turn draws three
@@ -9031,11 +9031,11 @@ individuals it relates."""@en .
                           :ProftSinisterMastermind .  # Omit Variables mills three toward Proft's seven cards
 
 # --- There's Coffee in that Nebula ---
-:TheresCoffeeInThatNebula :amplifies :AngelOfTheDireHour ,  # Beam me up returns the Angel: flash it again to exile attackers
-                                     :EmmaraVoiceOfTheConclave ,  # Beam me up returns her: recast for another spellbook draft
-                                     :KrangMasterMind ,  # Beam me up returns Krang: recast with affinity to refill
-                                     :MineSecurity ,  # Beam me up returns it: recast for another free Kavu
-                                     :Mulldrifter .  # Beam me up returns Mulldrifter: evoke it again for two cards
+:TheresCoffeeInThatNebulaStarTrek40 :amplifies :AngelOfTheDireHour ,  # Beam me up returns the Angel: flash it again to exile attackers
+                                               :EmmaraVoiceOfTheConclave ,  # Beam me up returns her: recast for another spellbook draft
+                                               :KrangMasterMind ,  # Beam me up returns Krang: recast with affinity to refill
+                                               :MineSecurity ,  # Beam me up returns it: recast for another free Kavu
+                                               :Mulldrifter .  # Beam me up returns Mulldrifter: evoke it again for two cards
 
 # --- Thirsting Roots ---
 :ThirstingRoots :enables :EzuriStalkerOfSpheres ,  # Proliferate mode triggers Ezuri: a card for one green mana
@@ -9271,7 +9271,7 @@ individuals it relates."""@en .
                           :ReapingWillow ,  # Treefolk in hand: it also taps for {G}{G}
                           :StompingGround ,  # In hand the dual perpetually gains {T}: Add {G}{G}
                           :SunDappledCelebrant ,  # Treefolk in hand: the 5/6 also taps for {G}{G}
-                          :TempleGarden ,  # In hand the dual perpetually gains {T}: Add {G}{G}
+                          :TempleGardenGuildsOfRavnica258 ,  # In hand the dual perpetually gains {T}: Add {G}{G}
                           :TimberlandAncient .  # Treefolk in hand: the 6/5 also taps for {G}{G}
 
 # --- Torch the Tower ---
@@ -11042,7 +11042,7 @@ individuals it relates."""@en .
 :SunBlessedPeak :hasSynergyWith :WalkInCloset .  # Replay it from the yard each turn: it cycles for a card again
 :SunBlessedPeak :hasSynergyWith :WorldShaper .  # Shaper's death returns it: it cycles for a card again
 :TamsResistance :hasSynergyWith :WayOfTheCryomancer .  # Copied, it empowers 8 and places two counters: the -3 refunds
-:TempleGarden :hasSynergyWith :WindsweptHeath .  # Fetchable Forest/Plains dual: the crack finds two colors
+:TempleGardenGuildsOfRavnica258 :hasSynergyWith :WindsweptHeath .  # Fetchable Forest/Plains dual: the crack finds two colors
 :TerramorphicExpansePhyrexiaAllWillBeOne261 :hasSynergyWith :WalkInCloset .  # Replay it from the yard each turn: it fetches a basic again
 :TheAutonomousFurnace :hasSynergyWith :WalkInCloset .  # Replay it from the yard each turn: it cycles for a card again
 :TheEarthCrystal :hasSynergyWith :VorinclexMonstrousRaider .  # Stacked doublers: each +1/+1 counter placement becomes four

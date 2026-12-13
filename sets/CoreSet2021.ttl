@@ -317,6 +317,49 @@ Whenever another creature you control with flying enters, this creature gets +1/
         :rulingDate "2020-06-23"^^xsd:date ;
         :rulingText """A creature spell that doesn't have flying won't cost less even if an effect will cause the creature to have flying once on the battlefield. This is also true if the creature spell itself has an ability that gives it flying once on the battlefield under certain conditions, even if those conditions are true."""@en ] .
 
+:PalladiumMyrCoreSet2021234 rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Palladium Myr" ;
+    :manaCost "{3}" ;
+    :manaValue "3"^^xsd:nonNegativeInteger ;
+    :hasCardType :Artifact ,
+                 :Creature ;
+    :hasSubType :Myr ;
+    :hasRarity :Uncommon ;
+    :isInSet :CoreSet2021 ;
+    :cardNumber "234"^^xsd:integer ;
+    :artist "Alan Pollack" ;
+    :hasLanguage :English ;
+    :producesMana :Colorless ;
+    :power "2" ;
+    :powerValue "2"^^xsd:integer ;
+    :toughness "2" ;
+    :toughnessValue "2"^^xsd:integer ;
+    :printedText """{T}: Add {C}{C}."""@en ;
+    :oracleText """{T}: Add {C}{C}."""@en ;
+    :flavorText """The myr are like the Glimmervoid: blank canvases on which to build grand creations."""@en ;
+    :gathererUrl "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=485557"^^xsd:anyURI ;
+    :scryfallUrl "https://scryfall.com/card/m21/234/palladium-myr"^^xsd:anyURI ;
+    :isAvailableOn :PaperMagic ,
+                   :MTGArena ,
+                   :MagicOnline ;
+    :arenaId "72016"^^xsd:positiveInteger ;
+    :arenaName "Palladium Myr" ;
+    :arenaSetCode "M21" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .
+
 :SolemnSimulacrumCoreSet2021239 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Solemn Simulacrum" ;

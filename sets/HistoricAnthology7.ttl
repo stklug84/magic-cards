@@ -55,6 +55,42 @@ legality definitions."""@en .
 #
 ################################################################################
 
+:WornPowerstoneHistoricAnthology718 rdf:type owl:NamedIndividual ,
+                  :Card ;
+    :cardName "Worn Powerstone" ;
+    :manaCost "{3}" ;
+    :manaValue "3"^^xsd:nonNegativeInteger ;
+    :hasCardType :Artifact ;
+    :hasRarity :Uncommon ;
+    :isInSet :HistoricAnthology7 ;
+    :cardNumber "18"^^xsd:integer ;
+    :artist "Henry G. Higginbotham" ;
+    :hasLanguage :English ;
+    :producesMana :Colorless ;
+    :printedText """This artifact enters tapped.
+{T}: Add {C}{C}."""@en ;
+    :oracleText """This artifact enters tapped.
+{T}: Add {C}{C}."""@en ;
+    :scryfallUrl "https://scryfall.com/card/ha7/18/worn-powerstone"^^xsd:anyURI ;
+    :isAvailableOn :MTGArena ;
+    :arenaId "12089"^^xsd:positiveInteger ;
+    :arenaName "Worn Powerstone" ;
+    :arenaSetCode "USG" ;
+    :arenaCollectorNumber "318" ;
+    :hasLegality
+      [ rdf:type :LegalityMapping ; :inFormat :Commander ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Standard ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Modern ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Legacy ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Vintage ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pioneer ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Pauper ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Historic ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Timeless ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Alchemy ; :hasLegalityStatus :NotLegal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :Brawl ; :hasLegalityStatus :Legal ] ,
+      [ rdf:type :LegalityMapping ; :inFormat :StandardBrawl ; :hasLegalityStatus :NotLegal ] .
+
 :WayfarersBaubleHistoricAnthology719 rdf:type owl:NamedIndividual ,
                   :Card ;
     :cardName "Wayfarer's Bauble" ;
